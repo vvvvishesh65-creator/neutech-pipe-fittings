@@ -77,7 +77,8 @@ export default function ProductDetailPage({ onOpenQuote }) {
                 <img
                   id="detailMainImg"
                   src={activeImg}
-                  alt={product.name}
+                  alt={product.imageAlt || `${product.name} (${product.material}) — Neutech Pipe Fittings`}
+                  title={product.name}
                   onError={(e) => {
                     if (!e.currentTarget.dataset.fallback) {
                       e.currentTarget.dataset.fallback = '1';
@@ -93,7 +94,7 @@ export default function ProductDetailPage({ onOpenQuote }) {
                     <img
                       key={`${gImg}-${i}`}
                       src={gImg}
-                      alt={`${product.name} view ${i + 1}`}
+                      alt={`${product.name} (${product.material}) view ${i + 1} — Neutech Ahmedabad`}
                       className={`detail-thumb ${activeImg === gImg ? 'active' : ''}`}
                       onClick={() => setActiveImg(gImg)}
                     />

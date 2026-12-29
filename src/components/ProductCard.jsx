@@ -10,7 +10,8 @@ export default function ProductCard({ item, onOpenQuote }) {
       <div className="prod-card-media">
         <img
           src={item.image}
-          alt={item.name}
+          alt={item.imageAlt || `${item.name} (${item.material}) — Neutech Pipe Fittings Ahmedabad`}
+          title={`${item.name} - ${item.material}`}
           loading="lazy"
           onError={(e) => {
             if (!e.currentTarget.dataset.fallback) {

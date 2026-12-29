@@ -41,9 +41,9 @@ const ROUTE_SEO = {
     keywords: 'Stainless Steel Pipe Fittings Manufacturer in Ahmedabad, Stainless Steel Pipe Manufacturer in Ahmedabad, Stainless Steel Pipe Fittings Manufacturer in India, ASTM A403 stainless steel fittings manufacturer, SS 316L industrial pipe fittings supplier',
   },
   '/products': {
-    title: '96+ Stainless Steel & Duplex 2205 Products Catalog | Neutech Pipe Fittings',
-    desc: 'Browse 96 stainless steel pipes, butt-weld fittings, Duplex 2205 caps, flanges, valves, sheets, rods, fasteners & sanitary components from Neutech Pipe Fittings, Ahmedabad.',
-    keywords: 'SS 304 316L 321 Duplex 2205 catalog, ASTM A312 pipes, ASTM A403 fittings, ASME B16.5 flanges Ahmedabad',
+    title: '116+ Stainless Steel, Duplex 2205, MS, CS & GI Products | Neutech Pipe Fittings',
+    desc: 'Browse 116 stainless steel pipes, butt-weld & forged fittings, Duplex 2205 caps, flanges, valves, wiremesh, MS, Carbon Steel & GI items from Neutech Pipe Fittings, Ahmedabad.',
+    keywords: 'SS 304 316L 321 Duplex 2205 catalog, ASTM A312 pipes, ASTM A403 fittings, ASME B16.11 forged fittings, ASTM A234 WPB, GI pipes Ahmedabad',
   },
   '/engineering': {
     title: 'SS Pipe Weight Calculator, Schedule Charts & Engineering FAQs | Neutech',
@@ -111,7 +111,7 @@ function ScrollAndSeoManager() {
         seo = {
           title: `${product.name} (${product.material}) | ${product.category} | Neutech Pipe Fittings`,
           desc: `${product.summary} Stocked in ${product.material} (${product.specs?.Standards || 'ASTM / ASME'}) at Neutech Pipe Fittings LLP, Ahmedabad.`,
-          keywords: `${product.name}, ${product.material}, ${product.category}, ${product.specs?.Standards || ''}, Neutech Pipe Fittings Ahmedabad`,
+          keywords: product.keywords || `${product.name}, ${product.material}, ${product.category}, ${product.specs?.Standards || ''}, Neutech Pipe Fittings Ahmedabad`,
         };
         ogImage = `${siteBase}${product.image}`;
         structuredData = [

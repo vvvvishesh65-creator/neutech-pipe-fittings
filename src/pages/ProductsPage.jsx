@@ -36,6 +36,7 @@ export default function ProductsPage({ onOpenQuote }) {
         item.category.toLowerCase().includes(q) ||
         item.material.toLowerCase().includes(q) ||
         item.summary.toLowerCase().includes(q) ||
+        (item.keywords || '').toLowerCase().includes(q) ||
         Object.values(item.specs || {}).some((v) =>
           String(v).toLowerCase().includes(q)
         );
@@ -67,8 +68,8 @@ export default function ProductsPage({ onOpenQuote }) {
           </div>
           <h1 className="subpage-title">Stainless Steel &amp; Duplex Product Catalog</h1>
           <p style={{ maxWidth: 720, color: 'rgba(255,255,255,0.88)', fontSize: '0.98rem' }}>
-            Browse all {PRODUCTS.length} industrial stainless steel &amp; Duplex 2205 items stocked
-            and manufactured in Rakhial, Ahmedabad with EN 10204 3.1 MTC traceability.
+            Browse all {PRODUCTS.length} industrial stainless steel, Duplex 2205, Forged, Carbon
+            Steel, MS &amp; GI items stocked and supplied in Rakhial, Ahmedabad.
           </p>
         </div>
       </section>
