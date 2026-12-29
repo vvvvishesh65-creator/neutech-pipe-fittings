@@ -71,7 +71,9 @@ export default function Navbar({ onOpenQuote }) {
                       className={({ isActive }) => {
                         const productDetailActive =
                           item.to === '/products' && pathname.startsWith('/product/');
-                        return `nav-link ${isActive || productDetailActive ? 'active' : ''}`;
+                        const aboutActive =
+                          item.to === '/about' && pathname.startsWith('/about-us');
+                        return `nav-link ${isActive || productDetailActive || aboutActive ? 'active' : ''}`;
                       }}
                       onClick={() => setMobileOpen(false)}
                     >

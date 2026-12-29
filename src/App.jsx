@@ -31,9 +31,14 @@ const ROUTE_SEO = {
     keywords: 'stainless steel products, ss pipes Ahmedabad, Duplex 2205 pipe caps, stainless steel flanges Gujarat, Neutech Pipe Fittings',
   },
   '/about': {
-    title: 'About Us | Neutech Pipe Fittings LLP (Rakhial, Ahmedabad Est. 2014)',
-    desc: 'Established in 2014 in Ahmedabad, Gujarat — leading manufacturer & supplier of premium stainless steel pipes, fittings, flanges, valves, and Duplex 2205 solutions.',
-    keywords: 'Neutech Pipe Fittings LLP, Rakhial Industrial Estate Ahmedabad, stainless steel manufacturer Gujarat',
+    title: 'About Neutech Pipe Fittings | SS Fittings Manufacturer Ahmedabad',
+    desc: 'Discover Neutech Pipe Fittings LLP, an Ahmedabad-based supplier and manufacturer of stainless steel pipes, tubes, flanges and industrial pipe fittings.',
+    keywords: 'Stainless Steel Pipe Fittings Manufacturer in Ahmedabad, Stainless Steel Pipe Manufacturer in Ahmedabad, SS 304 Pipe Fittings Manufacturer, SS 316 Pipe Fittings Manufacturer, Duplex Stainless Steel Products Supplier, Neutech Pipe Fittings LLP',
+  },
+  '/about-us': {
+    title: 'About Neutech Pipe Fittings | SS Fittings Manufacturer Ahmedabad',
+    desc: 'Discover Neutech Pipe Fittings LLP, an Ahmedabad-based supplier and manufacturer of stainless steel pipes, tubes, flanges and industrial pipe fittings.',
+    keywords: 'Stainless Steel Pipe Fittings Manufacturer in Ahmedabad, Stainless Steel Pipe Manufacturer in Ahmedabad, Stainless Steel Pipe Fittings Manufacturer in India, ASTM A403 stainless steel fittings manufacturer, SS 316L industrial pipe fittings supplier',
   },
   '/products': {
     title: '96+ Stainless Steel & Duplex 2205 Products Catalog | Neutech Pipe Fittings',
@@ -204,6 +209,40 @@ function ScrollAndSeoManager() {
           });
         }
         structuredData = guideGraphs;
+      } else if (cleanPath === '/about' || cleanPath === '/about-us') {
+        structuredData = [
+          {
+            '@context': 'https://schema.org',
+            '@type': 'Organization',
+            name: COMPANY.legalName,
+            alternateName: COMPANY.name,
+            url: `${siteBase}/`,
+            logo: `${siteBase}${COMPANY.logo}`,
+            foundingDate: COMPANY.established,
+            address: {
+              '@type': 'PostalAddress',
+              streetAddress: COMPANY.streetAddress,
+              addressLocality: 'Ahmedabad',
+              addressRegion: 'Gujarat',
+              postalCode: '380023',
+              addressCountry: 'IN',
+            },
+            contactPoint: {
+              '@type': 'ContactPoint',
+              telephone: '+91-8460758259',
+              email: COMPANY.email,
+              contactType: 'Sales',
+            },
+          },
+          {
+            '@context': 'https://schema.org',
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteBase}/` },
+              { '@type': 'ListItem', position: 2, name: 'About Us', item: `${siteBase}/about-us` },
+            ],
+          },
+        ];
       } else if (cleanPath === '/engineering') {
         structuredData = {
           '@context': 'https://schema.org',
@@ -220,8 +259,9 @@ function ScrollAndSeoManager() {
     document.title = seo.title;
     setMetaAttr('meta[name="description"]', 'content', seo.desc);
     setMetaAttr('meta[name="keywords"]', 'content', seo.keywords);
-    setMetaAttr('link[rel="canonical"]', 'href', `${siteBase}${cleanPath}`);
-    setMetaAttr('meta[property="og:url"]', 'content', `${siteBase}${cleanPath}`);
+    const canonicalPath = cleanPath === '/about' ? '/about-us' : cleanPath;
+    setMetaAttr('link[rel="canonical"]', 'href', `${siteBase}${canonicalPath}`);
+    setMetaAttr('meta[property="og:url"]', 'content', `${siteBase}${canonicalPath}`);
     setMetaAttr('meta[property="og:type"]', 'content', ogType);
     setMetaAttr('meta[property="og:title"]', 'content', seo.title);
     setMetaAttr('meta[property="og:description"]', 'content', seo.desc);
@@ -295,7 +335,8 @@ export default function App() {
         >
           <Routes>
             <Route path="/" element={<HomePage onOpenQuote={handleOpenQuote} />} />
-            <Route path="/about" element={<AboutPage />} />
+            <Route path="/about" element={<AboutPage onOpenQuote={handleOpenQuote} />} />
+            <Route path="/about-us" element={<AboutPage onOpenQuote={handleOpenQuote} />} />
             <Route path="/products" element={<ProductsPage onOpenQuote={handleOpenQuote} />} />
             <Route
               path="/product/:slug"

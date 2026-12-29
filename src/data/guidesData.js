@@ -453,6 +453,84 @@ export const SUPPLY_GUIDES = [
       'Supplied bright annealed with controlled hardness for clean bending, flaring, and compression ferrule sealing.',
     ],
   },
+  {
+    slug: 'ms-pipe-fittings-ahmedabad',
+    breadcrumb: 'MS Pipe Fittings',
+    title: 'Mild Steel (MS) Elbows, Tees, Reducers, Flanges & Pipe Fittings in Ahmedabad',
+    seoTitle: 'MS Pipe Fittings Supplier in Ahmedabad | MS Elbows, Tees, Reducers & Flanges | Neutech',
+    seoDesc:
+      'Industrial MS Pipe Fittings in Ahmedabad: MS Elbows, Tees, Concentric & Eccentric Reducers, Stub Ends, Pipe Caps, Bends, Buttweld Fittings, Flanges, Couplings & Nipples.',
+    seoKeywords:
+      'MS pipe fittings supplier in Ahmedabad, MS elbow tee reducer Gujarat, mild steel buttweld fittings, MS flanges couplings nipples India',
+    subtitle:
+      'MS Elbows, Tees, Concentric/Eccentric Reducers, Stub Ends, Pipe Caps, Bends, Flanges, Couplings & Nipples for structural & utility lines.',
+    image: '/assets/prod_elbows.jpg',
+    categoryFilter: 'Stainless Steel Pipe Fittings',
+    highlights: [
+      'Buttweld Range: MS Elbows, MS Tees, Concentric & Eccentric Reducers, MS Stub Ends, Pipe Caps & Bends',
+      'Flanges & Screwed: MS Flanges, MS Couplings & MS Nipples for industrial utility piping',
+      'Applications: Fire-fighting headers, chilled water loops, structural lines & general engineering',
+    ],
+    body: [
+      'Alongside our core stainless steel inventory, Neutech Pipe Fittings supports industrial buyers in Ahmedabad and Gujarat with Mild Steel (MS) butt-weld fittings, bends, flanges, couplings, and nipples tailored for utility and structural piping.',
+    ],
+    faqs: [
+      {
+        q: 'Which MS pipe fitting shapes can be ordered with stainless BOMs?',
+        a: 'Buyers can source MS Elbows, Tees, Concentric/Eccentric Reducers, Stub Ends, Pipe Caps, Bends, MS Flanges, Couplings, and Nipples upon enquiry.',
+      },
+    ],
+  },
+  {
+    slug: 'carbon-steel-pipe-fittings-ahmedabad',
+    breadcrumb: 'Carbon Steel Pipe Fittings',
+    title: 'Carbon Steel Pipe Fittings (ASTM A234 WPB) Supplier in Ahmedabad',
+    seoTitle: 'Carbon Steel Pipe Fittings Supplier | ASTM A234 WPB Elbows, Tees & Flanges | Neutech',
+    seoDesc:
+      'ASTM A234 WPB Carbon Steel Seamless & Buttweld Fittings in Ahmedabad: Carbon Steel Elbows, Tees, Reducers, Flanges & Pipe Caps.',
+    seoKeywords:
+      'carbon steel pipe fittings supplier, ASTM A234 WPB fittings Ahmedabad, CS buttweld fittings India, carbon steel elbow tee reducer flange',
+    subtitle:
+      'ASTM A234 WPB Carbon Steel Seamless & Buttweld Elbows, Tees, Reducers, Flanges & End Caps for high-pressure steam and oil lines.',
+    image: '/assets/prod_reducers.jpg',
+    categoryFilter: 'Stainless Steel Pipe Fittings',
+    highlights: [
+      'Grade & Standard: ASTM A234 WPB Seamless & Welded Carbon Steel Fittings',
+      'Product Lineup: CS Buttweld Fittings, Carbon Steel Elbows, Tees, Reducers, Flanges & Pipe Caps',
+      'Suitable for boilers, refinery steam headers, oil & gas, and heavy industrial pipelines',
+    ],
+    body: [
+      'For high-pressure and high-temperature utility pipelines where carbon steel specifications are engineered alongside stainless headers, Neutech Pipe Fittings assists EPC contractors with ASTM A234 WPB elbows, tees, reducers, caps, and forged flanges.',
+    ],
+    faqs: [
+      {
+        q: 'Do you supply ASTM A234 WPB seamless carbon steel fittings?',
+        a: 'Yes, ASTM A234 WPB seamless butt-weld elbows, tees, reducers, pipe caps, and companion flanges are available upon specification review.',
+      },
+    ],
+  },
+  {
+    slug: 'gi-pipes-fittings-ahmedabad',
+    breadcrumb: 'GI Pipes & Fittings',
+    title: 'Galvanized Iron (GI) Pipes, Square Pipes & Fittings in Ahmedabad',
+    seoTitle: 'GI Pipes and Fittings Supplier in Ahmedabad | Elbows, Tees, Unions & Sockets | Neutech',
+    seoDesc:
+      'GI Pipes, GI Square Pipes, GI Elbows, Tees, Sockets, Nipples, Unions, Couplings & Pipe Accessories for commercial water & infrastructure projects in Ahmedabad.',
+    seoKeywords:
+      'GI pipes and fittings supplier Ahmedabad, GI square pipe Gujarat, GI elbow tee union socket nipple, galvanized pipe accessories',
+    subtitle:
+      'Zinc-coated GI Round & Square Pipes paired with GI Elbows, Tees, Sockets, Nipples, Unions, Couplings & Pipe Accessories.',
+    image: '/assets/prod_pipes.jpg',
+    categoryFilter: 'Stainless Steel Pipes & Tubes',
+    highlights: [
+      'Pipes: Galvanized Iron (GI) Round Pipes & GI Square Pipes for corrosion-shielded framing',
+      'Fittings: GI Elbows, GI Tees, GI Sockets, GI Nipples, GI Unions & GI Couplings',
+      'Accessories: GI Pipe Accessories for plumbing, HVAC, solar mounting & industrial water supply',
+    ],
+    body: [
+      'Neutech Pipe Fittings provides galvanized iron pipes and threaded GI pipe fittings for water distribution, HVAC chillers, fire-protection networks, and utility infrastructure.',
+    ],
+  },
 ];
 
 export function getGuideBySlug(slug) {

@@ -62,6 +62,7 @@ for (const g of SUPPLY_GUIDES) {
 // 2. Build automated sitemap.xml
 const urlEntries = [
   { loc: `${SITE_URL}/`, freq: 'weekly', priority: '1.0' },
+  { loc: `${SITE_URL}/about-us`, freq: 'monthly', priority: '0.8' },
   { loc: `${SITE_URL}/about`, freq: 'monthly', priority: '0.8' },
   { loc: `${SITE_URL}/products`, freq: 'weekly', priority: '0.9' },
   { loc: `${SITE_URL}/certifications`, freq: 'monthly', priority: '0.8' },
