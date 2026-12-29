@@ -1,0 +1,6 @@
+# robots.txt for NEUTECH PIPE FITTINGS
+User-agent: *
+Allow: /
+
+Sitemap: https://neutechpipefitting.github.io/sitemap.xml
+Crawl-delay: 1

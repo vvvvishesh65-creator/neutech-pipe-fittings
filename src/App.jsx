@@ -1,0 +1,293 @@
+import React, { useState, useEffect, Suspense, lazy } from 'react';
+import { Routes, Route, Navigate, useLocation, useParams } from 'react-router-dom';
+import Navbar from './components/Navbar';
+import Footer from './components/Footer';
+import FloatingActions from './components/FloatingActions';
+import QuoteModal from './components/QuoteModal';
+import HomePage from './pages/HomePage';
+import { getProductBySlug } from './data/productsData';
+import { getBlogById } from './data/blogsData';
+import { SUPPLY_GUIDES, getGuideBySlug } from './data/guidesData';
+import { COMPANY, FAQS } from './data/siteData';
+
+const AboutPage = lazy(() => import('./pages/AboutPage'));
+const ProductsPage = lazy(() => import('./pages/ProductsPage'));
+const ProductDetailPage = lazy(() => import('./pages/ProductDetailPage'));
+const EngineeringPage = lazy(() => import('./pages/EngineeringPage'));
+const BlogsPage = lazy(() => import('./pages/BlogsPage'));
+const GuidePage = lazy(() => import('./pages/GuidePage'));
+const ContactPage = lazy(() => import('./pages/ContactPage'));
+const NotFoundPage = lazy(() => import('./pages/NotFoundPage'));
+
+const ROUTE_SEO = {
+  '/': {
+    title: 'NEUTECH PIPE FITTINGS | Stainless Steel Pipes, Flanges, Valves & Duplex Fittings Manufacturer',
+    desc: 'Leading manufacturer & supplier of high-quality stainless steel products including SS pipes, flanges, valves, fittings, tubes, sheets & Duplex 2205 components in Ahmedabad, Gujarat, India.',
+    keywords: 'stainless steel products, ss pipes Ahmedabad, Duplex 2205 pipe caps, stainless steel flanges Gujarat, Neutech Pipe Fittings',
+  },
+  '/about': {
+    title: 'About Us | Neutech Pipe Fittings LLP (Rakhial, Ahmedabad Est. 2014)',
+    desc: 'Established in 2014 in Ahmedabad, Gujarat — leading manufacturer & supplier of premium stainless steel pipes, fittings, flanges, valves, and Duplex 2205 solutions.',
+    keywords: 'Neutech Pipe Fittings LLP, Rakhial Industrial Estate Ahmedabad, stainless steel manufacturer Gujarat',
+  },
+  '/products': {
+    title: '96+ Stainless Steel & Duplex 2205 Products Catalog | Neutech Pipe Fittings',
+    desc: 'Browse 96 stainless steel pipes, butt-weld fittings, Duplex 2205 caps, flanges, valves, sheets, rods, fasteners & sanitary components from Neutech Pipe Fittings, Ahmedabad.',
+    keywords: 'SS 304 316L 321 Duplex 2205 catalog, ASTM A312 pipes, ASTM A403 fittings, ASME B16.5 flanges Ahmedabad',
+  },
+  '/engineering': {
+    title: 'SS Pipe Weight Calculator, Schedule Charts & Engineering FAQs | Neutech',
+    desc: 'SS Pipe Weight Calculator, stainless steel chemical composition table, ASME B36.19M schedule chart, ASTM A403 vs A182 guide, and technical FAQs.',
+    keywords: 'stainless steel pipe weight calculator, ASME B36.19M chart, SS 304 316L chemical composition, ASTM A403 vs A182',
+  },
+  '/blogs': {
+    title: 'Technical Blogs & Stainless Steel Engineering Insights | Neutech Pipe Fittings',
+    desc: 'Practical metallurgical & piping engineering articles covering Duplex 2205 caps, ASME B16.9 vs B16.11 fittings, pipe schedules, and SS flange sealing.',
+    keywords: 'stainless steel piping blog, Duplex 2205 engineering guide, ASME B16.9 vs B16.11 article, SS 304 vs 316L',
+  },
+  '/contact': {
+    title: 'Contact Neutech Pipe Fittings LLP | Rakhial, Ahmedabad Quote Desk',
+    desc: 'Contact Neutech Pipe Fittings LLP at 14 Durga Ind Estate, Rakhial, Ahmedabad 380023. Call +91 8460758259 or email neutechpipesfittings@gmail.com.',
+    keywords: 'contact Neutech Pipe Fittings, Ahmedabad stainless steel quote, Rakhial Industrial Estate',
+  },
+};
+
+function setMetaAttr(selector, attr, value) {
+  if (!value) return;
+  const el = document.querySelector(selector);
+  if (el) el.setAttribute(attr, value);
+}
+
+function ScrollAndSeoManager() {
+  const { pathname, hash } = useLocation();
+
+  useEffect(() => {
+    const cleanPath = pathname === '/' ? '/' : pathname.replace(/\/+$/, '');
+    const siteBase = COMPANY.siteUrl;
+    let seo = ROUTE_SEO[cleanPath] || ROUTE_SEO['/'];
+    let ogType = 'website';
+    let ogImage = `${siteBase}${COMPANY.logo}`;
+    let structuredData = null;
+
+    if (cleanPath.startsWith('/product/')) {
+      const slug = cleanPath.replace('/product/', '').split('/')[0];
+      const product = getProductBySlug(slug);
+      if (product) {
+        seo = {
+          title: `${product.name} (${product.material}) | ${product.category} | Neutech Pipe Fittings`,
+          desc: `${product.summary} Stocked in ${product.material} (${product.specs?.Standards || 'ASTM / ASME'}) at Neutech Pipe Fittings LLP, Ahmedabad.`,
+          keywords: `${product.name}, ${product.material}, ${product.category}, ${product.specs?.Standards || ''}, Neutech Pipe Fittings Ahmedabad`,
+        };
+        ogImage = `${siteBase}${product.image}`;
+        structuredData = [
+          {
+            '@context': 'https://schema.org',
+            '@type': 'Product',
+            name: product.name,
+            description: product.summary,
+            image: ogImage,
+            category: product.category,
+            material: product.material,
+            brand: { '@type': 'Brand', name: COMPANY.name },
+            manufacturer: { '@type': 'Organization', name: COMPANY.legalName },
+          },
+          {
+            '@context': 'https://schema.org',
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteBase}/` },
+              { '@type': 'ListItem', position: 2, name: 'Products', item: `${siteBase}/products` },
+              { '@type': 'ListItem', position: 3, name: product.name, item: `${siteBase}${cleanPath}` },
+            ],
+          },
+        ];
+      }
+    } else if (cleanPath.startsWith('/blogs/')) {
+      const blogId = cleanPath.replace('/blogs/', '').split('/')[0];
+      const post = getBlogById(blogId);
+      if (post) {
+        ogType = 'article';
+        ogImage = `${siteBase}${post.image}`;
+        seo = {
+          title: post.seoTitle || `${post.title} | Neutech Technical Blog`,
+          desc: post.metaDescription || post.excerpt,
+          keywords: post.keywords || '',
+        };
+        const graphs = [
+          {
+            '@context': 'https://schema.org',
+            '@type': 'Article',
+            headline: post.title,
+            description: seo.desc,
+            image: ogImage,
+            author: { '@type': 'Organization', name: COMPANY.legalName },
+            publisher: { '@type': 'Organization', name: COMPANY.name },
+            mainEntityOfPage: `${siteBase}${cleanPath}`,
+          },
+        ];
+        if (post.faqs?.length) {
+          graphs.push({
+            '@context': 'https://schema.org',
+            '@type': 'FAQPage',
+            mainEntity: post.faqs.map((f) => ({
+              '@type': 'Question',
+              name: f.q,
+              acceptedAnswer: { '@type': 'Answer', text: f.a },
+            })),
+          });
+        }
+        structuredData = graphs;
+      }
+    } else {
+      const guideSlug = cleanPath.replace(/^\//, '');
+      const guide = getGuideBySlug(guideSlug);
+      if (guide) {
+        seo = { title: guide.seoTitle, desc: guide.seoDesc, keywords: guide.seoKeywords };
+        ogImage = `${siteBase}${guide.image}`;
+        structuredData = guide.faqs?.length
+          ? {
+              '@context': 'https://schema.org',
+              '@type': 'FAQPage',
+              mainEntity: guide.faqs.map((f) => ({
+                '@type': 'Question',
+                name: f.q,
+                acceptedAnswer: { '@type': 'Answer', text: f.a },
+              })),
+            }
+          : null;
+      } else if (cleanPath === '/engineering') {
+        structuredData = {
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: FAQS.map((f) => ({
+            '@type': 'Question',
+            name: f.q,
+            acceptedAnswer: { '@type': 'Answer', text: f.a },
+          })),
+        };
+      }
+    }
+
+    document.title = seo.title;
+    setMetaAttr('meta[name="description"]', 'content', seo.desc);
+    setMetaAttr('meta[name="keywords"]', 'content', seo.keywords);
+    setMetaAttr('link[rel="canonical"]', 'href', `${siteBase}${cleanPath}`);
+    setMetaAttr('meta[property="og:url"]', 'content', `${siteBase}${cleanPath}`);
+    setMetaAttr('meta[property="og:type"]', 'content', ogType);
+    setMetaAttr('meta[property="og:title"]', 'content', seo.title);
+    setMetaAttr('meta[property="og:description"]', 'content', seo.desc);
+    setMetaAttr('meta[property="og:image"]', 'content', ogImage);
+    setMetaAttr('meta[name="twitter:title"]', 'content', seo.title);
+    setMetaAttr('meta[name="twitter:description"]', 'content', seo.desc);
+    setMetaAttr('meta[name="twitter:image"]', 'content', ogImage);
+
+    const existingJsonLd = document.getElementById('dynamic-route-jsonld');
+    if (structuredData) {
+      const scriptEl = existingJsonLd || document.createElement('script');
+      scriptEl.id = 'dynamic-route-jsonld';
+      scriptEl.type = 'application/ld+json';
+      scriptEl.textContent = JSON.stringify(structuredData);
+      if (!existingJsonLd) document.head.appendChild(scriptEl);
+    } else if (existingJsonLd) {
+      existingJsonLd.remove();
+    }
+
+    if (hash) {
+      setTimeout(() => {
+        const el = document.getElementById(hash.replace('#', ''));
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      }, 60);
+    } else {
+      window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+    }
+  }, [pathname, hash]);
+
+  return null;
+}
+
+function LegacyProductsRedirect() {
+  const { search } = useLocation();
+  return <Navigate to={`/products${search || ''}`} replace />;
+}
+
+function LegacyProductDetailRedirect() {
+  const { slug } = useParams();
+  return <Navigate to={`/product/${slug}`} replace />;
+}
+
+export default function App() {
+  const [quoteModal, setQuoteModal] = useState({
+    open: false,
+    product: 'General Stainless Steel Inquiry',
+  });
+
+  const handleOpenQuote = (productName = 'General Stainless Steel Inquiry') => {
+    setQuoteModal({ open: true, product: productName });
+  };
+
+  const handleCloseQuote = () => {
+    setQuoteModal((prev) => ({ ...prev, open: false }));
+  };
+
+  return (
+    <>
+      <ScrollAndSeoManager />
+      <Navbar onOpenQuote={handleOpenQuote} />
+
+      <main>
+        <Suspense
+          fallback={
+            <div style={{ padding: '180px 20px 100px', textAlign: 'center', color: '#7a8296' }}>
+              Loading Neutech Pipe Fittings...
+            </div>
+          }
+        >
+          <Routes>
+            <Route path="/" element={<HomePage onOpenQuote={handleOpenQuote} />} />
+            <Route path="/about" element={<AboutPage />} />
+            <Route path="/products" element={<ProductsPage onOpenQuote={handleOpenQuote} />} />
+            <Route
+              path="/product/:slug"
+              element={<ProductDetailPage onOpenQuote={handleOpenQuote} />}
+            />
+            <Route
+              path="/engineering"
+              element={<EngineeringPage onOpenQuote={handleOpenQuote} />}
+            />
+            <Route path="/blogs" element={<BlogsPage onOpenQuote={handleOpenQuote} />} />
+            <Route path="/blogs/:id" element={<BlogsPage onOpenQuote={handleOpenQuote} />} />
+            <Route path="/contact" element={<ContactPage />} />
+
+            {SUPPLY_GUIDES.map((guide) => (
+              <Route
+                key={guide.slug}
+                path={`/${guide.slug}`}
+                element={<GuidePage slug={guide.slug} onOpenQuote={handleOpenQuote} />}
+              />
+            ))}
+
+            {/* Legacy static URL compatibility */}
+            <Route path="/index.html" element={<Navigate to="/" replace />} />
+            <Route path="/about/index.html" element={<Navigate to="/about" replace />} />
+            <Route path="/contact/index.html" element={<Navigate to="/contact" replace />} />
+            <Route path="/engineering/index.html" element={<Navigate to="/engineering" replace />} />
+            <Route path="/products/*" element={<LegacyProductsRedirect />} />
+            <Route path="/product/:slug/index.html" element={<LegacyProductDetailRedirect />} />
+
+            <Route path="*" element={<NotFoundPage />} />
+          </Routes>
+        </Suspense>
+      </main>
+
+      <Footer />
+      <FloatingActions />
+      <QuoteModal
+        open={quoteModal.open}
+        initialProduct={quoteModal.product}
+        onClose={handleCloseQuote}
+      />
+    </>
+  );
+}
