@@ -16,6 +16,11 @@ const ProductDetailPage = lazy(() => import('./pages/ProductDetailPage'));
 const EngineeringPage = lazy(() => import('./pages/EngineeringPage'));
 const BlogsPage = lazy(() => import('./pages/BlogsPage'));
 const GuidePage = lazy(() => import('./pages/GuidePage'));
+const CertificationsPage = lazy(() => import('./pages/CertificationsPage'));
+const CataloguesPage = lazy(() => import('./pages/CataloguesPage'));
+const FaqsPage = lazy(() => import('./pages/FaqsPage'));
+const TestimonialsPage = lazy(() => import('./pages/TestimonialsPage'));
+const SupplyNetworkPage = lazy(() => import('./pages/SupplyNetworkPage'));
 const ContactPage = lazy(() => import('./pages/ContactPage'));
 const NotFoundPage = lazy(() => import('./pages/NotFoundPage'));
 
@@ -44,6 +49,31 @@ const ROUTE_SEO = {
     title: 'Technical Blogs & Stainless Steel Engineering Insights | Neutech Pipe Fittings',
     desc: 'Practical metallurgical & piping engineering articles covering Duplex 2205 caps, ASME B16.9 vs B16.11 fittings, pipe schedules, and SS flange sealing.',
     keywords: 'stainless steel piping blog, Duplex 2205 engineering guide, ASME B16.9 vs B16.11 article, SS 304 vs 316L',
+  },
+  '/certifications': {
+    title: 'Certifications, EN 10204 3.1 MTC & PMI Testing | Neutech Pipe Fittings',
+    desc: '99% Quality Assured manufacturing: EN 10204 3.1 Mill Test Certificates, 100% PMI alloy testing, hydrostatic checks, and TUV/SGS/EIL support.',
+    keywords: 'EN 10204 3.1 MTC, PMI testing stainless steel, TUV SGS inspection Gujarat, Neutech quality assurance',
+  },
+  '/branches': {
+    title: 'Manufacturing Facility & Pan-India Supply Network | Neutech Ahmedabad',
+    desc: 'Headquartered in Rakhial Industrial Estate, Ahmedabad serving Gujarat GIDC corridors, Pan-India EPC sites, and global export markets.',
+    keywords: 'Neutech Rakhial Ahmedabad, stainless steel supplier Gujarat Ankleshwar Bharuch Vadodara',
+  },
+  '/catalogues': {
+    title: 'Download 2026 Engineering Catalogue (PDF) & Grade Matrix | Neutech',
+    desc: 'Download the official Neutech Pipe Fittings 2026 PDF product catalogue and compare SS 304, 316L, 321, 904L & Duplex 2205 grades.',
+    keywords: 'Neutech Pipe Fittings PDF catalogue, stainless steel fittings catalog 2026, Duplex 2205 brochure',
+  },
+  '/faqs': {
+    title: 'Frequently Asked Questions | Neutech Pipe Fittings LLP Ahmedabad',
+    desc: 'Answers on stocked stainless steel grades, EN 10204 3.1 MTCs, PMI verification, custom bore orders, and seaworthy packaging.',
+    keywords: 'Neutech Pipe Fittings FAQs, stainless steel fittings MOQ dispatch, PMI MTC questions',
+  },
+  '/testimonials': {
+    title: 'Client Reviews & Testimonials | Neutech Pipe Fittings LLP',
+    desc: 'Rated 4.8/5 across 150+ verified industrial reviews serving 800+ clients across oil & gas, chemical, pharmaceutical, and marine piping.',
+    keywords: 'Neutech Pipe Fittings reviews, stainless steel manufacturer testimonials Ahmedabad',
   },
   '/contact': {
     title: 'Contact Neutech Pipe Fittings LLP | Rakhial, Ahmedabad Quote Desk',
@@ -144,17 +174,36 @@ function ScrollAndSeoManager() {
       if (guide) {
         seo = { title: guide.seoTitle, desc: guide.seoDesc, keywords: guide.seoKeywords };
         ogImage = `${siteBase}${guide.image}`;
-        structuredData = guide.faqs?.length
-          ? {
-              '@context': 'https://schema.org',
-              '@type': 'FAQPage',
-              mainEntity: guide.faqs.map((f) => ({
-                '@type': 'Question',
-                name: f.q,
-                acceptedAnswer: { '@type': 'Answer', text: f.a },
-              })),
-            }
-          : null;
+        const guideGraphs = [
+          {
+            '@context': 'https://schema.org',
+            '@type': 'WebPage',
+            name: guide.title,
+            description: guide.seoDesc,
+            url: `${siteBase}${cleanPath}`,
+          },
+          {
+            '@context': 'https://schema.org',
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteBase}/` },
+              { '@type': 'ListItem', position: 2, name: 'Products', item: `${siteBase}/products` },
+              { '@type': 'ListItem', position: 3, name: guide.breadcrumb, item: `${siteBase}${cleanPath}` },
+            ],
+          },
+        ];
+        if (guide.faqs?.length) {
+          guideGraphs.push({
+            '@context': 'https://schema.org',
+            '@type': 'FAQPage',
+            mainEntity: guide.faqs.map((f) => ({
+              '@type': 'Question',
+              name: f.q,
+              acceptedAnswer: { '@type': 'Answer', text: f.a },
+            })),
+          });
+        }
+        structuredData = guideGraphs;
       } else if (cleanPath === '/engineering') {
         structuredData = {
           '@context': 'https://schema.org',
@@ -258,6 +307,23 @@ export default function App() {
             />
             <Route path="/blogs" element={<BlogsPage onOpenQuote={handleOpenQuote} />} />
             <Route path="/blogs/:id" element={<BlogsPage onOpenQuote={handleOpenQuote} />} />
+            <Route
+              path="/certifications"
+              element={<CertificationsPage onOpenQuote={handleOpenQuote} />}
+            />
+            <Route
+              path="/branches"
+              element={<SupplyNetworkPage onOpenQuote={handleOpenQuote} />}
+            />
+            <Route
+              path="/catalogues"
+              element={<CataloguesPage onOpenQuote={handleOpenQuote} />}
+            />
+            <Route path="/faqs" element={<FaqsPage onOpenQuote={handleOpenQuote} />} />
+            <Route
+              path="/testimonials"
+              element={<TestimonialsPage onOpenQuote={handleOpenQuote} />}
+            />
             <Route path="/contact" element={<ContactPage />} />
 
             {SUPPLY_GUIDES.map((guide) => (

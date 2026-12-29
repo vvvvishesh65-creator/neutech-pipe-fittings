@@ -2126,3 +2126,20 @@ img {
     grid-template-columns: 1fr;
   }
 }
+
+/* ==================== RESPONSIVE 4-COLUMN SEO FOOTER ==================== */
+.footer-grid.footer-grid-seo {
+  grid-template-columns: 1.1fr 0.75fr 1.6fr 1fr;
+}
+
+@media (max-width: 1120px) {
+  .footer-grid.footer-grid-seo {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .footer-grid.footer-grid-seo {
+    grid-template-columns: 1fr;
+  }
+}

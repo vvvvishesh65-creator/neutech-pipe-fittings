@@ -64,8 +64,13 @@ const urlEntries = [
   { loc: `${SITE_URL}/`, freq: 'weekly', priority: '1.0' },
   { loc: `${SITE_URL}/about`, freq: 'monthly', priority: '0.8' },
   { loc: `${SITE_URL}/products`, freq: 'weekly', priority: '0.9' },
+  { loc: `${SITE_URL}/certifications`, freq: 'monthly', priority: '0.8' },
+  { loc: `${SITE_URL}/branches`, freq: 'monthly', priority: '0.8' },
+  { loc: `${SITE_URL}/catalogues`, freq: 'monthly', priority: '0.8' },
   { loc: `${SITE_URL}/engineering`, freq: 'monthly', priority: '0.9' },
   { loc: `${SITE_URL}/blogs`, freq: 'daily', priority: '0.9' },
+  { loc: `${SITE_URL}/faqs`, freq: 'monthly', priority: '0.7' },
+  { loc: `${SITE_URL}/testimonials`, freq: 'monthly', priority: '0.7' },
   { loc: `${SITE_URL}/contact`, freq: 'monthly', priority: '0.8' },
   ...SUPPLY_GUIDES.map((g) => ({
     loc: `${SITE_URL}/${g.slug}`,

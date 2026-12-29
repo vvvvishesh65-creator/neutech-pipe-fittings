@@ -1,7 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { MapPin, Phone, Mail, Facebook, Linkedin, Instagram, MessageCircle } from 'lucide-react';
+import { MapPin, Phone, Mail, Facebook, Linkedin, Instagram, MessageCircle, FileDown } from 'lucide-react';
 import { COMPANY } from '../data/siteData';
+import { SUPPLY_GUIDES } from '../data/guidesData';
 
 function SocialIcon({ label }) {
   if (label === 'Facebook') return <Facebook size={15} />;
@@ -13,7 +14,8 @@ function SocialIcon({ label }) {
 export default function Footer() {
   return (
     <footer className="footer-enrich">
-      <div className="w-container footer-grid">
+      <div className="w-container footer-grid footer-grid-seo">
+        {/* Column 1: Brand & Contact Summary */}
         <div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
             <img
@@ -45,42 +47,43 @@ export default function Footer() {
           </div>
         </div>
 
+        {/* Column 2: Quick Links (Matching Uploaded Reference Image 1) */}
         <div className="footer-col">
-          <h5>Company</h5>
+          <h5>Quick Links</h5>
           <ul>
             <li><Link to="/">Home</Link></li>
-            <li><Link to="/about">Our Story (Est. 2014)</Link></li>
-            <li><Link to="/products">All Products (96)</Link></li>
-            <li><Link to="/blogs">Technical Blogs</Link></li>
-            <li><Link to="/engineering">Engineering &amp; Tools</Link></li>
-            <li><Link to="/contact">Request Quote</Link></li>
-            <li><a href={COMPANY.cataloguePdf} download>2026 PDF Catalogue</a></li>
+            <li><Link to="/about">About us</Link></li>
+            <li><Link to="/products">Products</Link></li>
+            <li><Link to="/certifications">Certifications &amp; PMI</Link></li>
+            <li><Link to="/branches">Supply Network</Link></li>
+            <li><Link to="/catalogues">Download Catalogue</Link></li>
+            <li><Link to="/blogs">Technical Insights</Link></li>
+            <li><Link to="/faqs">FAQ&apos;s</Link></li>
+            <li><Link to="/testimonials">Testimonials</Link></li>
+            <li><Link to="/contact">Contact us</Link></li>
           </ul>
         </div>
 
+        {/* Column 3: 2-Column SEO Product Guides (Matching Uploaded Reference Image 2) */}
         <div className="footer-col">
-          <h5>Supply Guides</h5>
-          <ul>
-            <li><Link to="/ss-pipes-tubes-ahmedabad">SS Pipes &amp; Tubes</Link></li>
-            <li><Link to="/duplex-2205-fittings-manufacturer">Duplex 2205 Fittings</Link></li>
-            <li><Link to="/ss-buttweld-fittings-ahmedabad">Buttweld Elbows &amp; Tees</Link></li>
-            <li><Link to="/ss-flanges-manufacturer-ahmedabad">SS Flanges (150#–2500#)</Link></li>
-            <li><Link to="/ss-valves-clamps-fasteners-ahmedabad">Valves, Clamps &amp; Bolts</Link></li>
-            <li><Link to="/ss-sheets-plates-coils-ahmedabad">Sheets, Plates &amp; Coils</Link></li>
+          <h5>Product Guides (Ahmedabad)</h5>
+          <ul
+            style={{
+              display: 'grid',
+              gridTemplateColumns: 'repeat(2, minmax(0, 1fr))',
+              gap: '6px 14px',
+              fontSize: '0.82rem',
+            }}
+          >
+            {SUPPLY_GUIDES.map((g) => (
+              <li key={g.slug}>
+                <Link to={`/${g.slug}`}>{g.breadcrumb}</Link>
+              </li>
+            ))}
           </ul>
         </div>
 
-        <div className="footer-col">
-          <h5>Engineering Tools</h5>
-          <ul>
-            <li><Link to="/engineering#calculator">SS Pipe Weight Calculator</Link></li>
-            <li><Link to="/engineering#composition">Chemical Composition Table</Link></li>
-            <li><Link to="/engineering#schedule">ASME B36.19M Pipe Chart</Link></li>
-            <li><Link to="/engineering#guides">Buttweld vs Forged Guide</Link></li>
-            <li><Link to="/engineering#faqs">Technical FAQs</Link></li>
-          </ul>
-        </div>
-
+        {/* Column 4: Contact Info & Engineering Links */}
         <div className="footer-col">
           <h5>Contact Us</h5>
           <div className="footer-contact-line">
@@ -94,6 +97,19 @@ export default function Footer() {
           <div className="footer-contact-line">
             <Mail size={15} color="#43c59e" style={{ flexShrink: 0, marginTop: 3 }} />
             <a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a>
+          </div>
+          <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', marginTop: 14 }}>
+            <Link to="/engineering#calculator" className="btn-gold-pill" style={{ padding: '7px 14px', fontSize: '0.76rem' }}>
+              Weight Calculator
+            </Link>
+            <a
+              href={COMPANY.cataloguePdf}
+              download
+              className="btn-enrich btn-mint"
+              style={{ height: 32, padding: '0 12px', fontSize: '0.74rem', borderRadius: 999 }}
+            >
+              <FileDown size={13} /> PDF
+            </a>
           </div>
         </div>
       </div>

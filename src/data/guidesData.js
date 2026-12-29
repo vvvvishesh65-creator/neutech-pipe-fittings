@@ -1,10 +1,9 @@
 export const SUPPLY_GUIDES = [
   {
     slug: 'ss-pipes-tubes-ahmedabad',
-    breadcrumb: 'SS Pipes & Tubes (Ahmedabad)',
+    breadcrumb: 'Stainless Steel Pipes',
     title: 'Stainless Steel Pipes & Tubes Manufacturer in Ahmedabad',
-    seoTitle:
-      'Stainless Steel Pipes & Tubes Supplier in Ahmedabad | Seamless & ERW SS 304/316L | Neutech',
+    seoTitle: 'Stainless Steel Pipes & Tubes Supplier in Ahmedabad | SS 304/316L | Neutech',
     seoDesc:
       'Direct supply of Seamless, Welded, ERW, Mirror & Instrumentation Stainless Steel Pipes & Tubes in SS 304, 316L, 321 & Duplex 2205 from Rakhial, Ahmedabad.',
     seoKeywords:
@@ -17,34 +16,78 @@ export const SUPPLY_GUIDES = [
       'Grades: SS 304, 304L, 316, 316L, 321, 347, 904L & Duplex UNS S32205',
       'Standards: ASTM A312, ASTM A213, ASTM A269, ASME B36.19M / B36.10M',
       'Size Range: 1/2" NB to 48" NB | Schedules: Sch 5S, 10S, 40S, 80S, 160 & XXS',
-      'Finishes: Pickled & Passivated, Bright Annealed, 600-Grit Mirror Polish',
-      'Quality: Dimensional Inspection, Hydrostatic Check & EN 10204 3.1 MTC / PMI on Request',
+      'Quality: Dimensional Inspection, Hydrostatic Check & EN 10204 3.1 MTC / PMI',
     ],
     body: [
-      'Established in 2014 at 14 Durga Industrial Estate, Nagarvel Hanuman Road, Rakhial, Ahmedabad, Neutech Pipe Fittings LLP supplies precision stainless steel pipes and tubes for oil & gas, pharmaceutical, chemical, food processing, and marine systems.',
-      'We maintain ready-stock random/cut lengths with protective plastic end caps and export-grade packaging across Ahmedabad, Vadodara, Ankleshwar, Bharuch, Vapi, Surat, and pan-India industrial corridors.',
+      'Established in 2014 at 14 Durga Industrial Estate, Rakhial, Ahmedabad, Neutech Pipe Fittings LLP supplies precision stainless steel pipes and tubes for oil & gas, pharmaceutical, chemical, food processing, and marine systems.',
     ],
     faqs: [
       {
         q: 'Do you supply both seamless and ERW welded stainless pipes?',
         a: 'Yes. We supply ASTM A312 Seamless Pipes, Welded Pipes, SS ERW Pipes, Instrumentation Tubes, and Mirror-Polished Tubes in standard and custom schedules.',
       },
+    ],
+  },
+  {
+    slug: 'ss-pipe-supplier-ahmedabad',
+    breadcrumb: 'SS Pipe Supplier Ahmedabad',
+    title: 'Leading SS Pipe Supplier in Ahmedabad & Gujarat',
+    seoTitle: 'SS Pipe Supplier in Ahmedabad & Gujarat | Neutech Pipe Fittings LLP',
+    seoDesc:
+      'Serving Ahmedabad, Rakhial, Ankleshwar, Bharuch, Vadodara, Vapi, Surat & pan-India with certified SS 304, 316L, 321 & Duplex 2205 pipes.',
+    seoKeywords:
+      'SS pipe supplier Ahmedabad, stainless steel supplier Ankleshwar Bharuch, Gujarat industrial SS pipes Rakhial',
+    subtitle:
+      'Serving Rakhial, Naroda, Vatva, Ankleshwar, Bharuch, Vadodara, Vapi, Surat & pan-India EPC projects since 2014.',
+    image: '/media/categories/ss_pipe_and_tubes_PaB3KpA.png',
+    categoryFilter: 'Stainless Steel Pipes & Tubes',
+    highlights: [
+      'Manufacturing Base: 14 Durga Ind Estate, Rakhial, Ahmedabad - 380023',
+      'Ready inventory across SS 304, 316, 316L, 321, 904L & Duplex 2205',
+      'Single-source BOM fulfillment: Pipes + Flanges + Fittings + Valves + Fasteners',
+      'Direct manufacturer pricing with 7–15 day custom fabrication dispatch',
+    ],
+    body: [
+      'Neutech Pipe Fittings supports industrial maintenance teams, chemical plants, and EPC contractors across Gujarat and pan-India with reliable stock and EN 10204 3.1 traceable pipes.',
+    ],
+    faqs: [
       {
-        q: 'Are pipes available with EN 10204 3.1 Test Certificates?',
-        a: 'Yes, EN 10204 3.1 Mill Test Certificates, PMI alloy checks, and hydrostatic inspection records are provided upon request.',
+        q: 'Do you support urgent dispatches across Gujarat GIDC estates?',
+        a: 'Yes, we provide prompt dispatch from Rakhial, Ahmedabad to Vatva, Naroda, Sanand, Ankleshwar, Bharuch, Vadodara, and Surat.',
       },
+    ],
+  },
+  {
+    slug: 'ss-seamless-erw-pipes-ahmedabad',
+    breadcrumb: 'Seamless & ERW Pipes',
+    title: 'ASTM A312 Seamless & ERW Stainless Steel Pipes',
+    seoTitle: 'ASTM A312 Seamless & ERW Stainless Steel Pipes | Neutech Ahmedabad',
+    seoDesc:
+      'Seamless SS 304 and Welded / ERW SS 316L industrial process pipes per ASTM A312 & ASME B36.19M stocked by Neutech Pipe Fittings.',
+    seoKeywords:
+      'ASTM A312 seamless SS 304 pipe, SS 316L welded ERW pipe Ahmedabad, stainless steel Sch 40S pipe',
+    subtitle:
+      'High-pressure seamless process piping and precision ERW/welded stainless pipes from 1/2" NB to 48" NB.',
+    image: '/assets/prod_pipes.jpg',
+    categoryFilter: 'Stainless Steel Pipes & Tubes',
+    highlights: [
+      'Seamless Pipes: SS 304, 304L, 316, 316L, 321 & Duplex 2205',
+      'Welded & ERW Pipes: Clean bead-rolled seams & annealed heat-treated finishes',
+      'Schedules: Sch 5S, 10S, 40S, 80S, 160 & XXS',
+    ],
+    body: [
+      'Choose ASTM A312 Seamless pipes for high-pressure steam and critical refinery service, or economical ERW/Welded stainless pipes for utility headers and structural lines.',
     ],
   },
   {
     slug: 'duplex-2205-fittings-manufacturer',
     breadcrumb: 'Duplex 2205 Fittings & Caps',
     title: 'Duplex 2205 (UNS S32205) Pipe Caps, Stub Ends, Elbows, Tees & Reducers',
-    seoTitle:
-      'Duplex 2205 Pipe Caps, Elbows, Tees & Stub Ends | ASTM A815 | Neutech Pipe Fittings',
+    seoTitle: 'Duplex 2205 Pipe Caps, Elbows, Tees & Stub Ends | ASTM A815 | Neutech',
     seoDesc:
-      'Flagship Duplex 2205 (UNS S32205) semi-ellipsoidal Pipe Caps, Long Stub Ends, 90° LR Elbows, Tees & Reducers per ASTM A815 / ASME B16.9 from Neutech Ahmedabad.',
+      'Flagship Duplex 2205 (UNS S32205) semi-ellipsoidal Pipe Caps, Long Stub Ends, 90° LR Elbows, Tees & Reducers per ASTM A815 / ASME B16.9.',
     seoKeywords:
-      'Duplex 2205 pipe cap, Duplex 2205 stub end, ASTM A815 UNS S32205 fittings manufacturer, offshore duplex fittings India, Rakhial Ahmedabad',
+      'Duplex 2205 pipe cap, Duplex 2205 stub end, ASTM A815 UNS S32205 fittings manufacturer, offshore duplex fittings India',
     subtitle:
       'High-strength ferritic-austenitic UNS S32205 butt-weld fittings engineered with PREN 34–36 and over 2× the yield strength of SS 316L.',
     image: '/assets/prod_caps.jpg',
@@ -53,138 +96,361 @@ export const SUPPLY_GUIDES = [
       'Grade: Duplex 2205 (UNS S32205 / S31803) — PREN 34–36 Chloride Resistance',
       'Lineup: Pipe Caps (1/2"–48" NB), Long Stub Ends (1/2"–16" NB), Elbows, Tees & Reducers',
       'Standards: ASTM A815, ASME B16.9, MSS SP-43 (Schedules 10S to 80)',
-      'Temperature Service Range: -50°C to +300°C for Offshore, Seawater & Chemical Service',
-      'Verification: Solution-Annealed, 100% PMI Verified & CNC-Beveled Butt-Weld Ends',
+      'Service Range: -50°C to +300°C for Offshore, Seawater & Chemical Service',
     ],
     body: [
-      'Neutech Pipe Fittings specializes in precision Duplex 2205 semi-ellipsoidal end caps, long/short lap-joint stub ends, long-radius elbows, equal/reducing tees, and concentric/eccentric reducers for marine desalination, offshore manifolds, and chemical reactors.',
-      'Direct manufacturing from Rakhial Industrial Estate ensures rapid availability for standard stock plus custom bore fabrication in 7–15 days.',
-    ],
-    faqs: [
-      {
-        q: 'What advantages does Duplex 2205 offer over SS 316L fittings?',
-        a: 'Duplex 2205 provides roughly twice the yield strength of SS 316L (~450 MPa vs ~205 MPa) and substantially higher resistance to chloride stress corrosion cracking and pitting (PREN 34–36).',
-      },
+      'Neutech Pipe Fittings specializes in precision Duplex 2205 semi-ellipsoidal end caps, long/short lap-joint stub ends, long-radius elbows, equal/reducing tees, and concentric/eccentric reducers.',
     ],
   },
   {
     slug: 'ss-buttweld-fittings-ahmedabad',
-    breadcrumb: 'Buttweld Elbows, Tees & Reducers',
+    breadcrumb: 'Buttweld Fittings',
     title: 'SS Buttweld Pipe Fittings Manufacturer in Ahmedabad',
-    seoTitle:
-      'Stainless Steel Elbows, Tees, Reducers, Nipples & Caps | ASME B16.9 | Neutech Ahmedabad',
+    seoTitle: 'Stainless Steel Buttweld Fittings | ASME B16.9 | Neutech Ahmedabad',
     seoDesc:
-      'ASME B16.9 / ASTM A403 Stainless Steel 90° Elbows, Equal Tees, Concentric & Eccentric Reducers, Barrel/Hex Nipples, Full Couplings & Weldolets in SS 304, 316L, 321, 347 & 904L.',
+      'ASME B16.9 / ASTM A403 Stainless Steel 90° Elbows, Equal Tees, Concentric & Eccentric Reducers, Stub Ends & Caps in SS 304, 316L, 321, 347 & 904L.',
     seoKeywords:
-      'stainless steel elbow tee reducer Ahmedabad, ASTM A403 WP316L fittings Gujarat, weldolet SS321, barrel nipple manufacturer Rakhial',
+      'stainless steel buttweld fittings Ahmedabad, ASTM A403 WP316L fittings, ASME B16.9 elbow tee reducer',
     subtitle:
-      'Complete ASME B16.9 / B16.11 lineup of 90° Elbows, Equal Tees, Concentric & Eccentric Reducers, Pipe Caps, Nipples, Couplings & Weldolets.',
+      'Complete ASME B16.9 / B16.28 / MSS SP-43 seamless and welded butt-weld fittings.',
     image: '/assets/prod_elbows.jpg',
     categoryFilter: 'Stainless Steel Pipe Fittings',
     highlights: [
       'Grades: SS 304, 304L, 316, 316L, 321, 347, 904L & Duplex 2205',
-      'Standards: ASTM A403 WP, ASME B16.9 / B16.11 / B16.28 / MSS SP-43',
-      'Sizes: 1/2" to 24" NB (Up to 48" NB Custom Welded) | Sch 10S to Sch XXS / 3000#',
-      'Clean CNC beveling & burr-free internal bore transitions',
+      'Standards: ASTM A403 WP / ASTM A815, ASME B16.9 / B16.28 / MSS SP-43',
+      'Sizes: 1/2" to 24" NB (Up to 48" NB Custom Welded) | Sch 10S to Sch XXS',
     ],
     body: [
-      'Neutech manufactures and supplies seamless and welded stainless steel butt-weld and screwed pipe fittings engineered for leak-free pipeline direction changes, branch takeoffs, and smooth diameter reductions.',
+      'CNC-beveled butt-weld fittings engineered for leak-free direction changes, branch takeoffs, and smooth diameter reductions.',
     ],
-    faqs: [
-      {
-        q: 'Which stainless grades are stocked in Neutech Pipe Fittings catalog?',
-        a: 'We stock fittings across SS 304, SS 316, SS 316L, SS 321, SS 347, SS 904L, and Duplex 2205.',
-      },
+  },
+  {
+    slug: 'ss-elbows-tees-reducers-ahmedabad',
+    breadcrumb: 'Elbows, Tees & Reducers',
+    title: 'Stainless Steel 90° Elbows, Equal Tees & Concentric/Eccentric Reducers',
+    seoTitle: 'SS 304/316L 90° Elbows, Equal Tees & Reducers | Neutech Pipe Fittings',
+    seoDesc:
+      '90° Long/Short Radius Elbows, Sanitary 90° Elbows, Equal/Reducing Tees, and Concentric & Eccentric Reducers in SS 304, 316, 316L, 904L & Duplex 2205.',
+    seoKeywords:
+      'SS 304 90 elbow, SS 316L reducer concentric eccentric, equal tee SS 904L, sanitary elbow 90 Ahmedabad',
+    subtitle:
+      'Precision-formed stainless elbows, equal tees, and concentric/eccentric reducers with uniform wall thickness.',
+    image: '/assets/prod_tees.jpg',
+    categoryFilter: 'Stainless Steel Pipe Fittings',
+    highlights: [
+      'Elbows: 90° & 45° LR/SR Elbows plus Sanitary Polished 90° Elbows',
+      'Tees: Equal & Reducing Tees in SS 304, SS 904L & Duplex 2205',
+      'Reducers: Concentric & Eccentric Reducers (1/2"x1/4" to 24"x12")',
+    ],
+    body: [
+      'Neutech forms seamless and welded elbows, tees, and reducers with smooth internal radii to minimize turbulence and erosion.',
+    ],
+  },
+  {
+    slug: 'ss-stub-ends-manufacturer-ahmedabad',
+    breadcrumb: 'Long & Short Stub Ends',
+    title: 'Long & Short Lap-Joint Stub Ends (ASME B16.9 / MSS SP-43)',
+    seoTitle: 'SS & Duplex 2205 Long & Short Stub Ends Manufacturer | Neutech Ahmedabad',
+    seoDesc:
+      'Long Pattern (ASME B16.9) and Short Pattern (MSS SP-43) Stainless Steel & Duplex 2205 Stub Ends for lap-joint flanged assemblies.',
+    seoKeywords:
+      'Duplex 2205 long stub end, short stub end MSS SP-43, lap joint stub end Ahmedabad',
+    subtitle:
+      'Rapid-dismantling Long & Short Pattern Stub Ends for process manifolds, pharma CIP skids, and offshore piping.',
+    image: '/assets/prod_stubends.jpg',
+    categoryFilter: 'Stainless Steel Pipe Fittings',
+    highlights: [
+      'Patterns: Long Pattern (ASA / ASME B16.9) & Short Pattern (MSS SP-43)',
+      'Grades: Duplex 2205 (UNS S32205), SS 304L, SS 316L & SS 321',
+      'Sizes: 1/2" to 16" NB | Schedules 10S, 40S & 80S',
+    ],
+    body: [
+      'Square-machined lap faces allow free-rotating backing flanges to align bolt holes rapidly during plant turnarounds.',
+    ],
+  },
+  {
+    slug: 'ss-nipples-couplings-caps-ahmedabad',
+    breadcrumb: 'Nipples, Couplings & Caps',
+    title: 'Stainless Steel Barrel Nipples, Hex Nipples, Couplings & Pipe Caps',
+    seoTitle: 'SS Barrel Nipples, Hex Nipples, Full Couplings & Caps | Neutech Ahmedabad',
+    seoDesc:
+      'Precision SS 304/316/347 Barrel Nipples, Hex Nipples, 1/2" Nipples, Full Couplings & SS 904L / Duplex 2205 Pipe Caps.',
+    seoKeywords:
+      'SS 304 barrel nipple, SS 316 hex nipple, full coupling SS 347, pipe cap SS 904L Ahmedabad',
+    subtitle:
+      'Threaded and socket-weld stainless steel nipples, couplings, and terminal pipe caps.',
+    image: '/assets/prod_reducers.jpg',
+    categoryFilter: 'Stainless Steel Pipe Fittings',
+    highlights: [
+      'Nipples: Barrel Nipple (SS 304), Hex Nipple (SS 316) & 1/2" SS 316L Nipple',
+      'Couplings: Full Coupling in SS 347 & Quick-Release Hose Couplings',
+      'End Caps: SS 904L Pipe Caps & Flagship Duplex 2205 Semi-Ellipsoidal Caps',
+    ],
+    body: [
+      'CNC-threaded NPT/BSP nipples and precision couplings inspected with thread gauges for leak-free plant connections.',
     ],
   },
   {
     slug: 'ss-flanges-manufacturer-ahmedabad',
     breadcrumb: 'Stainless Steel Flanges',
     title: 'ASME B16.5 Stainless Steel Flanges Manufacturer in Ahmedabad',
-    seoTitle:
-      'Stainless Steel Flanges Supplier Ahmedabad | Weld Neck, Slip-On, Blind & Lap Joint | Neutech',
+    seoTitle: 'Stainless Steel Flanges Supplier Ahmedabad | Weld Neck, Slip-On & Blind | Neutech',
     seoDesc:
-      'ASTM A182 / ASME B16.5 Weld Neck, Slip-On, Blind, Socket Weld, Threaded, Lap Joint & Spectacle Blind SS Flanges (150# to 2500#) from Neutech Pipe Fittings, Ahmedabad.',
+      'ASTM A182 / ASME B16.5 Weld Neck, Slip-On, Blind, Socket Weld, Threaded, Lap Joint & Spectacle Blind SS Flanges (150# to 2500#).',
     seoKeywords:
-      'stainless steel flanges Ahmedabad, ASME B16.5 weld neck flange SS316, slip on flange SS304, spectacle blind flange Gujarat',
+      'stainless steel flanges Ahmedabad, ASME B16.5 weld neck flange SS316, spectacle blind flange',
     subtitle:
-      'Raised Face, Weld Neck, Slip-On, Blind, Socket Weld, Threaded, Lap Joint & Spectacle Blind Flanges across Class 150# to 2500#.',
+      'Raised Face, Weld Neck, Slip-On, Blind, Socket Weld, Threaded, Lap Joint & Spectacle Blind Flanges (150#–2500#).',
     image: '/media/categories/ss_flanges_9POrRwl.webp',
     categoryFilter: 'Stainless Steel Flanges',
     highlights: [
       'Flange Types: Weld Neck, Slip-On, Blind, Socket Weld, Threaded, Lap Joint & Spectacle Blind',
       'Grades: ASTM A182 F304, F316, F316L, F321, F347 & F904L',
       'Ratings: Class 150#, 300#, 600#, 900#, 1500# & 2500# (1/2" to 36" NB)',
-      'Precision CNC-serrated gasket seating faces per ASME B16.5 / DIN',
     ],
     body: [
-      'Every stainless steel flange supplied by Neutech Pipe Fittings is precision CNC-turned for uniform bolt-hole pitch, clean raised-face serrations, and reliable gasket seating across petrochemical, pharma, and water treatment manifolds.',
-    ],
-    faqs: [
-      {
-        q: 'Can you supply custom Spectacle Blind and Lap Joint flanges?',
-        a: 'Yes, SS 304 Spectacle Blind Flanges, SS 347 Lap Joint Flanges, SS 321 Socket Weld Flanges, and SS 904L Weld Neck Flanges are part of our active stocked catalog.',
-      },
+      'Precision CNC-turned stainless steel flanges with serrated raised faces for reliable gasket compression.',
     ],
   },
   {
-    slug: 'ss-valves-clamps-fasteners-ahmedabad',
-    breadcrumb: 'Valves, Clamps & Fasteners',
-    title: 'Industrial SS Valves, Pipe Clamps & High-Tensile Fasteners',
-    seoTitle:
-      'Stainless Steel Valves, Clamps & Fasteners Supplier Ahmedabad | Neutech Pipe Fittings',
+    slug: 'ss-forged-weldolets-ahmedabad',
+    breadcrumb: 'Weldolets & Couplings',
+    title: 'Forged Stainless Steel Weldolets & Branch Connections',
+    seoTitle: 'SS 321 Weldolets & Forged Couplings | ASME B16.11 | Neutech Ahmedabad',
     seoDesc:
-      'API 598 SS 304/316 Ball & Gate Valves, MSS SP-58 Heavy-Duty U-Clamps, Beam Clamps, Saddle Clamps, Silicone/PTFE Gaskets & ASTM A193/A194 SS Fasteners.',
+      'Forged SS 321 Weldolets and SS 347 Full Couplings per ASME B16.11 / MSS SP-97 for reinforced branch pipe connections.',
     seoKeywords:
-      'SS ball valve manufacturer Ahmedabad, stainless steel pipe clamp U-clamp Gujarat, SS316 hex bolt stud bolt supplier, sanitary ferrule gasket',
+      'SS 321 weldolet, forged stainless steel branch fitting, ASME B16.11 coupling Ahmedabad',
     subtitle:
-      'Complete flow-control, piping support, and bolting hardware in SS 304, 316, 316L, 321, 347 & 904L.',
-    image: '/media/categories/Stainless_Steel_Clamps__Supports_wlfP8ND.jpeg',
-    categoryFilter: 'Stainless Steel Clamps & Supports',
+      'High-pressure forged branch connections and Class 3000# / 6000# couplings for header takeoffs.',
+    image: '/media/categories/ss_pipe_fitting_uzSjUFN.jpg',
+    categoryFilter: 'Stainless Steel Pipe Fittings',
     highlights: [
-      'Valves: 1" SS 304 Ball Valves & 2" SS 316 Gate Valves (API 598 / ASME B16.34)',
-      'Clamps & Supports: Heavy-Duty U-Clamps, Beam Clamps, Saddle Clamps, Insulated & Sanitary Clamps',
-      'Fasteners: Hex Bolts, Anchor Bolts, Stud Bolts, Lock Nuts, Machine Screws & Threaded Rods',
-      'Sanitary Hardware: 3-A Tri-Clamp Ferrules, Silicone/EPDM/PTFE Gaskets & Hose Barbs',
+      'Branch Fittings: SS 321 Weldolets & Reinforced Header Connections',
+      'Standards: ASTM A182 / ASME B16.11 / MSS SP-97',
+      'Sizes: 1/4" NB to 4" NB Branch Connections',
     ],
     body: [
-      'Neutech simplifies plant maintenance and EPC procurement by combining process piping with matched industrial valves, pipe hangers, structural clamps, PTFE/EPDM gaskets, and corrosion-resistant ASTM A193/A194 fasteners.',
+      'Self-reinforced butt-weld Weldolets minimize stress concentration on high-pressure header takeoffs without external reinforcing pads.',
     ],
-    faqs: [
-      {
-        q: 'Do you offer pharma-grade sanitary clamps and ferrules?',
-        a: 'Yes, we supply Heavy-Duty Sanitary Clamps, Mini & Standard Tri-Clamp Ferrules (SS 316/316L/904L), Pharma Hose Barb Adapters, and Silicone/EPDM/PTFE gaskets.',
-      },
+  },
+  {
+    slug: 'ss-valves-manufacturer-ahmedabad',
+    breadcrumb: 'Industrial SS Valves',
+    title: 'Stainless Steel Ball Valves & Gate Valves (API 598)',
+    seoTitle: 'Stainless Steel Ball & Gate Valves Supplier Ahmedabad | Neutech Pipe Fittings',
+    seoDesc:
+      '1" SS 304 Ball Valves with PTFE seating and 2" SS 316 Gate Valves tested to API 598 & ASME B16.34 from Neutech Pipe Fittings, Ahmedabad.',
+    seoKeywords:
+      'SS ball valve 1 inch Ahmedabad, SS 316 gate valve 2 inch Gujarat, API 598 stainless steel valves',
+    subtitle:
+      'Quarter-turn Ball Valves and full-bore Rising-Stem Gate Valves tested to API 598 hydrostatic standards.',
+    image: '/media/categories/Stainless_Steel_Valves_VOFZb4Q.jpeg',
+    categoryFilter: 'Stainless Steel Valves',
+    highlights: [
+      'Types: 1" SS 304 Ball Valves & 2" SS 316 Gate Valves',
+      'Testing: API 598 Shell & Seat Hydrostatic Pressure Inspection',
+      'Ratings: PN16 – PN100 / Class 150 – Class 800',
+    ],
+    body: [
+      'Precision investment-cast and forged industrial valves engineered for bubble-tight shutoff across corrosive process media.',
+    ],
+  },
+  {
+    slug: 'ss-sanitary-triclamp-fittings-ahmedabad',
+    breadcrumb: 'Sanitary & Tri-Clamp Fittings',
+    title: 'Pharma & Dairy Sanitary Tri-Clamp Ferrules & Hose Barbs',
+    seoTitle: 'SS 316L Sanitary Tri-Clamp Ferrules, Clamps & Hose Barbs | Neutech',
+    seoDesc:
+      '3-A Sanitary SS 316/316L/904L Mini & Standard Tri-Clamp Ferrules, Weld-End Ferrules, Pharma Hose Barb Adapters & Heavy-Duty Sanitary Clamps.',
+    seoKeywords:
+      'SS 316L Tri-Clamp ferrule Ahmedabad, pharma hose barb adapter, sanitary clamp heavy duty SS321',
+    subtitle:
+      'High-purity crevice-free hygienic connections for pharmaceutical, biotech, food & dairy plants.',
+    image: '/media/categories/Specialty_Products_Uk8ZGAj.jpeg',
+    categoryFilter: 'Specialty Products',
+    highlights: [
+      'Ferrules: Mini Tri-Clamp (SS 316L), Standard Tri-Clamp (SS 316/904L) & Weld End Ferrules',
+      'Adapters: Pharma Hose Barb Adapters & Quick-Release Hose Couplings',
+      'Compliance: 3-A Sanitary / FDA / ASME BPE Cleanroom Standards',
+    ],
+    body: [
+      'Mirror-finish sanitary ferrules and quick-release clamps facilitate rapid clean-in-place (CIP) and steam-in-place (SIP) validation.',
+    ],
+  },
+  {
+    slug: 'ss-gaskets-ptfe-epdm-ahmedabad',
+    breadcrumb: 'Industrial Gaskets',
+    title: 'PTFE, EPDM & Silicone Sanitary Clamp Gaskets',
+    seoTitle: 'PTFE, EPDM & Silicone Flange & Clamp Gaskets | Neutech Pipe Fittings',
+    seoDesc:
+      'Chemical-resistant PTFE Gaskets, Pharma-Grade EPDM Gaskets & Silicone Clamp Gaskets in SS 316 / 316L ferrule sizing.',
+    seoKeywords:
+      'PTFE gasket SS316, pharma grade EPDM gasket, silicone tri-clamp gasket Ahmedabad',
+    subtitle:
+      'High-purity elastomer and fluoropolymer sealing rings built for SIP steam and chemical lines.',
+    image: '/media/categories/Specialty_Products_Uk8ZGAj.jpeg',
+    categoryFilter: 'Specialty Products',
+    highlights: [
+      'Materials: Virgin PTFE, Pharma-Grade EPDM & FDA-Grade Silicone',
+      'Temperature Rating: -50°C to +260°C',
+      'Sizing: Matched cleanly to Tri-Clamp ferrules and flanged joints',
+    ],
+    body: [
+      'Precision-molded sanitary clamp gaskets prevent process contamination and maintain seal integrity across thermal sterilization cycles.',
     ],
   },
   {
     slug: 'ss-sheets-plates-coils-ahmedabad',
-    breadcrumb: 'Sheets, Plates, Coils & Bars',
-    title: 'Stainless Steel Sheets, Plates, Coils & Bright Bars in Ahmedabad',
-    seoTitle:
-      'SS 304, 316, 321 & 904L Sheets, Plates, Coils & Round Bars | Neutech Ahmedabad',
+    breadcrumb: 'Sheets, Plates & Coils',
+    title: 'Stainless Steel Sheets, Plates & Coils in Ahmedabad',
+    seoTitle: 'SS 304, 316 & 904L Sheets, Plates & Coils Supplier Ahmedabad | Neutech',
     seoDesc:
-      'ASTM A240 SS Sheets (2B, Mirror, No.4 Satin, Perforated & Laser Cut), Chequered Plates, Coils & ASTM A276 Round/Hex/Flat Bars from Neutech Pipe Fittings.',
+      'ASTM A240 SS 304 Sheets, SS 316 Plates, SS 904L Sheets, Chequered Plates & SS 304/316L Coils stocked in Rakhial, Ahmedabad.',
     seoKeywords:
-      'SS 304 sheet supplier Ahmedabad, SS 316 chequered plate Gujarat, stainless steel coils round bars Rakhial, SS 904L bar',
+      'SS 304 sheet supplier Ahmedabad, SS 316 plate Gujarat, SS 316L coil, chequered plate SS 304',
     subtitle:
-      'Cold-rolled & hot-rolled sheets, heavy plates, chequered plates, perforated sheets, slit coils & precision bright/hex bars.',
+      'Hot-rolled & cold-rolled stainless sheets, heavy structural plates, chequered plates, and industrial coils (0.5mm–50mm).',
     image: '/media/categories/Stainless_Steel_Sheets_Plates__Coils_zsYgGLI.png',
     categoryFilter: 'Stainless Steel Sheets, Plates & Coils',
     highlights: [
-      'Flat Products: 2B, No.4 Satin, Mirror Finish, Perforated, Laser-Cut & Chequered Plates (0.5mm–50mm)',
-      'Coils: SS 304 & SS 316L Industrial Coils + SS 316L Wire Coils',
-      'Bars & Rods: SS 304/316/347/904L Round, Flat, Hex & Bright Bars (3mm–200mm Dia)',
-      'Custom Fabrication: Storage Tanks (1000L/2000L), 4/6-Port Manifolds, Enclosures & SS Trays',
+      'Grades: SS 304, SS 316, SS 316L, SS 321 & SS 904L (ASTM A240)',
+      'Thickness: 0.5 mm to 50 mm across HRAP, 2B, No.4 Satin & Mirror Finishes',
+      'Includes SS Chequered Plate & Laser-Cut SS Sheets',
     ],
     body: [
-      'From sheet-metal control boxes and perforated cleanroom trays to heavy ASTM A240 plates and precision bright bars, Neutech Pipe Fittings supports industrial fabricators across Gujarat and nationwide.',
+      'Consistent flatness and clean surface finish for chemical tank fabrication, pharma cleanrooms, and industrial equipment builders.',
     ],
-    faqs: [
-      {
-        q: 'What surface finishes are available for stainless steel sheets?',
-        a: 'We supply 2B cold-rolled, No.4 satin brushed, Mirror BA/8K polish, Perforated SS 321 sheets, and anti-slip SS 304 Chequered Plates.',
-      },
+  },
+  {
+    slug: 'ss-perforated-mirror-sheets-ahmedabad',
+    breadcrumb: 'Perforated & Mirror Sheets',
+    title: 'Mirror Finish, No.4 Brushed, Perforated & Laser-Cut SS Sheets',
+    seoTitle: 'Mirror Finish, No.4 Satin & Perforated SS Sheets | Neutech Ahmedabad',
+    seoDesc:
+      'Decorative & industrial SS 304 Mirror Finish Sheets, SS 316 No.4 Satin Sheets, SS 321 Perforated Sheets & Custom Laser-Cut SS Sheets.',
+    seoKeywords:
+      'mirror finish SS sheet Ahmedabad, No.4 finish SS sheet, perforated SS 321 sheet, laser cut SS sheet',
+    subtitle:
+      'Precision-finished architectural, acoustic, filtration, and cleanroom stainless sheets.',
+    image: '/media/categories/Stainless_Steel_Sheets_Plates__Coils_zsYgGLI.png',
+    categoryFilter: 'Stainless Steel Sheets, Plates & Coils',
+    highlights: [
+      'Finishes: 8K Mirror Finish (SS 304), No.4 Satin Brush (SS 316)',
+      'Specialty: SS 321 Perforated Sheets & CNC Laser-Cut SS 304 Sheets',
+      'Protective PVC film coating available on polished sheets',
+    ],
+    body: [
+      'Supplied ready for elevators, pharma cleanroom partitions, filtration screens, and architectural cladding.',
+    ],
+  },
+  {
+    slug: 'ss-round-hex-flat-bars-ahmedabad',
+    breadcrumb: 'SS Rods, Bars & Wires',
+    title: 'Stainless Steel Round Bars, Hex Bars, Flat Bars & Wire Coils',
+    seoTitle: 'SS 304, 316L, 347 & 904L Round, Hex, Flat & Bright Bars | Neutech Ahmedabad',
+    seoDesc:
+      'ASTM A276 / A479 SS 304 Round/Hex/Flat Bars, SS 316L Hex Bars, SS 347 Bright Bars, SS 904L Polished Round Bars & Wire Coils.',
+    seoKeywords:
+      'SS 304 round bar Ahmedabad, SS 316L hex bar, SS 347 bright bar, SS 904L polished bar Gujarat',
+    subtitle:
+      'Cold-drawn, peeled, and mirror-polished stainless bars & wire coils from 3 mm to 200 mm diameter.',
+    image: '/media/categories/Stainless_Steel_Rods_Bars__Wires_MzkDTYK.webp',
+    categoryFilter: 'Stainless Steel Rods, Bars & Wires',
+    highlights: [
+      'Profiles: Round Bar, Hex Bar, Flat Bar, Bright Bar, Wire Rod & Wire Coil',
+      'Grades: SS 304, SS 316, SS 316L, SS 321, SS 347 & SS 904L',
+      'Standards: ASTM A276 / ASTM A479',
+    ],
+    body: [
+      'Tight dimensional tolerances ideal for CNC shaft machining, valve stems, fastener forging, and structural engineering.',
+    ],
+  },
+  {
+    slug: 'ss-fasteners-bolts-nuts-ahmedabad',
+    breadcrumb: 'SS Nuts, Bolts & Fasteners',
+    title: 'Stainless Steel Bolts, Studs, Anchor Bolts, Nuts & Washers',
+    seoTitle: 'SS 304, 316, 347 & 904L Bolts, Studs, Nuts & Washers | Neutech Ahmedabad',
+    seoDesc:
+      'ASTM A193 / A194 SS 316 Hex Bolts & Lock Nuts, SS 904L Anchor Bolts, SS 347 Stud Bolts, SS 321 Threaded Rods & SS 304 Washers.',
+    seoKeywords:
+      'SS 316 hex bolt Ahmedabad, SS 347 stud bolt, anchor bolt SS 904L, stainless steel fasteners Gujarat',
+    subtitle:
+      'High-tensile A2-70 & A4-80 corrosion-resistant stainless steel bolting hardware (M4 to M64).',
+    image: '/media/categories/Stainless_Steel_Fasteners_avHvT8r.jpeg',
+    categoryFilter: 'Stainless Steel Fasteners',
+    highlights: [
+      'Range: Hex Bolts, Anchor Bolts, Stud Bolts, Lock Nuts, Heavy Hex Nuts, Machine Screws, Washers & Threaded Rods',
+      'Grades: SS 304, SS 316, SS 316L, SS 321, SS 347 & SS 904L',
+      'Standards: ASTM A193 / A194 / DIN / ISO (M4 to M64)',
+    ],
+    body: [
+      'Supplied with heat traceability to match stainless steel flanges and prevent galvanic corrosion.',
+    ],
+  },
+  {
+    slug: 'ss-pipe-clamps-supports-ahmedabad',
+    breadcrumb: 'Pipe Clamps & Supports',
+    title: 'Heavy-Duty U-Clamps, Beam Clamps, Saddle & Insulated Clamps',
+    seoTitle: 'Stainless Steel Pipe Clamps, U-Clamps & Hanger Brackets | Neutech Ahmedabad',
+    seoDesc:
+      'MSS SP-58 / DIN 3015 SS 304/316/321/347 Heavy-Duty U-Clamps, Beam Clamps, Saddle Clamps, Insulated Clamps & Wall Mount Pipe Brackets.',
+    seoKeywords:
+      'SS U clamp heavy duty Ahmedabad, beam clamp SS316L, saddle clamp SS304, pipe hanger bracket',
+    subtitle:
+      'Structural & sanitary pipe support clamps engineered for vibration damping and thermal expansion.',
+    image: '/media/categories/Stainless_Steel_Clamps__Supports_wlfP8ND.jpeg',
+    categoryFilter: 'Stainless Steel Clamps & Supports',
+    highlights: [
+      'Types: U-Clamp (Standard & Heavy Duty), Adjustable, Beam, Saddle, Insulated, Sanitary & Wall Mount Clamps + Pipe Hanger Brackets',
+      'Standards: MSS SP-58 / DIN 3015 (1/2" to 12" Pipe OD)',
+    ],
+    body: [
+      'Eliminate galvanic contact and mechanical pipe vibration across pharmaceutical racks and refinery pipe bridges.',
+    ],
+  },
+  {
+    slug: 'ss-fabrication-tanks-manifolds-ahmedabad',
+    breadcrumb: 'SS Tanks & Manifolds',
+    title: 'Custom Fabricated SS Storage Tanks, Manifolds & Enclosures',
+    seoTitle: 'SS 304/904L Storage Tanks (1000L/2000L), 4/6-Port Manifolds & Enclosures | Neutech',
+    seoDesc:
+      'Custom-engineered 1000L & 2000L Insulated SS Storage Tanks, 4-Way & 6-Port Manifolds, Control Enclosures & Perforated Trays.',
+    seoKeywords:
+      'SS304 storage tank 1000L Ahmedabad, insulated storage tank 2000L SS904L, SS manifold 6 port',
+    subtitle:
+      'Custom-fabricated ASME / GMP stainless steel process tanks, distribution manifolds, and cleanroom trays.',
+    image: '/media/categories/sheet-metal-fabrication-components_Ceyzal0.jpg',
+    categoryFilter: 'Stainless Steel Fabrication Components',
+    highlights: [
+      'Vessels: 1000L SS 304 Storage Tanks & 2000L SS 904L Insulated Tanks',
+      'Manifolds & Trays: 4-Way & 6-Port Manifolds, Perforated/Deep/Small SS Trays',
+      'Enclosures: Fabricated SS 316/316L Control Boxes & Enclosure Boxes',
+    ],
+    body: [
+      'Built to customer engineering drawings with hydrostatic testing, clean TIG weld finishes, and full PMI verification.',
+    ],
+  },
+  {
+    slug: 'ss-instrumentation-polished-tubes',
+    breadcrumb: 'Instrumentation & Mirror Tubes',
+    title: 'SS 316 Instrumentation Tubes & 304 Mirror-Polished Tubes',
+    seoTitle: 'SS 316 Instrumentation Tube & 304 Mirror Finish Tube | Neutech Ahmedabad',
+    seoDesc:
+      'Seamless SS 316 hydraulic & instrumentation tubing (ASTM A269) plus 600-grit Mirror-Finished SS 304 sanitary/architectural tubes.',
+    seoKeywords:
+      'SS 316 instrumentation tube Ahmedabad, SS 304 mirror finish polished tube, ASTM A269 tubing',
+    subtitle:
+      'Tight-tolerance bright-annealed instrumentation tubing and mirror-finish sanitary tubes.',
+    image: '/media/categories/ss_pipe_and_tubes_PaB3KpA.png',
+    categoryFilter: 'Stainless Steel Pipes & Tubes',
+    highlights: [
+      'Grades: SS 316 Instrumentation Tube & SS 304 Mirror-Finish Polished Tube',
+      'Standards: ASTM A269 / ASTM A213 / EN 10216-5',
+      'Smooth internal Ra finish for zero-leak compression fittings',
+    ],
+    body: [
+      'Supplied bright annealed with controlled hardness for clean bending, flaring, and compression ferrule sealing.',
     ],
   },
 ];
