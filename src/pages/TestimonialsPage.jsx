@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Star, ArrowRight } from 'lucide-react';
 import { TESTIMONIALS } from '../data/siteData';
+import { assetUrl } from '../utils/assetUrl';
 
 export default function TestimonialsPage({ onOpenQuote }) {
   return (
@@ -29,7 +30,7 @@ export default function TestimonialsPage({ onOpenQuote }) {
                 style={{ display: 'flex', flexDirection: 'column', gap: 14, borderTop: '4px solid var(--gold)' }}
               >
                 <img
-                  src={t.img}
+                  src={assetUrl(t.img)}
                   alt={t.name}
                   style={{ width: '100%', height: 180, objectFit: 'cover', borderRadius: 4 }}
                 />

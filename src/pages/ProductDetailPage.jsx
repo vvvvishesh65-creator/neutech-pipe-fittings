@@ -4,6 +4,7 @@ import { ArrowLeft, Send, FileDown, CheckCircle } from 'lucide-react';
 import { COMPANY } from '../data/siteData';
 import { getProductBySlug, getRelatedProducts } from '../data/productsData';
 import ProductCard from '../components/ProductCard';
+import { assetUrl } from '../utils/assetUrl';
 
 export default function ProductDetailPage({ onOpenQuote }) {
   const { slug } = useParams();
@@ -76,13 +77,13 @@ export default function ProductDetailPage({ onOpenQuote }) {
               <div className="detail-img-frame">
                 <img
                   id="detailMainImg"
-                  src={activeImg}
+                  src={assetUrl(activeImg)}
                   alt={product.imageAlt || `${product.name} (${product.material}) — Neutech Pipe Fittings`}
                   title={product.name}
                   onError={(e) => {
                     if (!e.currentTarget.dataset.fallback) {
                       e.currentTarget.dataset.fallback = '1';
-                      e.currentTarget.src = '/assets/prod_pipes.jpg';
+                      e.currentTarget.src = assetUrl('/assets/prod_pipes.jpg');
                     }
                   }}
                 />
@@ -93,7 +94,7 @@ export default function ProductDetailPage({ onOpenQuote }) {
                   {gallery.map((gImg, i) => (
                     <img
                       key={`${gImg}-${i}`}
-                      src={gImg}
+                      src={assetUrl(gImg)}
                       alt={`${product.name} (${product.material}) view ${i + 1} — Neutech Ahmedabad`}
                       className={`detail-thumb ${activeImg === gImg ? 'active' : ''}`}
                       onClick={() => setActiveImg(gImg)}
@@ -111,7 +112,7 @@ export default function ProductDetailPage({ onOpenQuote }) {
                 <Send size={15} /> Enquiry Now / Request Quote
               </button>
               <a
-                href={COMPANY.cataloguePdf}
+                href={assetUrl(COMPANY.cataloguePdf)}
                 download
                 className="btn-enrich btn-navy"
                 style={{ width: '100%' }}

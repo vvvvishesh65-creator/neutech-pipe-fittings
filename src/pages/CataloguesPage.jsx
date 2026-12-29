@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { FileDown, ArrowRight, CheckCircle2, Layers } from 'lucide-react';
 import { COMPANY, GRADES } from '../data/siteData';
+import { assetUrl } from '../utils/assetUrl';
 
 export default function CataloguesPage({ onOpenQuote }) {
   return (
@@ -33,7 +34,7 @@ export default function CataloguesPage({ onOpenQuote }) {
                 tees, reducers, and complete Ahmedabad contact details.
               </p>
               <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
-                <a href={COMPANY.cataloguePdf} download className="btn-gold-pill" style={{ height: 50 }}>
+                <a href={assetUrl(COMPANY.cataloguePdf)} download className="btn-gold-pill" style={{ height: 50 }}>
                   <FileDown size={17} /> Download 2026 PDF Catalogue
                 </a>
                 <button

@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { MapPin, Phone, Mail, Facebook, Linkedin, Instagram, MessageCircle, FileDown } from 'lucide-react';
 import { COMPANY } from '../data/siteData';
 import { SUPPLY_GUIDES } from '../data/guidesData';
+import { assetUrl } from '../utils/assetUrl';
 
 function SocialIcon({ label }) {
   if (label === 'Facebook') return <Facebook size={15} />;
@@ -19,7 +20,7 @@ export default function Footer() {
         <div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
             <img
-              src={COMPANY.logo}
+              src={assetUrl(COMPANY.logo)}
               alt={`${COMPANY.name} Logo`}
               style={{ height: 42, background: '#fff', padding: 3, borderRadius: 4 }}
             />
@@ -103,7 +104,7 @@ export default function Footer() {
               Weight Calculator
             </Link>
             <a
-              href={COMPANY.cataloguePdf}
+              href={assetUrl(COMPANY.cataloguePdf)}
               download
               className="btn-enrich btn-mint"
               style={{ height: 32, padding: '0 12px', fontSize: '0.74rem', borderRadius: 999 }}

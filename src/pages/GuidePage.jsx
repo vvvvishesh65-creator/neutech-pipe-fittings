@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { CheckCircle2, ArrowRight, Phone, MessageCircle, FileDown } from 'lucide-react';
 import { COMPANY } from '../data/siteData';
 import { getGuideBySlug, SUPPLY_GUIDES } from '../data/guidesData';
+import { assetUrl } from '../utils/assetUrl';
 
 export default function GuidePage({ slug, onOpenQuote }) {
   const guide = getGuideBySlug(slug) || SUPPLY_GUIDES[0];
@@ -26,7 +27,7 @@ export default function GuidePage({ slug, onOpenQuote }) {
           <div className="detail-grid">
             <div>
               <div className="detail-img-frame">
-                <img src={guide.image} alt={guide.title} />
+                <img src={assetUrl(guide.image)} alt={guide.title} />
               </div>
               <button
                 type="button"
@@ -37,7 +38,7 @@ export default function GuidePage({ slug, onOpenQuote }) {
                 Request Direct Quote <ArrowRight size={15} />
               </button>
               <a
-                href={COMPANY.cataloguePdf}
+                href={assetUrl(COMPANY.cataloguePdf)}
                 download
                 className="btn-enrich btn-navy"
                 style={{ width: '100%' }}

@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { NavLink, Link, useLocation } from 'react-router-dom';
 import { Phone, Mail, MessageCircle, ChevronDown, Menu, X } from 'lucide-react';
 import { COMPANY, NAV_ITEMS } from '../data/siteData';
+import { assetUrl } from '../utils/assetUrl';
 
 export default function Navbar({ onOpenQuote }) {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -44,7 +45,7 @@ export default function Navbar({ onOpenQuote }) {
       <nav className="navbar-fusion" aria-label="Main navigation">
         <div className="w-container nav-wrap">
           <Link to="/" className="brand-lockup" onClick={() => setMobileOpen(false)}>
-            <img src={COMPANY.logo} alt={`${COMPANY.name} Logo`} />
+            <img src={assetUrl(COMPANY.logo)} alt={`${COMPANY.name} Logo`} />
             <div className="brand-wordmark">
               <strong>{COMPANY.name}</strong>
               <span>{COMPANY.tagline}</span>
@@ -57,7 +58,7 @@ export default function Navbar({ onOpenQuote }) {
                 <li key={item.label} className="nav-item">
                   {item.download ? (
                     <a
-                      href={item.href}
+                      href={assetUrl(item.href)}
                       download
                       className="nav-link"
                       onClick={() => setMobileOpen(false)}

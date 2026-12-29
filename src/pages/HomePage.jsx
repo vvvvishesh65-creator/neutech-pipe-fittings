@@ -32,6 +32,7 @@ import {
 } from 'lucide-react';
 import { BLOGS } from '../data/blogsData';
 import { SUPPLY_GUIDES } from '../data/guidesData';
+import { assetUrl } from '../utils/assetUrl';
 import {
   COMPANY,
   HERO_SLIDES,
@@ -132,7 +133,7 @@ export default function HomePage({ onOpenQuote }) {
             <div
               key={slideUrl}
               className={`hero-slide ${idx === heroIdx ? 'active' : ''}`}
-              style={{ backgroundImage: `url('${slideUrl}')` }}
+              style={{ backgroundImage: `url('${assetUrl(slideUrl)}')` }}
             />
           ))}
         </div>
@@ -241,7 +242,7 @@ export default function HomePage({ onOpenQuote }) {
                   </div>
                   <ChevronRight size={17} color="#7a8296" />
                 </Link>
-                <a href={COMPANY.cataloguePdf} download className="offer-item">
+                <a href={assetUrl(COMPANY.cataloguePdf)} download className="offer-item">
                   <div className="offer-item-left">
                     <FileText size={20} color="#0077e6" />
                     <span>{COMPANY.catalogueTitle}</span>
@@ -292,7 +293,7 @@ export default function HomePage({ onOpenQuote }) {
 
           <div className="showcase-stage">
             <div className="showcase-photo-wrap">
-              <img src={activeCategory.img} alt={activeCategory.title} />
+              <img src={assetUrl(activeCategory.img)} alt={activeCategory.title} />
             </div>
 
             <div className="showcase-overlay-card">
@@ -314,7 +315,7 @@ export default function HomePage({ onOpenQuote }) {
         <div className="w-container browser-grid">
           <div className="gallery-frame">
             <img
-              src={activeGallery.img}
+              src={assetUrl(activeGallery.img)}
               alt={activeGallery.label}
               className="gallery-main-img"
             />
@@ -322,7 +323,7 @@ export default function HomePage({ onOpenQuote }) {
               {WHY_INVEST_GALLERY.map((g, idx) => (
                 <img
                   key={g.img}
-                  src={g.img}
+                  src={assetUrl(g.img)}
                   alt={g.label}
                   className={`gallery-thumb ${idx === galleryIdx ? 'active' : ''}`}
                   onClick={() => setGalleryIdx(idx)}
@@ -330,7 +331,7 @@ export default function HomePage({ onOpenQuote }) {
               ))}
             </div>
             <div className="gallery-trust-bar">
-              <img src={COMPANY.logo} alt="Neutech Badge" />
+              <img src={assetUrl(COMPANY.logo)} alt="Neutech Badge" />
               <span>Precision single-item stainless &amp; Duplex fittings from Rakhial, Ahmedabad</span>
             </div>
           </div>
@@ -362,7 +363,10 @@ export default function HomePage({ onOpenQuote }) {
 
       {/* 5. 6-FEATURE DARK INDIGO GRID */}
       <section className="main-features" id="features">
-        <div className="main-features-bg" />
+        <div
+          className="main-features-bg"
+          style={{ backgroundImage: `url('${assetUrl('/assets/qa_manufacturing.jpg')}')` }}
+        />
         <div className="w-container features-grid-6">
           {FEATURES_6.map((feat) => (
             <div key={feat.title} className="feature-cell">
@@ -428,7 +432,7 @@ export default function HomePage({ onOpenQuote }) {
             {BLOGS.slice(0, 3).map((post) => (
               <article key={post.id} className="blog-card-neutech">
                 <div className="blog-media-neutech">
-                  <img src={post.image} alt={post.imageAlt || post.title} loading="lazy" />
+                  <img src={assetUrl(post.image)} alt={post.imageAlt || post.title} loading="lazy" />
                 </div>
                 <div className="blog-body-neutech">
                   <div className="blog-meta-neutech">{post.date}</div>
@@ -472,7 +476,7 @@ export default function HomePage({ onOpenQuote }) {
             </button>
             <div className="testimonial-card-enrich">
               <div className="testimonial-photo-col">
-                <img src={activeTrust.img} alt={activeTrust.name} />
+                <img src={assetUrl(activeTrust.img)} alt={activeTrust.name} />
                 <strong>{activeTrust.name}</strong>
                 <span>{activeTrust.loc}</span>
               </div>
@@ -523,14 +527,14 @@ export default function HomePage({ onOpenQuote }) {
               <Link to="/contact" className="btn-enrich btn-mint">
                 Get a Free Quote
               </Link>
-              <a href={COMPANY.cataloguePdf} download className="btn-enrich btn-navy">
+              <a href={assetUrl(COMPANY.cataloguePdf)} download className="btn-enrich btn-navy">
                 Download 2026 Catalogue
               </a>
             </div>
           </div>
 
           <div className="cta-visual-wrap">
-            <img src="/media/poster.png" alt="Neutech Stainless Steel Piping Components" />
+            <img src={assetUrl('/media/poster.png')} alt="Neutech Stainless Steel Piping Components" />
           </div>
         </div>
       </section>

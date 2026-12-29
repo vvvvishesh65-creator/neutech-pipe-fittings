@@ -3,6 +3,7 @@ import { Link, useParams } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, CheckCircle2, Phone, Search, Clock } from 'lucide-react';
 import { BLOGS, BLOG_CATEGORIES, getBlogById } from '../data/blogsData';
 import { COMPANY } from '../data/siteData';
+import { assetUrl } from '../utils/assetUrl';
 
 function RichBlogBody({ post, onOpenQuote }) {
   return (
@@ -213,7 +214,7 @@ export default function BlogsPage({ onOpenQuote }) {
             </Link>
 
             <div className="blog-article-hero-frame">
-              <img src={post.image} alt={post.imageAlt || post.title} />
+              <img src={assetUrl(post.image)} alt={post.imageAlt || post.title} />
             </div>
 
             <RichBlogBody post={post} onOpenQuote={onOpenQuote} />
@@ -232,7 +233,7 @@ export default function BlogsPage({ onOpenQuote }) {
               {otherArticles.map((art) => (
                 <article key={art.id} className="blog-card-neutech light">
                   <div className="blog-media-neutech">
-                    <img src={art.image} alt={art.imageAlt || art.title} loading="lazy" />
+                    <img src={assetUrl(art.image)} alt={art.imageAlt || art.title} loading="lazy" />
                   </div>
                   <div className="blog-body-neutech">
                     <div className="blog-meta-neutech">{art.date}</div>
@@ -302,7 +303,7 @@ export default function BlogsPage({ onOpenQuote }) {
             {filteredBlogs.map((post) => (
               <article key={post.id} className="blog-horizontal-card">
                 <div className="blog-horizontal-media">
-                  <img src={post.image} alt={post.imageAlt || post.title} loading="lazy" />
+                  <img src={assetUrl(post.image)} alt={post.imageAlt || post.title} loading="lazy" />
                 </div>
                 <div className="blog-horizontal-body">
                   <div className="blog-meta-dark">

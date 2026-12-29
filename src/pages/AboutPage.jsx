@@ -31,6 +31,7 @@ import {
   PackageCheck,
 } from 'lucide-react';
 import { COMPANY } from '../data/siteData';
+import { assetUrl } from '../utils/assetUrl';
 
 const MILESTONES = [
   { icon: CalendarCheck, label: 'Established', value: '2014', color: '#0077e6' },
@@ -348,7 +349,10 @@ export default function AboutPage({ onOpenQuote }) {
     <div className="about-page-wrap">
       {/* 3. HERO SECTION */}
       <header className="inner-hero about-hero-enhanced">
-        <div className="about-hero-bg" />
+        <div
+          className="about-hero-bg"
+          style={{ backgroundImage: `url('${assetUrl('/assets/cover_hero.jpg')}')` }}
+        />
         <div className="w-container about-hero-inner">
           <div className="breadcrumb-line" style={{ marginBottom: 14 }}>
             <Link to="/">Home</Link> / About Neutech Pipe Fittings LLP
@@ -520,7 +524,7 @@ export default function AboutPage({ onOpenQuote }) {
             {PRODUCT_EXPERTISE.map((prod) => (
               <article key={prod.title} className="prod-card">
                 <div className="prod-card-media">
-                  <img src={prod.img} alt={prod.title} loading="lazy" />
+                  <img src={assetUrl(prod.img)} alt={prod.title} loading="lazy" />
                 </div>
                 <div className="prod-card-body">
                   <div>

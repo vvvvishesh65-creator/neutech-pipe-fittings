@@ -1,5 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import { assetUrl } from '../utils/assetUrl';
 
 export default function ProductCard({ item, onOpenQuote }) {
   const isDuplex = item.material.toLowerCase().includes('duplex');
@@ -9,14 +10,14 @@ export default function ProductCard({ item, onOpenQuote }) {
     <article className="prod-card">
       <div className="prod-card-media">
         <img
-          src={item.image}
+          src={assetUrl(item.image)}
           alt={item.imageAlt || `${item.name} (${item.material}) — Neutech Pipe Fittings Ahmedabad`}
           title={`${item.name} - ${item.material}`}
           loading="lazy"
           onError={(e) => {
             if (!e.currentTarget.dataset.fallback) {
               e.currentTarget.dataset.fallback = '1';
-              e.currentTarget.src = '/assets/prod_pipes.jpg';
+              e.currentTarget.src = assetUrl('/assets/prod_pipes.jpg');
             }
           }}
         />

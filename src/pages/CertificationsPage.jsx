@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ShieldCheck, FileCheck2, CheckCircle2, ArrowRight, FileDown } from 'lucide-react';
 import { COMPANY } from '../data/siteData';
+import { assetUrl } from '../utils/assetUrl';
 
 const QA_PILLARS = [
   {
@@ -97,7 +98,7 @@ export default function CertificationsPage({ onOpenQuote }) {
               >
                 Request QA Compliance <ArrowRight size={15} />
               </button>
-              <a href={COMPANY.cataloguePdf} download className="btn-enrich btn-navy">
+              <a href={assetUrl(COMPANY.cataloguePdf)} download className="btn-enrich btn-navy">
                 <FileDown size={15} /> Download 2026 Catalogue
               </a>
               <Link to="/engineering#composition" className="btn-gold-pill" style={{ height: 52 }}>
