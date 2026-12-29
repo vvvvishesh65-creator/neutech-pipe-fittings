@@ -48,7 +48,7 @@ export const NAV_ITEMS = [
     label: 'Products',
     to: '/products',
     children: [
-      { label: 'All Industrial Products (116)', to: '/products' },
+      { label: 'All Industrial Products (245)', to: '/products' },
       { label: 'SS Pipes & Tubes', to: '/products?category=Stainless+Steel+Pipes+%26+Tubes' },
       { label: 'SS Pipe Fittings', to: '/products?category=Stainless+Steel+Pipe+Fittings' },
       { label: 'Forged Pipe Fittings', to: '/products?category=Forged+Pipe+Fittings' },

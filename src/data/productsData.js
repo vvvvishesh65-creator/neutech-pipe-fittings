@@ -1,4 +1,4 @@
-// Catalog of all 116 Neutech Pipe Fittings products with SEO alt & keyword metadata
+// Catalog of all 245 Neutech Pipe Fittings products across complete alloy grade matrices
 export const PRODUCTS = [
   {
     "slug": "90-elbow-ss304-ss304",
@@ -2601,6 +2601,2586 @@ export const PRODUCTS = [
     },
     "imageAlt": "SS 45° LR Elbow, 180° Return Bend & Pipe Cross in SS 304 / SS 316L (ASME B16.9 / ASME B16.28) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
     "keywords": "SS 45° LR Elbow, 180° Return Bend & Pipe Cross, SS 304 / SS 316L, Stainless Steel Pipe Fittings, ASME B16.9 / ASME B16.28, stainless steel pipe fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "weld-neck-flange-ss304",
+    "name": "Weld Neck Flange - SS 304",
+    "category": "Stainless Steel Flanges",
+    "material": "SS 304",
+    "summary": "Precision-manufactured Weld Neck Flange - SS 304 offering versatile 18Cr-8Ni austenitic corrosion resistance, supplied per ASTM A182 / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS316_Weld_Neck_Flange_1.webp",
+    "gallery": [
+      "/media/products/SS316_Weld_Neck_Flange_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 304",
+      "Size Range": "1/2\" to 36\" NB",
+      "Pressure Rating": "150# to 2500# Class",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.5"
+    },
+    "imageAlt": "Weld Neck Flange - SS 304 (ASTM A182 / ASME B16.5) — Stainless Steel Flanges Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Weld Neck Flange - SS 304, SS 304, Weld Neck Flange, Stainless Steel Flanges, ASTM A182 / ASME B16.5, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "weld-neck-flange-ss304l",
+    "name": "Weld Neck Flange - SS 304L",
+    "category": "Stainless Steel Flanges",
+    "material": "SS 304L",
+    "summary": "Precision-manufactured Weld Neck Flange - SS 304L offering low-carbon weldable austenitic resistance, supplied per ASTM A182 / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS316_Weld_Neck_Flange_1.webp",
+    "gallery": [
+      "/media/products/SS316_Weld_Neck_Flange_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 304L",
+      "Size Range": "1/2\" to 36\" NB",
+      "Pressure Rating": "150# to 2500# Class",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.5"
+    },
+    "imageAlt": "Weld Neck Flange - SS 304L (ASTM A182 / ASME B16.5) — Stainless Steel Flanges Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Weld Neck Flange - SS 304L, SS 304L, Weld Neck Flange, Stainless Steel Flanges, ASTM A182 / ASME B16.5, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "weld-neck-flange-ss316l",
+    "name": "Weld Neck Flange - SS 316L",
+    "category": "Stainless Steel Flanges",
+    "material": "SS 316L",
+    "summary": "Precision-manufactured Weld Neck Flange - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per ASTM A182 / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS316_Weld_Neck_Flange_1.webp",
+    "gallery": [
+      "/media/products/SS316_Weld_Neck_Flange_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 316L",
+      "Size Range": "1/2\" to 36\" NB",
+      "Pressure Rating": "150# to 2500# Class",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.5"
+    },
+    "imageAlt": "Weld Neck Flange - SS 316L (ASTM A182 / ASME B16.5) — Stainless Steel Flanges Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Weld Neck Flange - SS 316L, SS 316L, Weld Neck Flange, Stainless Steel Flanges, ASTM A182 / ASME B16.5, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "weld-neck-flange-ss321",
+    "name": "Weld Neck Flange - SS 321",
+    "category": "Stainless Steel Flanges",
+    "material": "SS 321",
+    "summary": "Precision-manufactured Weld Neck Flange - SS 321 offering titanium-stabilized elevated temperature stability, supplied per ASTM A182 / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS316_Weld_Neck_Flange_1.webp",
+    "gallery": [
+      "/media/products/SS316_Weld_Neck_Flange_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 321",
+      "Size Range": "1/2\" to 36\" NB",
+      "Pressure Rating": "150# to 2500# Class",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.5"
+    },
+    "imageAlt": "Weld Neck Flange - SS 321 (ASTM A182 / ASME B16.5) — Stainless Steel Flanges Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Weld Neck Flange - SS 321, SS 321, Weld Neck Flange, Stainless Steel Flanges, ASTM A182 / ASME B16.5, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "weld-neck-flange-ss347",
+    "name": "Weld Neck Flange - SS 347",
+    "category": "Stainless Steel Flanges",
+    "material": "SS 347",
+    "summary": "Precision-manufactured Weld Neck Flange - SS 347 offering niobium-stabilized high-temperature reliability, supplied per ASTM A182 / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS316_Weld_Neck_Flange_1.webp",
+    "gallery": [
+      "/media/products/SS316_Weld_Neck_Flange_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 347",
+      "Size Range": "1/2\" to 36\" NB",
+      "Pressure Rating": "150# to 2500# Class",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.5"
+    },
+    "imageAlt": "Weld Neck Flange - SS 347 (ASTM A182 / ASME B16.5) — Stainless Steel Flanges Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Weld Neck Flange - SS 347, SS 347, Weld Neck Flange, Stainless Steel Flanges, ASTM A182 / ASME B16.5, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "weld-neck-flange-duplex-2205",
+    "name": "Weld Neck Flange - Duplex 2205",
+    "category": "Stainless Steel Flanges",
+    "material": "Duplex 2205 (UNS S32205)",
+    "summary": "Precision-manufactured Weld Neck Flange - Duplex 2205 offering dual-phase UNS S32205 2x yield strength & PREN 34–36 chloride resistance, supplied per ASTM A182 F51 (UNS S32205) / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS316_Weld_Neck_Flange_1.webp",
+    "gallery": [
+      "/media/products/SS316_Weld_Neck_Flange_1.webp"
+    ],
+    "specs": {
+      "Material": "Duplex 2205 (UNS S32205)",
+      "Size Range": "1/2\" to 36\" NB",
+      "Pressure Rating": "150# to 2500# Class",
+      "Temperature Range": "-50°C to 300°C",
+      "Standards": "ASTM A182 F51 (UNS S32205) / ASME B16.5"
+    },
+    "imageAlt": "Weld Neck Flange - Duplex 2205 (ASTM A182 F51 (UNS S32205) / ASME B16.5) — Stainless Steel Flanges Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Weld Neck Flange - Duplex 2205, Duplex 2205, Weld Neck Flange, Stainless Steel Flanges, ASTM A182 F51 (UNS S32205) / ASME B16.5, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "slip-on-flange-ss304l",
+    "name": "Slip-On Flange - SS 304L",
+    "category": "Stainless Steel Flanges",
+    "material": "SS 304L",
+    "summary": "Precision-manufactured Slip-On Flange - SS 304L offering low-carbon weldable austenitic resistance, supplied per ASTM A182 / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS304_Slip-On_Flange_1.webp",
+    "gallery": [
+      "/media/products/SS304_Slip-On_Flange_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 304L",
+      "Size Range": "1/2\" to 36\" NB",
+      "Pressure Rating": "150# to 1500# Class",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.5"
+    },
+    "imageAlt": "Slip-On Flange - SS 304L (ASTM A182 / ASME B16.5) — Stainless Steel Flanges Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Slip-On Flange - SS 304L, SS 304L, Slip-On Flange, Stainless Steel Flanges, ASTM A182 / ASME B16.5, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "slip-on-flange-ss316",
+    "name": "Slip-On Flange - SS 316",
+    "category": "Stainless Steel Flanges",
+    "material": "SS 316",
+    "summary": "Precision-manufactured Slip-On Flange - SS 316 offering molybdenum-alloyed chloride & marine resistance, supplied per ASTM A182 / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS304_Slip-On_Flange_1.webp",
+    "gallery": [
+      "/media/products/SS304_Slip-On_Flange_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 316",
+      "Size Range": "1/2\" to 36\" NB",
+      "Pressure Rating": "150# to 1500# Class",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.5"
+    },
+    "imageAlt": "Slip-On Flange - SS 316 (ASTM A182 / ASME B16.5) — Stainless Steel Flanges Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Slip-On Flange - SS 316, SS 316, Slip-On Flange, Stainless Steel Flanges, ASTM A182 / ASME B16.5, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "slip-on-flange-ss316l",
+    "name": "Slip-On Flange - SS 316L",
+    "category": "Stainless Steel Flanges",
+    "material": "SS 316L",
+    "summary": "Precision-manufactured Slip-On Flange - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per ASTM A182 / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS304_Slip-On_Flange_1.webp",
+    "gallery": [
+      "/media/products/SS304_Slip-On_Flange_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 316L",
+      "Size Range": "1/2\" to 36\" NB",
+      "Pressure Rating": "150# to 1500# Class",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.5"
+    },
+    "imageAlt": "Slip-On Flange - SS 316L (ASTM A182 / ASME B16.5) — Stainless Steel Flanges Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Slip-On Flange - SS 316L, SS 316L, Slip-On Flange, Stainless Steel Flanges, ASTM A182 / ASME B16.5, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "slip-on-flange-ss321",
+    "name": "Slip-On Flange - SS 321",
+    "category": "Stainless Steel Flanges",
+    "material": "SS 321",
+    "summary": "Precision-manufactured Slip-On Flange - SS 321 offering titanium-stabilized elevated temperature stability, supplied per ASTM A182 / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS304_Slip-On_Flange_1.webp",
+    "gallery": [
+      "/media/products/SS304_Slip-On_Flange_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 321",
+      "Size Range": "1/2\" to 36\" NB",
+      "Pressure Rating": "150# to 1500# Class",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.5"
+    },
+    "imageAlt": "Slip-On Flange - SS 321 (ASTM A182 / ASME B16.5) — Stainless Steel Flanges Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Slip-On Flange - SS 321, SS 321, Slip-On Flange, Stainless Steel Flanges, ASTM A182 / ASME B16.5, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "slip-on-flange-ss904l",
+    "name": "Slip-On Flange - SS 904L",
+    "category": "Stainless Steel Flanges",
+    "material": "SS 904L",
+    "summary": "Precision-manufactured Slip-On Flange - SS 904L offering super-austenitic resistance to sulfuric & acid media, supplied per ASTM A182 / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS304_Slip-On_Flange_1.webp",
+    "gallery": [
+      "/media/products/SS304_Slip-On_Flange_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 904L",
+      "Size Range": "1/2\" to 36\" NB",
+      "Pressure Rating": "150# to 1500# Class",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.5"
+    },
+    "imageAlt": "Slip-On Flange - SS 904L (ASTM A182 / ASME B16.5) — Stainless Steel Flanges Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Slip-On Flange - SS 904L, SS 904L, Slip-On Flange, Stainless Steel Flanges, ASTM A182 / ASME B16.5, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "slip-on-flange-duplex-2205",
+    "name": "Slip-On Flange - Duplex 2205",
+    "category": "Stainless Steel Flanges",
+    "material": "Duplex 2205 (UNS S32205)",
+    "summary": "Precision-manufactured Slip-On Flange - Duplex 2205 offering dual-phase UNS S32205 2x yield strength & PREN 34–36 chloride resistance, supplied per ASTM A182 F51 (UNS S32205) / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS304_Slip-On_Flange_1.webp",
+    "gallery": [
+      "/media/products/SS304_Slip-On_Flange_1.webp"
+    ],
+    "specs": {
+      "Material": "Duplex 2205 (UNS S32205)",
+      "Size Range": "1/2\" to 36\" NB",
+      "Pressure Rating": "150# to 1500# Class",
+      "Temperature Range": "-50°C to 300°C",
+      "Standards": "ASTM A182 F51 (UNS S32205) / ASME B16.5"
+    },
+    "imageAlt": "Slip-On Flange - Duplex 2205 (ASTM A182 F51 (UNS S32205) / ASME B16.5) — Stainless Steel Flanges Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Slip-On Flange - Duplex 2205, Duplex 2205, Slip-On Flange, Stainless Steel Flanges, ASTM A182 F51 (UNS S32205) / ASME B16.5, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "blind-flange-ss304l",
+    "name": "Blind Flange - SS 304L",
+    "category": "Stainless Steel Flanges",
+    "material": "SS 304L",
+    "summary": "Precision-manufactured Blind Flange - SS 304L offering low-carbon weldable austenitic resistance, supplied per ASTM A182 / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS304_Blind_Flange_1_Hr5GIEw.webp",
+    "gallery": [
+      "/media/products/SS304_Blind_Flange_1_Hr5GIEw.webp"
+    ],
+    "specs": {
+      "Material": "SS 304L",
+      "Size Range": "1/2\" to 36\" NB",
+      "Pressure Rating": "150# to 2500# Class",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.5"
+    },
+    "imageAlt": "Blind Flange - SS 304L (ASTM A182 / ASME B16.5) — Stainless Steel Flanges Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Blind Flange - SS 304L, SS 304L, Blind Flange, Stainless Steel Flanges, ASTM A182 / ASME B16.5, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "blind-flange-ss316",
+    "name": "Blind Flange - SS 316",
+    "category": "Stainless Steel Flanges",
+    "material": "SS 316",
+    "summary": "Precision-manufactured Blind Flange - SS 316 offering molybdenum-alloyed chloride & marine resistance, supplied per ASTM A182 / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS304_Blind_Flange_1_Hr5GIEw.webp",
+    "gallery": [
+      "/media/products/SS304_Blind_Flange_1_Hr5GIEw.webp"
+    ],
+    "specs": {
+      "Material": "SS 316",
+      "Size Range": "1/2\" to 36\" NB",
+      "Pressure Rating": "150# to 2500# Class",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.5"
+    },
+    "imageAlt": "Blind Flange - SS 316 (ASTM A182 / ASME B16.5) — Stainless Steel Flanges Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Blind Flange - SS 316, SS 316, Blind Flange, Stainless Steel Flanges, ASTM A182 / ASME B16.5, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "blind-flange-ss316l",
+    "name": "Blind Flange - SS 316L",
+    "category": "Stainless Steel Flanges",
+    "material": "SS 316L",
+    "summary": "Precision-manufactured Blind Flange - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per ASTM A182 / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS304_Blind_Flange_1_Hr5GIEw.webp",
+    "gallery": [
+      "/media/products/SS304_Blind_Flange_1_Hr5GIEw.webp"
+    ],
+    "specs": {
+      "Material": "SS 316L",
+      "Size Range": "1/2\" to 36\" NB",
+      "Pressure Rating": "150# to 2500# Class",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.5"
+    },
+    "imageAlt": "Blind Flange - SS 316L (ASTM A182 / ASME B16.5) — Stainless Steel Flanges Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Blind Flange - SS 316L, SS 316L, Blind Flange, Stainless Steel Flanges, ASTM A182 / ASME B16.5, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "blind-flange-ss904l",
+    "name": "Blind Flange - SS 904L",
+    "category": "Stainless Steel Flanges",
+    "material": "SS 904L",
+    "summary": "Precision-manufactured Blind Flange - SS 904L offering super-austenitic resistance to sulfuric & acid media, supplied per ASTM A182 / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS304_Blind_Flange_1_Hr5GIEw.webp",
+    "gallery": [
+      "/media/products/SS304_Blind_Flange_1_Hr5GIEw.webp"
+    ],
+    "specs": {
+      "Material": "SS 904L",
+      "Size Range": "1/2\" to 36\" NB",
+      "Pressure Rating": "150# to 2500# Class",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.5"
+    },
+    "imageAlt": "Blind Flange - SS 904L (ASTM A182 / ASME B16.5) — Stainless Steel Flanges Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Blind Flange - SS 904L, SS 904L, Blind Flange, Stainless Steel Flanges, ASTM A182 / ASME B16.5, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "blind-flange-duplex-2205",
+    "name": "Blind Flange - Duplex 2205",
+    "category": "Stainless Steel Flanges",
+    "material": "Duplex 2205 (UNS S32205)",
+    "summary": "Precision-manufactured Blind Flange - Duplex 2205 offering dual-phase UNS S32205 2x yield strength & PREN 34–36 chloride resistance, supplied per ASTM A182 F51 (UNS S32205) / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS304_Blind_Flange_1_Hr5GIEw.webp",
+    "gallery": [
+      "/media/products/SS304_Blind_Flange_1_Hr5GIEw.webp"
+    ],
+    "specs": {
+      "Material": "Duplex 2205 (UNS S32205)",
+      "Size Range": "1/2\" to 36\" NB",
+      "Pressure Rating": "150# to 2500# Class",
+      "Temperature Range": "-50°C to 300°C",
+      "Standards": "ASTM A182 F51 (UNS S32205) / ASME B16.5"
+    },
+    "imageAlt": "Blind Flange - Duplex 2205 (ASTM A182 F51 (UNS S32205) / ASME B16.5) — Stainless Steel Flanges Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Blind Flange - Duplex 2205, Duplex 2205, Blind Flange, Stainless Steel Flanges, ASTM A182 F51 (UNS S32205) / ASME B16.5, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "socket-weld-flange-ss304",
+    "name": "Socket Weld Flange - SS 304",
+    "category": "Stainless Steel Flanges",
+    "material": "SS 304",
+    "summary": "Precision-manufactured Socket Weld Flange - SS 304 offering versatile 18Cr-8Ni austenitic corrosion resistance, supplied per ASTM A182 / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS321_Socket_Weld_Flange_1.webp",
+    "gallery": [
+      "/media/products/SS321_Socket_Weld_Flange_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 304",
+      "Size Range": "1/2\" to 4\" NB",
+      "Pressure Rating": "150# to 1500# Class",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.5"
+    },
+    "imageAlt": "Socket Weld Flange - SS 304 (ASTM A182 / ASME B16.5) — Stainless Steel Flanges Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Socket Weld Flange - SS 304, SS 304, Socket Weld Flange, Stainless Steel Flanges, ASTM A182 / ASME B16.5, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "socket-weld-flange-ss304l",
+    "name": "Socket Weld Flange - SS 304L",
+    "category": "Stainless Steel Flanges",
+    "material": "SS 304L",
+    "summary": "Precision-manufactured Socket Weld Flange - SS 304L offering low-carbon weldable austenitic resistance, supplied per ASTM A182 / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS321_Socket_Weld_Flange_1.webp",
+    "gallery": [
+      "/media/products/SS321_Socket_Weld_Flange_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 304L",
+      "Size Range": "1/2\" to 4\" NB",
+      "Pressure Rating": "150# to 1500# Class",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.5"
+    },
+    "imageAlt": "Socket Weld Flange - SS 304L (ASTM A182 / ASME B16.5) — Stainless Steel Flanges Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Socket Weld Flange - SS 304L, SS 304L, Socket Weld Flange, Stainless Steel Flanges, ASTM A182 / ASME B16.5, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "socket-weld-flange-ss316",
+    "name": "Socket Weld Flange - SS 316",
+    "category": "Stainless Steel Flanges",
+    "material": "SS 316",
+    "summary": "Precision-manufactured Socket Weld Flange - SS 316 offering molybdenum-alloyed chloride & marine resistance, supplied per ASTM A182 / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS321_Socket_Weld_Flange_1.webp",
+    "gallery": [
+      "/media/products/SS321_Socket_Weld_Flange_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 316",
+      "Size Range": "1/2\" to 4\" NB",
+      "Pressure Rating": "150# to 1500# Class",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.5"
+    },
+    "imageAlt": "Socket Weld Flange - SS 316 (ASTM A182 / ASME B16.5) — Stainless Steel Flanges Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Socket Weld Flange - SS 316, SS 316, Socket Weld Flange, Stainless Steel Flanges, ASTM A182 / ASME B16.5, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "socket-weld-flange-ss316l",
+    "name": "Socket Weld Flange - SS 316L",
+    "category": "Stainless Steel Flanges",
+    "material": "SS 316L",
+    "summary": "Precision-manufactured Socket Weld Flange - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per ASTM A182 / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS321_Socket_Weld_Flange_1.webp",
+    "gallery": [
+      "/media/products/SS321_Socket_Weld_Flange_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 316L",
+      "Size Range": "1/2\" to 4\" NB",
+      "Pressure Rating": "150# to 1500# Class",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.5"
+    },
+    "imageAlt": "Socket Weld Flange - SS 316L (ASTM A182 / ASME B16.5) — Stainless Steel Flanges Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Socket Weld Flange - SS 316L, SS 316L, Socket Weld Flange, Stainless Steel Flanges, ASTM A182 / ASME B16.5, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "socket-weld-flange-duplex-2205",
+    "name": "Socket Weld Flange - Duplex 2205",
+    "category": "Stainless Steel Flanges",
+    "material": "Duplex 2205 (UNS S32205)",
+    "summary": "Precision-manufactured Socket Weld Flange - Duplex 2205 offering dual-phase UNS S32205 2x yield strength & PREN 34–36 chloride resistance, supplied per ASTM A182 F51 (UNS S32205) / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS321_Socket_Weld_Flange_1.webp",
+    "gallery": [
+      "/media/products/SS321_Socket_Weld_Flange_1.webp"
+    ],
+    "specs": {
+      "Material": "Duplex 2205 (UNS S32205)",
+      "Size Range": "1/2\" to 4\" NB",
+      "Pressure Rating": "150# to 1500# Class",
+      "Temperature Range": "-50°C to 300°C",
+      "Standards": "ASTM A182 F51 (UNS S32205) / ASME B16.5"
+    },
+    "imageAlt": "Socket Weld Flange - Duplex 2205 (ASTM A182 F51 (UNS S32205) / ASME B16.5) — Stainless Steel Flanges Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Socket Weld Flange - Duplex 2205, Duplex 2205, Socket Weld Flange, Stainless Steel Flanges, ASTM A182 F51 (UNS S32205) / ASME B16.5, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "threaded-flange-ss304",
+    "name": "Threaded Flange - SS 304",
+    "category": "Stainless Steel Flanges",
+    "material": "SS 304",
+    "summary": "Precision-manufactured Threaded Flange - SS 304 offering versatile 18Cr-8Ni austenitic corrosion resistance, supplied per ASTM A182 / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS316L_Threaded_Flange_1.jpg",
+    "gallery": [
+      "/media/products/SS316L_Threaded_Flange_1.jpg"
+    ],
+    "specs": {
+      "Material": "SS 304",
+      "Size Range": "1/2\" to 12\" NB",
+      "Pressure Rating": "150# to 1500# Class",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.5"
+    },
+    "imageAlt": "Threaded Flange - SS 304 (ASTM A182 / ASME B16.5) — Stainless Steel Flanges Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Threaded Flange - SS 304, SS 304, Threaded Flange, Stainless Steel Flanges, ASTM A182 / ASME B16.5, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "threaded-flange-ss304l",
+    "name": "Threaded Flange - SS 304L",
+    "category": "Stainless Steel Flanges",
+    "material": "SS 304L",
+    "summary": "Precision-manufactured Threaded Flange - SS 304L offering low-carbon weldable austenitic resistance, supplied per ASTM A182 / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS316L_Threaded_Flange_1.jpg",
+    "gallery": [
+      "/media/products/SS316L_Threaded_Flange_1.jpg"
+    ],
+    "specs": {
+      "Material": "SS 304L",
+      "Size Range": "1/2\" to 12\" NB",
+      "Pressure Rating": "150# to 1500# Class",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.5"
+    },
+    "imageAlt": "Threaded Flange - SS 304L (ASTM A182 / ASME B16.5) — Stainless Steel Flanges Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Threaded Flange - SS 304L, SS 304L, Threaded Flange, Stainless Steel Flanges, ASTM A182 / ASME B16.5, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "threaded-flange-ss316",
+    "name": "Threaded Flange - SS 316",
+    "category": "Stainless Steel Flanges",
+    "material": "SS 316",
+    "summary": "Precision-manufactured Threaded Flange - SS 316 offering molybdenum-alloyed chloride & marine resistance, supplied per ASTM A182 / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS316L_Threaded_Flange_1.jpg",
+    "gallery": [
+      "/media/products/SS316L_Threaded_Flange_1.jpg"
+    ],
+    "specs": {
+      "Material": "SS 316",
+      "Size Range": "1/2\" to 12\" NB",
+      "Pressure Rating": "150# to 1500# Class",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.5"
+    },
+    "imageAlt": "Threaded Flange - SS 316 (ASTM A182 / ASME B16.5) — Stainless Steel Flanges Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Threaded Flange - SS 316, SS 316, Threaded Flange, Stainless Steel Flanges, ASTM A182 / ASME B16.5, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "threaded-flange-ss321",
+    "name": "Threaded Flange - SS 321",
+    "category": "Stainless Steel Flanges",
+    "material": "SS 321",
+    "summary": "Precision-manufactured Threaded Flange - SS 321 offering titanium-stabilized elevated temperature stability, supplied per ASTM A182 / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS316L_Threaded_Flange_1.jpg",
+    "gallery": [
+      "/media/products/SS316L_Threaded_Flange_1.jpg"
+    ],
+    "specs": {
+      "Material": "SS 321",
+      "Size Range": "1/2\" to 12\" NB",
+      "Pressure Rating": "150# to 1500# Class",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.5"
+    },
+    "imageAlt": "Threaded Flange - SS 321 (ASTM A182 / ASME B16.5) — Stainless Steel Flanges Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Threaded Flange - SS 321, SS 321, Threaded Flange, Stainless Steel Flanges, ASTM A182 / ASME B16.5, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "lap-joint-flange-ss304",
+    "name": "Lap Joint Flange - SS 304",
+    "category": "Stainless Steel Flanges",
+    "material": "SS 304",
+    "summary": "Precision-manufactured Lap Joint Flange - SS 304 offering versatile 18Cr-8Ni austenitic corrosion resistance, supplied per ASTM A182 / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS347_Lap_Joint_Flange_1.jpg",
+    "gallery": [
+      "/media/products/SS347_Lap_Joint_Flange_1.jpg"
+    ],
+    "specs": {
+      "Material": "SS 304",
+      "Size Range": "1/2\" to 24\" NB",
+      "Pressure Rating": "150# to 1500# Class",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.5"
+    },
+    "imageAlt": "Lap Joint Flange - SS 304 (ASTM A182 / ASME B16.5) — Stainless Steel Flanges Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Lap Joint Flange - SS 304, SS 304, Lap Joint Flange, Stainless Steel Flanges, ASTM A182 / ASME B16.5, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "lap-joint-flange-ss304l",
+    "name": "Lap Joint Flange - SS 304L",
+    "category": "Stainless Steel Flanges",
+    "material": "SS 304L",
+    "summary": "Precision-manufactured Lap Joint Flange - SS 304L offering low-carbon weldable austenitic resistance, supplied per ASTM A182 / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS347_Lap_Joint_Flange_1.jpg",
+    "gallery": [
+      "/media/products/SS347_Lap_Joint_Flange_1.jpg"
+    ],
+    "specs": {
+      "Material": "SS 304L",
+      "Size Range": "1/2\" to 24\" NB",
+      "Pressure Rating": "150# to 1500# Class",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.5"
+    },
+    "imageAlt": "Lap Joint Flange - SS 304L (ASTM A182 / ASME B16.5) — Stainless Steel Flanges Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Lap Joint Flange - SS 304L, SS 304L, Lap Joint Flange, Stainless Steel Flanges, ASTM A182 / ASME B16.5, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "lap-joint-flange-ss316",
+    "name": "Lap Joint Flange - SS 316",
+    "category": "Stainless Steel Flanges",
+    "material": "SS 316",
+    "summary": "Precision-manufactured Lap Joint Flange - SS 316 offering molybdenum-alloyed chloride & marine resistance, supplied per ASTM A182 / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS347_Lap_Joint_Flange_1.jpg",
+    "gallery": [
+      "/media/products/SS347_Lap_Joint_Flange_1.jpg"
+    ],
+    "specs": {
+      "Material": "SS 316",
+      "Size Range": "1/2\" to 24\" NB",
+      "Pressure Rating": "150# to 1500# Class",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.5"
+    },
+    "imageAlt": "Lap Joint Flange - SS 316 (ASTM A182 / ASME B16.5) — Stainless Steel Flanges Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Lap Joint Flange - SS 316, SS 316, Lap Joint Flange, Stainless Steel Flanges, ASTM A182 / ASME B16.5, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "lap-joint-flange-ss316l",
+    "name": "Lap Joint Flange - SS 316L",
+    "category": "Stainless Steel Flanges",
+    "material": "SS 316L",
+    "summary": "Precision-manufactured Lap Joint Flange - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per ASTM A182 / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS347_Lap_Joint_Flange_1.jpg",
+    "gallery": [
+      "/media/products/SS347_Lap_Joint_Flange_1.jpg"
+    ],
+    "specs": {
+      "Material": "SS 316L",
+      "Size Range": "1/2\" to 24\" NB",
+      "Pressure Rating": "150# to 1500# Class",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.5"
+    },
+    "imageAlt": "Lap Joint Flange - SS 316L (ASTM A182 / ASME B16.5) — Stainless Steel Flanges Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Lap Joint Flange - SS 316L, SS 316L, Lap Joint Flange, Stainless Steel Flanges, ASTM A182 / ASME B16.5, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "lap-joint-flange-duplex-2205",
+    "name": "Lap Joint Flange - Duplex 2205",
+    "category": "Stainless Steel Flanges",
+    "material": "Duplex 2205 (UNS S32205)",
+    "summary": "Precision-manufactured Lap Joint Flange - Duplex 2205 offering dual-phase UNS S32205 2x yield strength & PREN 34–36 chloride resistance, supplied per ASTM A182 F51 (UNS S32205) / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS347_Lap_Joint_Flange_1.jpg",
+    "gallery": [
+      "/media/products/SS347_Lap_Joint_Flange_1.jpg"
+    ],
+    "specs": {
+      "Material": "Duplex 2205 (UNS S32205)",
+      "Size Range": "1/2\" to 24\" NB",
+      "Pressure Rating": "150# to 1500# Class",
+      "Temperature Range": "-50°C to 300°C",
+      "Standards": "ASTM A182 F51 (UNS S32205) / ASME B16.5"
+    },
+    "imageAlt": "Lap Joint Flange - Duplex 2205 (ASTM A182 F51 (UNS S32205) / ASME B16.5) — Stainless Steel Flanges Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Lap Joint Flange - Duplex 2205, Duplex 2205, Lap Joint Flange, Stainless Steel Flanges, ASTM A182 F51 (UNS S32205) / ASME B16.5, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "spectacle-blind-flange-ss316",
+    "name": "Spectacle Blind Flange - SS 316",
+    "category": "Stainless Steel Flanges",
+    "material": "SS 316",
+    "summary": "Precision-manufactured Spectacle Blind Flange - SS 316 offering molybdenum-alloyed chloride & marine resistance, supplied per ASTM A182 / ASME B16.48 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS304_Spectacle_Blind_Flange_1.webp",
+    "gallery": [
+      "/media/products/SS304_Spectacle_Blind_Flange_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 316",
+      "Size Range": "1/2\" to 24\" NB",
+      "Pressure Rating": "150# to 1500# Class",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.48"
+    },
+    "imageAlt": "Spectacle Blind Flange - SS 316 (ASTM A182 / ASME B16.48) — Stainless Steel Flanges Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Spectacle Blind Flange - SS 316, SS 316, Spectacle Blind Flange, Stainless Steel Flanges, ASTM A182 / ASME B16.48, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "spectacle-blind-flange-ss316l",
+    "name": "Spectacle Blind Flange - SS 316L",
+    "category": "Stainless Steel Flanges",
+    "material": "SS 316L",
+    "summary": "Precision-manufactured Spectacle Blind Flange - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per ASTM A182 / ASME B16.48 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS304_Spectacle_Blind_Flange_1.webp",
+    "gallery": [
+      "/media/products/SS304_Spectacle_Blind_Flange_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 316L",
+      "Size Range": "1/2\" to 24\" NB",
+      "Pressure Rating": "150# to 1500# Class",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.48"
+    },
+    "imageAlt": "Spectacle Blind Flange - SS 316L (ASTM A182 / ASME B16.48) — Stainless Steel Flanges Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Spectacle Blind Flange - SS 316L, SS 316L, Spectacle Blind Flange, Stainless Steel Flanges, ASTM A182 / ASME B16.48, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "spectacle-blind-flange-duplex-2205",
+    "name": "Spectacle Blind Flange - Duplex 2205",
+    "category": "Stainless Steel Flanges",
+    "material": "Duplex 2205 (UNS S32205)",
+    "summary": "Precision-manufactured Spectacle Blind Flange - Duplex 2205 offering dual-phase UNS S32205 2x yield strength & PREN 34–36 chloride resistance, supplied per ASTM A182 F51 (UNS S32205) / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS304_Spectacle_Blind_Flange_1.webp",
+    "gallery": [
+      "/media/products/SS304_Spectacle_Blind_Flange_1.webp"
+    ],
+    "specs": {
+      "Material": "Duplex 2205 (UNS S32205)",
+      "Size Range": "1/2\" to 24\" NB",
+      "Pressure Rating": "150# to 1500# Class",
+      "Temperature Range": "-50°C to 300°C",
+      "Standards": "ASTM A182 F51 (UNS S32205) / ASME B16.5"
+    },
+    "imageAlt": "Spectacle Blind Flange - Duplex 2205 (ASTM A182 F51 (UNS S32205) / ASME B16.5) — Stainless Steel Flanges Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Spectacle Blind Flange - Duplex 2205, Duplex 2205, Spectacle Blind Flange, Stainless Steel Flanges, ASTM A182 F51 (UNS S32205) / ASME B16.5, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "90-elbow-ss304l",
+    "name": "90° LR Elbow - SS 304L",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 304L",
+    "summary": "Precision-manufactured 90° LR Elbow - SS 304L offering low-carbon weldable austenitic resistance, supplied per ASTM A403 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/assets/prod_elbows.jpg",
+    "gallery": [
+      "/assets/prod_elbows.jpg"
+    ],
+    "specs": {
+      "Material": "SS 304L",
+      "Size Range": "1/2\" to 24\" NB",
+      "Pressure Rating": "Sch 10S to Sch XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A403 / ASME B16.9"
+    },
+    "imageAlt": "90° LR Elbow - SS 304L (ASTM A403 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "90° LR Elbow - SS 304L, SS 304L, 90° LR Elbow, Stainless Steel Pipe Fittings, ASTM A403 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "90-elbow-ss321",
+    "name": "90° LR Elbow - SS 321",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 321",
+    "summary": "Precision-manufactured 90° LR Elbow - SS 321 offering titanium-stabilized elevated temperature stability, supplied per ASTM A403 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/assets/prod_elbows.jpg",
+    "gallery": [
+      "/assets/prod_elbows.jpg"
+    ],
+    "specs": {
+      "Material": "SS 321",
+      "Size Range": "1/2\" to 24\" NB",
+      "Pressure Rating": "Sch 10S to Sch XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A403 / ASME B16.9"
+    },
+    "imageAlt": "90° LR Elbow - SS 321 (ASTM A403 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "90° LR Elbow - SS 321, SS 321, 90° LR Elbow, Stainless Steel Pipe Fittings, ASTM A403 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "90-elbow-ss310s",
+    "name": "90° LR Elbow - SS 310S",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 310S",
+    "summary": "Precision-manufactured 90° LR Elbow - SS 310S offering high chromium-nickel thermal oxidation resistance up to 1100°C, supplied per ASTM A403 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/assets/prod_elbows.jpg",
+    "gallery": [
+      "/assets/prod_elbows.jpg"
+    ],
+    "specs": {
+      "Material": "SS 310S",
+      "Size Range": "1/2\" to 24\" NB",
+      "Pressure Rating": "Sch 10S to Sch XXS",
+      "Temperature Range": "-50°C to 1100°C",
+      "Standards": "ASTM A403 / ASME B16.9"
+    },
+    "imageAlt": "90° LR Elbow - SS 310S (ASTM A403 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "90° LR Elbow - SS 310S, SS 310S, 90° LR Elbow, Stainless Steel Pipe Fittings, ASTM A403 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "90-elbow-ss904l",
+    "name": "90° LR Elbow - SS 904L",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 904L",
+    "summary": "Precision-manufactured 90° LR Elbow - SS 904L offering super-austenitic resistance to sulfuric & acid media, supplied per ASTM A403 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/assets/prod_elbows.jpg",
+    "gallery": [
+      "/assets/prod_elbows.jpg"
+    ],
+    "specs": {
+      "Material": "SS 904L",
+      "Size Range": "1/2\" to 24\" NB",
+      "Pressure Rating": "Sch 10S to Sch XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A403 / ASME B16.9"
+    },
+    "imageAlt": "90° LR Elbow - SS 904L (ASTM A403 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "90° LR Elbow - SS 904L, SS 904L, 90° LR Elbow, Stainless Steel Pipe Fittings, ASTM A403 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "45-lr-elbow-ss304",
+    "name": "45° LR Elbow - SS 304",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 304",
+    "summary": "Precision-manufactured 45° LR Elbow - SS 304 offering versatile 18Cr-8Ni austenitic corrosion resistance, supplied per ASTM A403 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/expanded/ss-buttweld-fittings.jpg",
+    "gallery": [
+      "/media/expanded/ss-buttweld-fittings.jpg"
+    ],
+    "specs": {
+      "Material": "SS 304",
+      "Size Range": "1/2\" to 24\" NB",
+      "Pressure Rating": "Sch 10S to Sch XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A403 / ASME B16.9"
+    },
+    "imageAlt": "45° LR Elbow - SS 304 (ASTM A403 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "45° LR Elbow - SS 304, SS 304, 45° LR Elbow, Stainless Steel Pipe Fittings, ASTM A403 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "45-lr-elbow-ss316",
+    "name": "45° LR Elbow - SS 316",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 316",
+    "summary": "Precision-manufactured 45° LR Elbow - SS 316 offering molybdenum-alloyed chloride & marine resistance, supplied per ASTM A403 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/expanded/ss-buttweld-fittings.jpg",
+    "gallery": [
+      "/media/expanded/ss-buttweld-fittings.jpg"
+    ],
+    "specs": {
+      "Material": "SS 316",
+      "Size Range": "1/2\" to 24\" NB",
+      "Pressure Rating": "Sch 10S to Sch XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A403 / ASME B16.9"
+    },
+    "imageAlt": "45° LR Elbow - SS 316 (ASTM A403 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "45° LR Elbow - SS 316, SS 316, 45° LR Elbow, Stainless Steel Pipe Fittings, ASTM A403 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "45-lr-elbow-ss316l",
+    "name": "45° LR Elbow - SS 316L",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 316L",
+    "summary": "Precision-manufactured 45° LR Elbow - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per ASTM A403 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/expanded/ss-buttweld-fittings.jpg",
+    "gallery": [
+      "/media/expanded/ss-buttweld-fittings.jpg"
+    ],
+    "specs": {
+      "Material": "SS 316L",
+      "Size Range": "1/2\" to 24\" NB",
+      "Pressure Rating": "Sch 10S to Sch XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A403 / ASME B16.9"
+    },
+    "imageAlt": "45° LR Elbow - SS 316L (ASTM A403 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "45° LR Elbow - SS 316L, SS 316L, 45° LR Elbow, Stainless Steel Pipe Fittings, ASTM A403 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "45-lr-elbow-ss321",
+    "name": "45° LR Elbow - SS 321",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 321",
+    "summary": "Precision-manufactured 45° LR Elbow - SS 321 offering titanium-stabilized elevated temperature stability, supplied per ASTM A403 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/expanded/ss-buttweld-fittings.jpg",
+    "gallery": [
+      "/media/expanded/ss-buttweld-fittings.jpg"
+    ],
+    "specs": {
+      "Material": "SS 321",
+      "Size Range": "1/2\" to 24\" NB",
+      "Pressure Rating": "Sch 10S to Sch XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A403 / ASME B16.9"
+    },
+    "imageAlt": "45° LR Elbow - SS 321 (ASTM A403 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "45° LR Elbow - SS 321, SS 321, 45° LR Elbow, Stainless Steel Pipe Fittings, ASTM A403 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "45-lr-elbow-duplex-2205",
+    "name": "45° LR Elbow - Duplex 2205",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "Duplex 2205 (UNS S32205)",
+    "summary": "Precision-manufactured 45° LR Elbow - Duplex 2205 offering dual-phase UNS S32205 2x yield strength & PREN 34–36 chloride resistance, supplied per ASTM A815 UNS S32205 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/expanded/ss-buttweld-fittings.jpg",
+    "gallery": [
+      "/media/expanded/ss-buttweld-fittings.jpg"
+    ],
+    "specs": {
+      "Material": "Duplex 2205 (UNS S32205)",
+      "Size Range": "1/2\" to 24\" NB",
+      "Pressure Rating": "Sch 10S to Sch XXS",
+      "Temperature Range": "-50°C to 300°C",
+      "Standards": "ASTM A815 UNS S32205 / ASME B16.9"
+    },
+    "imageAlt": "45° LR Elbow - Duplex 2205 (ASTM A815 UNS S32205 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "45° LR Elbow - Duplex 2205, Duplex 2205, 45° LR Elbow, Stainless Steel Pipe Fittings, ASTM A815 UNS S32205 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "equal-tee-ss304l",
+    "name": "Equal Tee - SS 304L",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 304L",
+    "summary": "Precision-manufactured Equal Tee - SS 304L offering low-carbon weldable austenitic resistance, supplied per ASTM A403 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/assets/prod_tees.jpg",
+    "gallery": [
+      "/assets/prod_tees.jpg"
+    ],
+    "specs": {
+      "Material": "SS 304L",
+      "Size Range": "1/2\" to 24\" NB",
+      "Pressure Rating": "Sch 10S to Sch XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A403 / ASME B16.9"
+    },
+    "imageAlt": "Equal Tee - SS 304L (ASTM A403 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Equal Tee - SS 304L, SS 304L, Equal Tee, Stainless Steel Pipe Fittings, ASTM A403 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "equal-tee-ss316",
+    "name": "Equal Tee - SS 316",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 316",
+    "summary": "Precision-manufactured Equal Tee - SS 316 offering molybdenum-alloyed chloride & marine resistance, supplied per ASTM A403 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/assets/prod_tees.jpg",
+    "gallery": [
+      "/assets/prod_tees.jpg"
+    ],
+    "specs": {
+      "Material": "SS 316",
+      "Size Range": "1/2\" to 24\" NB",
+      "Pressure Rating": "Sch 10S to Sch XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A403 / ASME B16.9"
+    },
+    "imageAlt": "Equal Tee - SS 316 (ASTM A403 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Equal Tee - SS 316, SS 316, Equal Tee, Stainless Steel Pipe Fittings, ASTM A403 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "equal-tee-ss316l",
+    "name": "Equal Tee - SS 316L",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 316L",
+    "summary": "Precision-manufactured Equal Tee - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per ASTM A403 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/assets/prod_tees.jpg",
+    "gallery": [
+      "/assets/prod_tees.jpg"
+    ],
+    "specs": {
+      "Material": "SS 316L",
+      "Size Range": "1/2\" to 24\" NB",
+      "Pressure Rating": "Sch 10S to Sch XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A403 / ASME B16.9"
+    },
+    "imageAlt": "Equal Tee - SS 316L (ASTM A403 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Equal Tee - SS 316L, SS 316L, Equal Tee, Stainless Steel Pipe Fittings, ASTM A403 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "equal-tee-ss321",
+    "name": "Equal Tee - SS 321",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 321",
+    "summary": "Precision-manufactured Equal Tee - SS 321 offering titanium-stabilized elevated temperature stability, supplied per ASTM A403 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/assets/prod_tees.jpg",
+    "gallery": [
+      "/assets/prod_tees.jpg"
+    ],
+    "specs": {
+      "Material": "SS 321",
+      "Size Range": "1/2\" to 24\" NB",
+      "Pressure Rating": "Sch 10S to Sch XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A403 / ASME B16.9"
+    },
+    "imageAlt": "Equal Tee - SS 321 (ASTM A403 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Equal Tee - SS 321, SS 321, Equal Tee, Stainless Steel Pipe Fittings, ASTM A403 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "equal-tee-ss310s",
+    "name": "Equal Tee - SS 310S",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 310S",
+    "summary": "Precision-manufactured Equal Tee - SS 310S offering high chromium-nickel thermal oxidation resistance up to 1100°C, supplied per ASTM A403 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/assets/prod_tees.jpg",
+    "gallery": [
+      "/assets/prod_tees.jpg"
+    ],
+    "specs": {
+      "Material": "SS 310S",
+      "Size Range": "1/2\" to 24\" NB",
+      "Pressure Rating": "Sch 10S to Sch XXS",
+      "Temperature Range": "-50°C to 1100°C",
+      "Standards": "ASTM A403 / ASME B16.9"
+    },
+    "imageAlt": "Equal Tee - SS 310S (ASTM A403 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Equal Tee - SS 310S, SS 310S, Equal Tee, Stainless Steel Pipe Fittings, ASTM A403 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "concentric-reducer-ss304",
+    "name": "Concentric Reducer - SS 304",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 304",
+    "summary": "Precision-manufactured Concentric Reducer - SS 304 offering versatile 18Cr-8Ni austenitic corrosion resistance, supplied per ASTM A403 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/assets/prod_reducers.jpg",
+    "gallery": [
+      "/assets/prod_reducers.jpg"
+    ],
+    "specs": {
+      "Material": "SS 304",
+      "Size Range": "1/2\"x1/4\" to 24\"x12\"",
+      "Pressure Rating": "Sch 10S to Sch XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A403 / ASME B16.9"
+    },
+    "imageAlt": "Concentric Reducer - SS 304 (ASTM A403 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Concentric Reducer - SS 304, SS 304, Concentric Reducer, Stainless Steel Pipe Fittings, ASTM A403 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "concentric-reducer-ss304l",
+    "name": "Concentric Reducer - SS 304L",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 304L",
+    "summary": "Precision-manufactured Concentric Reducer - SS 304L offering low-carbon weldable austenitic resistance, supplied per ASTM A403 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/assets/prod_reducers.jpg",
+    "gallery": [
+      "/assets/prod_reducers.jpg"
+    ],
+    "specs": {
+      "Material": "SS 304L",
+      "Size Range": "1/2\"x1/4\" to 24\"x12\"",
+      "Pressure Rating": "Sch 10S to Sch XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A403 / ASME B16.9"
+    },
+    "imageAlt": "Concentric Reducer - SS 304L (ASTM A403 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Concentric Reducer - SS 304L, SS 304L, Concentric Reducer, Stainless Steel Pipe Fittings, ASTM A403 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "concentric-reducer-ss316l",
+    "name": "Concentric Reducer - SS 316L",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 316L",
+    "summary": "Precision-manufactured Concentric Reducer - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per ASTM A403 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/assets/prod_reducers.jpg",
+    "gallery": [
+      "/assets/prod_reducers.jpg"
+    ],
+    "specs": {
+      "Material": "SS 316L",
+      "Size Range": "1/2\"x1/4\" to 24\"x12\"",
+      "Pressure Rating": "Sch 10S to Sch XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A403 / ASME B16.9"
+    },
+    "imageAlt": "Concentric Reducer - SS 316L (ASTM A403 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Concentric Reducer - SS 316L, SS 316L, Concentric Reducer, Stainless Steel Pipe Fittings, ASTM A403 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "concentric-reducer-ss321",
+    "name": "Concentric Reducer - SS 321",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 321",
+    "summary": "Precision-manufactured Concentric Reducer - SS 321 offering titanium-stabilized elevated temperature stability, supplied per ASTM A403 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/assets/prod_reducers.jpg",
+    "gallery": [
+      "/assets/prod_reducers.jpg"
+    ],
+    "specs": {
+      "Material": "SS 321",
+      "Size Range": "1/2\"x1/4\" to 24\"x12\"",
+      "Pressure Rating": "Sch 10S to Sch XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A403 / ASME B16.9"
+    },
+    "imageAlt": "Concentric Reducer - SS 321 (ASTM A403 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Concentric Reducer - SS 321, SS 321, Concentric Reducer, Stainless Steel Pipe Fittings, ASTM A403 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "concentric-reducer-ss904l",
+    "name": "Concentric Reducer - SS 904L",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 904L",
+    "summary": "Precision-manufactured Concentric Reducer - SS 904L offering super-austenitic resistance to sulfuric & acid media, supplied per ASTM A403 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/assets/prod_reducers.jpg",
+    "gallery": [
+      "/assets/prod_reducers.jpg"
+    ],
+    "specs": {
+      "Material": "SS 904L",
+      "Size Range": "1/2\"x1/4\" to 24\"x12\"",
+      "Pressure Rating": "Sch 10S to Sch XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A403 / ASME B16.9"
+    },
+    "imageAlt": "Concentric Reducer - SS 904L (ASTM A403 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Concentric Reducer - SS 904L, SS 904L, Concentric Reducer, Stainless Steel Pipe Fittings, ASTM A403 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "eccentric-reducer-ss304l",
+    "name": "Eccentric Reducer - SS 304L",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 304L",
+    "summary": "Precision-manufactured Eccentric Reducer - SS 304L offering low-carbon weldable austenitic resistance, supplied per ASTM A403 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/Reducer_-_Concentric_-_SS316_1.jpg",
+    "gallery": [
+      "/media/products/Reducer_-_Concentric_-_SS316_1.jpg"
+    ],
+    "specs": {
+      "Material": "SS 304L",
+      "Size Range": "1/2\"x1/4\" to 24\"x12\"",
+      "Pressure Rating": "Sch 10S to Sch XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A403 / ASME B16.9"
+    },
+    "imageAlt": "Eccentric Reducer - SS 304L (ASTM A403 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Eccentric Reducer - SS 304L, SS 304L, Eccentric Reducer, Stainless Steel Pipe Fittings, ASTM A403 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "eccentric-reducer-ss316",
+    "name": "Eccentric Reducer - SS 316",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 316",
+    "summary": "Precision-manufactured Eccentric Reducer - SS 316 offering molybdenum-alloyed chloride & marine resistance, supplied per ASTM A403 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/Reducer_-_Concentric_-_SS316_1.jpg",
+    "gallery": [
+      "/media/products/Reducer_-_Concentric_-_SS316_1.jpg"
+    ],
+    "specs": {
+      "Material": "SS 316",
+      "Size Range": "1/2\"x1/4\" to 24\"x12\"",
+      "Pressure Rating": "Sch 10S to Sch XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A403 / ASME B16.9"
+    },
+    "imageAlt": "Eccentric Reducer - SS 316 (ASTM A403 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Eccentric Reducer - SS 316, SS 316, Eccentric Reducer, Stainless Steel Pipe Fittings, ASTM A403 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "eccentric-reducer-ss316l",
+    "name": "Eccentric Reducer - SS 316L",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 316L",
+    "summary": "Precision-manufactured Eccentric Reducer - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per ASTM A403 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/Reducer_-_Concentric_-_SS316_1.jpg",
+    "gallery": [
+      "/media/products/Reducer_-_Concentric_-_SS316_1.jpg"
+    ],
+    "specs": {
+      "Material": "SS 316L",
+      "Size Range": "1/2\"x1/4\" to 24\"x12\"",
+      "Pressure Rating": "Sch 10S to Sch XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A403 / ASME B16.9"
+    },
+    "imageAlt": "Eccentric Reducer - SS 316L (ASTM A403 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Eccentric Reducer - SS 316L, SS 316L, Eccentric Reducer, Stainless Steel Pipe Fittings, ASTM A403 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "eccentric-reducer-ss321",
+    "name": "Eccentric Reducer - SS 321",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 321",
+    "summary": "Precision-manufactured Eccentric Reducer - SS 321 offering titanium-stabilized elevated temperature stability, supplied per ASTM A403 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/Reducer_-_Concentric_-_SS316_1.jpg",
+    "gallery": [
+      "/media/products/Reducer_-_Concentric_-_SS316_1.jpg"
+    ],
+    "specs": {
+      "Material": "SS 321",
+      "Size Range": "1/2\"x1/4\" to 24\"x12\"",
+      "Pressure Rating": "Sch 10S to Sch XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A403 / ASME B16.9"
+    },
+    "imageAlt": "Eccentric Reducer - SS 321 (ASTM A403 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Eccentric Reducer - SS 321, SS 321, Eccentric Reducer, Stainless Steel Pipe Fittings, ASTM A403 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "long-stub-end-ss304",
+    "name": "Long Pattern Stub End - SS 304",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 304",
+    "summary": "Precision-manufactured Long Pattern Stub End - SS 304 offering versatile 18Cr-8Ni austenitic corrosion resistance, supplied per ASTM A403 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/assets/prod_stubends.jpg",
+    "gallery": [
+      "/assets/prod_stubends.jpg"
+    ],
+    "specs": {
+      "Material": "SS 304",
+      "Size Range": "1/2\" to 16\" NB",
+      "Pressure Rating": "Sch 10S to Sch 80S",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A403 / ASME B16.9"
+    },
+    "imageAlt": "Long Pattern Stub End - SS 304 (ASTM A403 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Long Pattern Stub End - SS 304, SS 304, Long Pattern Stub End, Stainless Steel Pipe Fittings, ASTM A403 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "long-stub-end-ss304l",
+    "name": "Long Pattern Stub End - SS 304L",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 304L",
+    "summary": "Precision-manufactured Long Pattern Stub End - SS 304L offering low-carbon weldable austenitic resistance, supplied per ASTM A403 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/assets/prod_stubends.jpg",
+    "gallery": [
+      "/assets/prod_stubends.jpg"
+    ],
+    "specs": {
+      "Material": "SS 304L",
+      "Size Range": "1/2\" to 16\" NB",
+      "Pressure Rating": "Sch 10S to Sch 80S",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A403 / ASME B16.9"
+    },
+    "imageAlt": "Long Pattern Stub End - SS 304L (ASTM A403 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Long Pattern Stub End - SS 304L, SS 304L, Long Pattern Stub End, Stainless Steel Pipe Fittings, ASTM A403 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "long-stub-end-ss316",
+    "name": "Long Pattern Stub End - SS 316",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 316",
+    "summary": "Precision-manufactured Long Pattern Stub End - SS 316 offering molybdenum-alloyed chloride & marine resistance, supplied per ASTM A403 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/assets/prod_stubends.jpg",
+    "gallery": [
+      "/assets/prod_stubends.jpg"
+    ],
+    "specs": {
+      "Material": "SS 316",
+      "Size Range": "1/2\" to 16\" NB",
+      "Pressure Rating": "Sch 10S to Sch 80S",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A403 / ASME B16.9"
+    },
+    "imageAlt": "Long Pattern Stub End - SS 316 (ASTM A403 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Long Pattern Stub End - SS 316, SS 316, Long Pattern Stub End, Stainless Steel Pipe Fittings, ASTM A403 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "long-stub-end-ss316l",
+    "name": "Long Pattern Stub End - SS 316L",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 316L",
+    "summary": "Precision-manufactured Long Pattern Stub End - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per ASTM A403 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/assets/prod_stubends.jpg",
+    "gallery": [
+      "/assets/prod_stubends.jpg"
+    ],
+    "specs": {
+      "Material": "SS 316L",
+      "Size Range": "1/2\" to 16\" NB",
+      "Pressure Rating": "Sch 10S to Sch 80S",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A403 / ASME B16.9"
+    },
+    "imageAlt": "Long Pattern Stub End - SS 316L (ASTM A403 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Long Pattern Stub End - SS 316L, SS 316L, Long Pattern Stub End, Stainless Steel Pipe Fittings, ASTM A403 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "long-stub-end-ss321",
+    "name": "Long Pattern Stub End - SS 321",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 321",
+    "summary": "Precision-manufactured Long Pattern Stub End - SS 321 offering titanium-stabilized elevated temperature stability, supplied per ASTM A403 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/assets/prod_stubends.jpg",
+    "gallery": [
+      "/assets/prod_stubends.jpg"
+    ],
+    "specs": {
+      "Material": "SS 321",
+      "Size Range": "1/2\" to 16\" NB",
+      "Pressure Rating": "Sch 10S to Sch 80S",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A403 / ASME B16.9"
+    },
+    "imageAlt": "Long Pattern Stub End - SS 321 (ASTM A403 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Long Pattern Stub End - SS 321, SS 321, Long Pattern Stub End, Stainless Steel Pipe Fittings, ASTM A403 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "long-stub-end-ss904l",
+    "name": "Long Pattern Stub End - SS 904L",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 904L",
+    "summary": "Precision-manufactured Long Pattern Stub End - SS 904L offering super-austenitic resistance to sulfuric & acid media, supplied per ASTM A403 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/assets/prod_stubends.jpg",
+    "gallery": [
+      "/assets/prod_stubends.jpg"
+    ],
+    "specs": {
+      "Material": "SS 904L",
+      "Size Range": "1/2\" to 16\" NB",
+      "Pressure Rating": "Sch 10S to Sch 80S",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A403 / ASME B16.9"
+    },
+    "imageAlt": "Long Pattern Stub End - SS 904L (ASTM A403 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Long Pattern Stub End - SS 904L, SS 904L, Long Pattern Stub End, Stainless Steel Pipe Fittings, ASTM A403 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "pipe-cap-ss304",
+    "name": "Semi-Ellipsoidal Pipe Cap - SS 304",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 304",
+    "summary": "Precision-manufactured Semi-Ellipsoidal Pipe Cap - SS 304 offering versatile 18Cr-8Ni austenitic corrosion resistance, supplied per ASTM A403 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/Pipe_Cap_-_SS904L_1.webp",
+    "gallery": [
+      "/media/products/Pipe_Cap_-_SS904L_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 304",
+      "Size Range": "1/2\" to 48\" NB",
+      "Pressure Rating": "Sch 10S to Sch XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A403 / ASME B16.9"
+    },
+    "imageAlt": "Semi-Ellipsoidal Pipe Cap - SS 304 (ASTM A403 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Semi-Ellipsoidal Pipe Cap - SS 304, SS 304, Semi-Ellipsoidal Pipe Cap, Stainless Steel Pipe Fittings, ASTM A403 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "pipe-cap-ss304l",
+    "name": "Semi-Ellipsoidal Pipe Cap - SS 304L",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 304L",
+    "summary": "Precision-manufactured Semi-Ellipsoidal Pipe Cap - SS 304L offering low-carbon weldable austenitic resistance, supplied per ASTM A403 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/Pipe_Cap_-_SS904L_1.webp",
+    "gallery": [
+      "/media/products/Pipe_Cap_-_SS904L_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 304L",
+      "Size Range": "1/2\" to 48\" NB",
+      "Pressure Rating": "Sch 10S to Sch XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A403 / ASME B16.9"
+    },
+    "imageAlt": "Semi-Ellipsoidal Pipe Cap - SS 304L (ASTM A403 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Semi-Ellipsoidal Pipe Cap - SS 304L, SS 304L, Semi-Ellipsoidal Pipe Cap, Stainless Steel Pipe Fittings, ASTM A403 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "pipe-cap-ss316",
+    "name": "Semi-Ellipsoidal Pipe Cap - SS 316",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 316",
+    "summary": "Precision-manufactured Semi-Ellipsoidal Pipe Cap - SS 316 offering molybdenum-alloyed chloride & marine resistance, supplied per ASTM A403 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/Pipe_Cap_-_SS904L_1.webp",
+    "gallery": [
+      "/media/products/Pipe_Cap_-_SS904L_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 316",
+      "Size Range": "1/2\" to 48\" NB",
+      "Pressure Rating": "Sch 10S to Sch XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A403 / ASME B16.9"
+    },
+    "imageAlt": "Semi-Ellipsoidal Pipe Cap - SS 316 (ASTM A403 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Semi-Ellipsoidal Pipe Cap - SS 316, SS 316, Semi-Ellipsoidal Pipe Cap, Stainless Steel Pipe Fittings, ASTM A403 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "pipe-cap-ss316l",
+    "name": "Semi-Ellipsoidal Pipe Cap - SS 316L",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 316L",
+    "summary": "Precision-manufactured Semi-Ellipsoidal Pipe Cap - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per ASTM A403 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/Pipe_Cap_-_SS904L_1.webp",
+    "gallery": [
+      "/media/products/Pipe_Cap_-_SS904L_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 316L",
+      "Size Range": "1/2\" to 48\" NB",
+      "Pressure Rating": "Sch 10S to Sch XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A403 / ASME B16.9"
+    },
+    "imageAlt": "Semi-Ellipsoidal Pipe Cap - SS 316L (ASTM A403 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Semi-Ellipsoidal Pipe Cap - SS 316L, SS 316L, Semi-Ellipsoidal Pipe Cap, Stainless Steel Pipe Fittings, ASTM A403 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "pipe-cap-ss321",
+    "name": "Semi-Ellipsoidal Pipe Cap - SS 321",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 321",
+    "summary": "Precision-manufactured Semi-Ellipsoidal Pipe Cap - SS 321 offering titanium-stabilized elevated temperature stability, supplied per ASTM A403 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/Pipe_Cap_-_SS904L_1.webp",
+    "gallery": [
+      "/media/products/Pipe_Cap_-_SS904L_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 321",
+      "Size Range": "1/2\" to 48\" NB",
+      "Pressure Rating": "Sch 10S to Sch XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A403 / ASME B16.9"
+    },
+    "imageAlt": "Semi-Ellipsoidal Pipe Cap - SS 321 (ASTM A403 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Semi-Ellipsoidal Pipe Cap - SS 321, SS 321, Semi-Ellipsoidal Pipe Cap, Stainless Steel Pipe Fittings, ASTM A403 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "barrel-nipple-ss316",
+    "name": "Barrel Nipple - SS 316",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 316",
+    "summary": "Precision-manufactured Barrel Nipple - SS 316 offering molybdenum-alloyed chloride & marine resistance, supplied per ASTM A733 / ASME B1.20.1 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/Barrel_Nipple_-_SS304_1.webp",
+    "gallery": [
+      "/media/products/Barrel_Nipple_-_SS304_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 316",
+      "Size Range": "1/8\" to 4\" NPT/BSP",
+      "Pressure Rating": "Sch 40S / 80S / XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A733 / ASME B1.20.1"
+    },
+    "imageAlt": "Barrel Nipple - SS 316 (ASTM A733 / ASME B1.20.1) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Barrel Nipple - SS 316, SS 316, Barrel Nipple, Stainless Steel Pipe Fittings, ASTM A733 / ASME B1.20.1, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "barrel-nipple-ss316l",
+    "name": "Barrel Nipple - SS 316L",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 316L",
+    "summary": "Precision-manufactured Barrel Nipple - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per ASTM A733 / ASME B1.20.1 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/Barrel_Nipple_-_SS304_1.webp",
+    "gallery": [
+      "/media/products/Barrel_Nipple_-_SS304_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 316L",
+      "Size Range": "1/8\" to 4\" NPT/BSP",
+      "Pressure Rating": "Sch 40S / 80S / XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A733 / ASME B1.20.1"
+    },
+    "imageAlt": "Barrel Nipple - SS 316L (ASTM A733 / ASME B1.20.1) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Barrel Nipple - SS 316L, SS 316L, Barrel Nipple, Stainless Steel Pipe Fittings, ASTM A733 / ASME B1.20.1, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "barrel-nipple-ss321",
+    "name": "Barrel Nipple - SS 321",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 321",
+    "summary": "Precision-manufactured Barrel Nipple - SS 321 offering titanium-stabilized elevated temperature stability, supplied per ASTM A733 / ASME B1.20.1 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/Barrel_Nipple_-_SS304_1.webp",
+    "gallery": [
+      "/media/products/Barrel_Nipple_-_SS304_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 321",
+      "Size Range": "1/8\" to 4\" NPT/BSP",
+      "Pressure Rating": "Sch 40S / 80S / XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A733 / ASME B1.20.1"
+    },
+    "imageAlt": "Barrel Nipple - SS 321 (ASTM A733 / ASME B1.20.1) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Barrel Nipple - SS 321, SS 321, Barrel Nipple, Stainless Steel Pipe Fittings, ASTM A733 / ASME B1.20.1, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "hex-nipple-ss304",
+    "name": "Hex Nipple - SS 304",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 304",
+    "summary": "Precision-manufactured Hex Nipple - SS 304 offering versatile 18Cr-8Ni austenitic corrosion resistance, supplied per ASTM A182 / ASME B16.11 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/Hex_Nipple_-_SS316_1.webp",
+    "gallery": [
+      "/media/products/Hex_Nipple_-_SS316_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 304",
+      "Size Range": "1/8\" to 4\" NPT/BSP",
+      "Pressure Rating": "Class 3000# / Sch 80S",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.11"
+    },
+    "imageAlt": "Hex Nipple - SS 304 (ASTM A182 / ASME B16.11) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Hex Nipple - SS 304, SS 304, Hex Nipple, Stainless Steel Pipe Fittings, ASTM A182 / ASME B16.11, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "hex-nipple-ss316l",
+    "name": "Hex Nipple - SS 316L",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 316L",
+    "summary": "Precision-manufactured Hex Nipple - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per ASTM A182 / ASME B16.11 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/Hex_Nipple_-_SS316_1.webp",
+    "gallery": [
+      "/media/products/Hex_Nipple_-_SS316_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 316L",
+      "Size Range": "1/8\" to 4\" NPT/BSP",
+      "Pressure Rating": "Class 3000# / Sch 80S",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.11"
+    },
+    "imageAlt": "Hex Nipple - SS 316L (ASTM A182 / ASME B16.11) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Hex Nipple - SS 316L, SS 316L, Hex Nipple, Stainless Steel Pipe Fittings, ASTM A182 / ASME B16.11, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "hex-nipple-ss321",
+    "name": "Hex Nipple - SS 321",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 321",
+    "summary": "Precision-manufactured Hex Nipple - SS 321 offering titanium-stabilized elevated temperature stability, supplied per ASTM A182 / ASME B16.11 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/Hex_Nipple_-_SS316_1.webp",
+    "gallery": [
+      "/media/products/Hex_Nipple_-_SS316_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 321",
+      "Size Range": "1/8\" to 4\" NPT/BSP",
+      "Pressure Rating": "Class 3000# / Sch 80S",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.11"
+    },
+    "imageAlt": "Hex Nipple - SS 321 (ASTM A182 / ASME B16.11) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Hex Nipple - SS 321, SS 321, Hex Nipple, Stainless Steel Pipe Fittings, ASTM A182 / ASME B16.11, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "full-coupling-ss304",
+    "name": "Full Coupling - SS 304",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 304",
+    "summary": "Precision-manufactured Full Coupling - SS 304 offering versatile 18Cr-8Ni austenitic corrosion resistance, supplied per ASTM A182 / ASME B16.11 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/Full_Coupling_-_SS347_1.jpg",
+    "gallery": [
+      "/media/products/Full_Coupling_-_SS347_1.jpg"
+    ],
+    "specs": {
+      "Material": "SS 304",
+      "Size Range": "1/8\" to 4\" NPT/SW",
+      "Pressure Rating": "Class 3000# & 6000#",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.11"
+    },
+    "imageAlt": "Full Coupling - SS 304 (ASTM A182 / ASME B16.11) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Full Coupling - SS 304, SS 304, Full Coupling, Stainless Steel Pipe Fittings, ASTM A182 / ASME B16.11, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "full-coupling-ss316",
+    "name": "Full Coupling - SS 316",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 316",
+    "summary": "Precision-manufactured Full Coupling - SS 316 offering molybdenum-alloyed chloride & marine resistance, supplied per ASTM A182 / ASME B16.11 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/Full_Coupling_-_SS347_1.jpg",
+    "gallery": [
+      "/media/products/Full_Coupling_-_SS347_1.jpg"
+    ],
+    "specs": {
+      "Material": "SS 316",
+      "Size Range": "1/8\" to 4\" NPT/SW",
+      "Pressure Rating": "Class 3000# & 6000#",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.11"
+    },
+    "imageAlt": "Full Coupling - SS 316 (ASTM A182 / ASME B16.11) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Full Coupling - SS 316, SS 316, Full Coupling, Stainless Steel Pipe Fittings, ASTM A182 / ASME B16.11, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "full-coupling-ss316l",
+    "name": "Full Coupling - SS 316L",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 316L",
+    "summary": "Precision-manufactured Full Coupling - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per ASTM A182 / ASME B16.11 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/Full_Coupling_-_SS347_1.jpg",
+    "gallery": [
+      "/media/products/Full_Coupling_-_SS347_1.jpg"
+    ],
+    "specs": {
+      "Material": "SS 316L",
+      "Size Range": "1/8\" to 4\" NPT/SW",
+      "Pressure Rating": "Class 3000# & 6000#",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.11"
+    },
+    "imageAlt": "Full Coupling - SS 316L (ASTM A182 / ASME B16.11) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Full Coupling - SS 316L, SS 316L, Full Coupling, Stainless Steel Pipe Fittings, ASTM A182 / ASME B16.11, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "weldolet-ss304",
+    "name": "Forged Weldolet - SS 304",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 304",
+    "summary": "Precision-manufactured Forged Weldolet - SS 304 offering versatile 18Cr-8Ni austenitic corrosion resistance, supplied per MSS SP-97 / ASTM A182 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/Weldolet_-_SS321_1.webp",
+    "gallery": [
+      "/media/products/Weldolet_-_SS321_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 304",
+      "Size Range": "1/2\" to 12\" Branch",
+      "Pressure Rating": "Sch 40S / 80S / XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "MSS SP-97 / ASTM A182"
+    },
+    "imageAlt": "Forged Weldolet - SS 304 (MSS SP-97 / ASTM A182) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Forged Weldolet - SS 304, SS 304, Forged Weldolet, Stainless Steel Pipe Fittings, MSS SP-97 / ASTM A182, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "weldolet-ss316",
+    "name": "Forged Weldolet - SS 316",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 316",
+    "summary": "Precision-manufactured Forged Weldolet - SS 316 offering molybdenum-alloyed chloride & marine resistance, supplied per MSS SP-97 / ASTM A182 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/Weldolet_-_SS321_1.webp",
+    "gallery": [
+      "/media/products/Weldolet_-_SS321_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 316",
+      "Size Range": "1/2\" to 12\" Branch",
+      "Pressure Rating": "Sch 40S / 80S / XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "MSS SP-97 / ASTM A182"
+    },
+    "imageAlt": "Forged Weldolet - SS 316 (MSS SP-97 / ASTM A182) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Forged Weldolet - SS 316, SS 316, Forged Weldolet, Stainless Steel Pipe Fittings, MSS SP-97 / ASTM A182, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "weldolet-ss316l",
+    "name": "Forged Weldolet - SS 316L",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "SS 316L",
+    "summary": "Precision-manufactured Forged Weldolet - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per MSS SP-97 / ASTM A182 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/Weldolet_-_SS321_1.webp",
+    "gallery": [
+      "/media/products/Weldolet_-_SS321_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 316L",
+      "Size Range": "1/2\" to 12\" Branch",
+      "Pressure Rating": "Sch 40S / 80S / XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "MSS SP-97 / ASTM A182"
+    },
+    "imageAlt": "Forged Weldolet - SS 316L (MSS SP-97 / ASTM A182) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Forged Weldolet - SS 316L, SS 316L, Forged Weldolet, Stainless Steel Pipe Fittings, MSS SP-97 / ASTM A182, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "weldolet-duplex-2205",
+    "name": "Forged Weldolet - Duplex 2205",
+    "category": "Stainless Steel Pipe Fittings",
+    "material": "Duplex 2205 (UNS S32205)",
+    "summary": "Precision-manufactured Forged Weldolet - Duplex 2205 offering dual-phase UNS S32205 2x yield strength & PREN 34–36 chloride resistance, supplied per ASTM A815 UNS S32205 / ASME B16.9 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/Weldolet_-_SS321_1.webp",
+    "gallery": [
+      "/media/products/Weldolet_-_SS321_1.webp"
+    ],
+    "specs": {
+      "Material": "Duplex 2205 (UNS S32205)",
+      "Size Range": "1/2\" to 12\" Branch",
+      "Pressure Rating": "Sch 40S / 80S / XXS",
+      "Temperature Range": "-50°C to 300°C",
+      "Standards": "ASTM A815 UNS S32205 / ASME B16.9"
+    },
+    "imageAlt": "Forged Weldolet - Duplex 2205 (ASTM A815 UNS S32205 / ASME B16.9) — Stainless Steel Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Forged Weldolet - Duplex 2205, Duplex 2205, Forged Weldolet, Stainless Steel Pipe Fittings, ASTM A815 UNS S32205 / ASME B16.9, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "seamless-pipe-ss304l",
+    "name": "Seamless Pipe - SS 304L",
+    "category": "Stainless Steel Pipes & Tubes",
+    "material": "SS 304L",
+    "summary": "Precision-manufactured Seamless Pipe - SS 304L offering low-carbon weldable austenitic resistance, supplied per ASTM A312 / ASME B36.19M by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/assets/prod_pipes.jpg",
+    "gallery": [
+      "/assets/prod_pipes.jpg"
+    ],
+    "specs": {
+      "Material": "SS 304L",
+      "Size Range": "1/2\" NB to 24\" NB",
+      "Pressure Rating": "Sch 5S to Sch XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A312 / ASME B36.19M"
+    },
+    "imageAlt": "Seamless Pipe - SS 304L (ASTM A312 / ASME B36.19M) — Stainless Steel Pipes & Tubes Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Seamless Pipe - SS 304L, SS 304L, Seamless Pipe, Stainless Steel Pipes & Tubes, ASTM A312 / ASME B36.19M, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "seamless-pipe-ss316",
+    "name": "Seamless Pipe - SS 316",
+    "category": "Stainless Steel Pipes & Tubes",
+    "material": "SS 316",
+    "summary": "Precision-manufactured Seamless Pipe - SS 316 offering molybdenum-alloyed chloride & marine resistance, supplied per ASTM A312 / ASME B36.19M by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/assets/prod_pipes.jpg",
+    "gallery": [
+      "/assets/prod_pipes.jpg"
+    ],
+    "specs": {
+      "Material": "SS 316",
+      "Size Range": "1/2\" NB to 24\" NB",
+      "Pressure Rating": "Sch 5S to Sch XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A312 / ASME B36.19M"
+    },
+    "imageAlt": "Seamless Pipe - SS 316 (ASTM A312 / ASME B36.19M) — Stainless Steel Pipes & Tubes Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Seamless Pipe - SS 316, SS 316, Seamless Pipe, Stainless Steel Pipes & Tubes, ASTM A312 / ASME B36.19M, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "seamless-pipe-ss316l",
+    "name": "Seamless Pipe - SS 316L",
+    "category": "Stainless Steel Pipes & Tubes",
+    "material": "SS 316L",
+    "summary": "Precision-manufactured Seamless Pipe - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per ASTM A312 / ASME B36.19M by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/assets/prod_pipes.jpg",
+    "gallery": [
+      "/assets/prod_pipes.jpg"
+    ],
+    "specs": {
+      "Material": "SS 316L",
+      "Size Range": "1/2\" NB to 24\" NB",
+      "Pressure Rating": "Sch 5S to Sch XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A312 / ASME B36.19M"
+    },
+    "imageAlt": "Seamless Pipe - SS 316L (ASTM A312 / ASME B36.19M) — Stainless Steel Pipes & Tubes Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Seamless Pipe - SS 316L, SS 316L, Seamless Pipe, Stainless Steel Pipes & Tubes, ASTM A312 / ASME B36.19M, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "seamless-pipe-ss321",
+    "name": "Seamless Pipe - SS 321",
+    "category": "Stainless Steel Pipes & Tubes",
+    "material": "SS 321",
+    "summary": "Precision-manufactured Seamless Pipe - SS 321 offering titanium-stabilized elevated temperature stability, supplied per ASTM A312 / ASME B36.19M by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/assets/prod_pipes.jpg",
+    "gallery": [
+      "/assets/prod_pipes.jpg"
+    ],
+    "specs": {
+      "Material": "SS 321",
+      "Size Range": "1/2\" NB to 24\" NB",
+      "Pressure Rating": "Sch 5S to Sch XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A312 / ASME B36.19M"
+    },
+    "imageAlt": "Seamless Pipe - SS 321 (ASTM A312 / ASME B36.19M) — Stainless Steel Pipes & Tubes Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Seamless Pipe - SS 321, SS 321, Seamless Pipe, Stainless Steel Pipes & Tubes, ASTM A312 / ASME B36.19M, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "seamless-pipe-ss310s",
+    "name": "Seamless Pipe - SS 310S",
+    "category": "Stainless Steel Pipes & Tubes",
+    "material": "SS 310S",
+    "summary": "Precision-manufactured Seamless Pipe - SS 310S offering high chromium-nickel thermal oxidation resistance up to 1100°C, supplied per ASTM A312 / ASME B36.19M by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/assets/prod_pipes.jpg",
+    "gallery": [
+      "/assets/prod_pipes.jpg"
+    ],
+    "specs": {
+      "Material": "SS 310S",
+      "Size Range": "1/2\" NB to 24\" NB",
+      "Pressure Rating": "Sch 5S to Sch XXS",
+      "Temperature Range": "-50°C to 1100°C",
+      "Standards": "ASTM A312 / ASME B36.19M"
+    },
+    "imageAlt": "Seamless Pipe - SS 310S (ASTM A312 / ASME B36.19M) — Stainless Steel Pipes & Tubes Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Seamless Pipe - SS 310S, SS 310S, Seamless Pipe, Stainless Steel Pipes & Tubes, ASTM A312 / ASME B36.19M, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "seamless-pipe-ss904l",
+    "name": "Seamless Pipe - SS 904L",
+    "category": "Stainless Steel Pipes & Tubes",
+    "material": "SS 904L",
+    "summary": "Precision-manufactured Seamless Pipe - SS 904L offering super-austenitic resistance to sulfuric & acid media, supplied per ASTM A312 / ASME B36.19M by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/assets/prod_pipes.jpg",
+    "gallery": [
+      "/assets/prod_pipes.jpg"
+    ],
+    "specs": {
+      "Material": "SS 904L",
+      "Size Range": "1/2\" NB to 24\" NB",
+      "Pressure Rating": "Sch 5S to Sch XXS",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A312 / ASME B36.19M"
+    },
+    "imageAlt": "Seamless Pipe - SS 904L (ASTM A312 / ASME B36.19M) — Stainless Steel Pipes & Tubes Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Seamless Pipe - SS 904L, SS 904L, Seamless Pipe, Stainless Steel Pipes & Tubes, ASTM A312 / ASME B36.19M, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "seamless-pipe-duplex-2205",
+    "name": "Seamless Pipe - Duplex 2205",
+    "category": "Stainless Steel Pipes & Tubes",
+    "material": "Duplex 2205 (UNS S32205)",
+    "summary": "Precision-manufactured Seamless Pipe - Duplex 2205 offering dual-phase UNS S32205 2x yield strength & PREN 34–36 chloride resistance, supplied per ASTM A312 / ASME B36.19M by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/assets/prod_pipes.jpg",
+    "gallery": [
+      "/assets/prod_pipes.jpg"
+    ],
+    "specs": {
+      "Material": "Duplex 2205 (UNS S32205)",
+      "Size Range": "1/2\" NB to 24\" NB",
+      "Pressure Rating": "Sch 5S to Sch XXS",
+      "Temperature Range": "-50°C to 300°C",
+      "Standards": "ASTM A312 / ASME B36.19M"
+    },
+    "imageAlt": "Seamless Pipe - Duplex 2205 (ASTM A312 / ASME B36.19M) — Stainless Steel Pipes & Tubes Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Seamless Pipe - Duplex 2205, Duplex 2205, Seamless Pipe, Stainless Steel Pipes & Tubes, ASTM A312 / ASME B36.19M, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "welded-pipe-ss304",
+    "name": "Welded ERW Pipe - SS 304",
+    "category": "Stainless Steel Pipes & Tubes",
+    "material": "SS 304",
+    "summary": "Precision-manufactured Welded ERW Pipe - SS 304 offering versatile 18Cr-8Ni austenitic corrosion resistance, supplied per ASTM A312 / A358 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS_Welded_Pipe_316L_1.jpg",
+    "gallery": [
+      "/media/products/SS_Welded_Pipe_316L_1.jpg"
+    ],
+    "specs": {
+      "Material": "SS 304",
+      "Size Range": "1/2\" NB to 48\" NB",
+      "Pressure Rating": "Sch 5S to Sch 80S",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A312 / A358"
+    },
+    "imageAlt": "Welded ERW Pipe - SS 304 (ASTM A312 / A358) — Stainless Steel Pipes & Tubes Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Welded ERW Pipe - SS 304, SS 304, Welded ERW Pipe, Stainless Steel Pipes & Tubes, ASTM A312 / A358, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "welded-pipe-ss304l",
+    "name": "Welded ERW Pipe - SS 304L",
+    "category": "Stainless Steel Pipes & Tubes",
+    "material": "SS 304L",
+    "summary": "Precision-manufactured Welded ERW Pipe - SS 304L offering low-carbon weldable austenitic resistance, supplied per ASTM A312 / A358 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS_Welded_Pipe_316L_1.jpg",
+    "gallery": [
+      "/media/products/SS_Welded_Pipe_316L_1.jpg"
+    ],
+    "specs": {
+      "Material": "SS 304L",
+      "Size Range": "1/2\" NB to 48\" NB",
+      "Pressure Rating": "Sch 5S to Sch 80S",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A312 / A358"
+    },
+    "imageAlt": "Welded ERW Pipe - SS 304L (ASTM A312 / A358) — Stainless Steel Pipes & Tubes Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Welded ERW Pipe - SS 304L, SS 304L, Welded ERW Pipe, Stainless Steel Pipes & Tubes, ASTM A312 / A358, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "welded-pipe-ss316",
+    "name": "Welded ERW Pipe - SS 316",
+    "category": "Stainless Steel Pipes & Tubes",
+    "material": "SS 316",
+    "summary": "Precision-manufactured Welded ERW Pipe - SS 316 offering molybdenum-alloyed chloride & marine resistance, supplied per ASTM A312 / A358 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS_Welded_Pipe_316L_1.jpg",
+    "gallery": [
+      "/media/products/SS_Welded_Pipe_316L_1.jpg"
+    ],
+    "specs": {
+      "Material": "SS 316",
+      "Size Range": "1/2\" NB to 48\" NB",
+      "Pressure Rating": "Sch 5S to Sch 80S",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A312 / A358"
+    },
+    "imageAlt": "Welded ERW Pipe - SS 316 (ASTM A312 / A358) — Stainless Steel Pipes & Tubes Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Welded ERW Pipe - SS 316, SS 316, Welded ERW Pipe, Stainless Steel Pipes & Tubes, ASTM A312 / A358, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "welded-pipe-ss321",
+    "name": "Welded ERW Pipe - SS 321",
+    "category": "Stainless Steel Pipes & Tubes",
+    "material": "SS 321",
+    "summary": "Precision-manufactured Welded ERW Pipe - SS 321 offering titanium-stabilized elevated temperature stability, supplied per ASTM A312 / A358 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS_Welded_Pipe_316L_1.jpg",
+    "gallery": [
+      "/media/products/SS_Welded_Pipe_316L_1.jpg"
+    ],
+    "specs": {
+      "Material": "SS 321",
+      "Size Range": "1/2\" NB to 48\" NB",
+      "Pressure Rating": "Sch 5S to Sch 80S",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A312 / A358"
+    },
+    "imageAlt": "Welded ERW Pipe - SS 321 (ASTM A312 / A358) — Stainless Steel Pipes & Tubes Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Welded ERW Pipe - SS 321, SS 321, Welded ERW Pipe, Stainless Steel Pipes & Tubes, ASTM A312 / A358, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "welded-pipe-duplex-2205",
+    "name": "Welded ERW Pipe - Duplex 2205",
+    "category": "Stainless Steel Pipes & Tubes",
+    "material": "Duplex 2205 (UNS S32205)",
+    "summary": "Precision-manufactured Welded ERW Pipe - Duplex 2205 offering dual-phase UNS S32205 2x yield strength & PREN 34–36 chloride resistance, supplied per ASTM A312 / A358 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS_Welded_Pipe_316L_1.jpg",
+    "gallery": [
+      "/media/products/SS_Welded_Pipe_316L_1.jpg"
+    ],
+    "specs": {
+      "Material": "Duplex 2205 (UNS S32205)",
+      "Size Range": "1/2\" NB to 48\" NB",
+      "Pressure Rating": "Sch 5S to Sch 80S",
+      "Temperature Range": "-50°C to 300°C",
+      "Standards": "ASTM A312 / A358"
+    },
+    "imageAlt": "Welded ERW Pipe - Duplex 2205 (ASTM A312 / A358) — Stainless Steel Pipes & Tubes Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Welded ERW Pipe - Duplex 2205, Duplex 2205, Welded ERW Pipe, Stainless Steel Pipes & Tubes, ASTM A312 / A358, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "instrumentation-tube-ss304",
+    "name": "Instrumentation Tube - SS 304",
+    "category": "Stainless Steel Pipes & Tubes",
+    "material": "SS 304",
+    "summary": "Precision-manufactured Instrumentation Tube - SS 304 offering versatile 18Cr-8Ni austenitic corrosion resistance, supplied per ASTM A269 / A213 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS_Instrumentation_Tube_316_1.webp",
+    "gallery": [
+      "/media/products/SS_Instrumentation_Tube_316_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 304",
+      "Size Range": "1/8\" OD to 2\" OD",
+      "Pressure Rating": "Up to 6000 PSI",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A269 / A213"
+    },
+    "imageAlt": "Instrumentation Tube - SS 304 (ASTM A269 / A213) — Stainless Steel Pipes & Tubes Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Instrumentation Tube - SS 304, SS 304, Instrumentation Tube, Stainless Steel Pipes & Tubes, ASTM A269 / A213, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "instrumentation-tube-ss316l",
+    "name": "Instrumentation Tube - SS 316L",
+    "category": "Stainless Steel Pipes & Tubes",
+    "material": "SS 316L",
+    "summary": "Precision-manufactured Instrumentation Tube - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per ASTM A269 / A213 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS_Instrumentation_Tube_316_1.webp",
+    "gallery": [
+      "/media/products/SS_Instrumentation_Tube_316_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 316L",
+      "Size Range": "1/8\" OD to 2\" OD",
+      "Pressure Rating": "Up to 6000 PSI",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A269 / A213"
+    },
+    "imageAlt": "Instrumentation Tube - SS 316L (ASTM A269 / A213) — Stainless Steel Pipes & Tubes Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Instrumentation Tube - SS 316L, SS 316L, Instrumentation Tube, Stainless Steel Pipes & Tubes, ASTM A269 / A213, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "instrumentation-tube-duplex-2205",
+    "name": "Instrumentation Tube - Duplex 2205",
+    "category": "Stainless Steel Pipes & Tubes",
+    "material": "Duplex 2205 (UNS S32205)",
+    "summary": "Precision-manufactured Instrumentation Tube - Duplex 2205 offering dual-phase UNS S32205 2x yield strength & PREN 34–36 chloride resistance, supplied per ASTM A269 / A213 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS_Instrumentation_Tube_316_1.webp",
+    "gallery": [
+      "/media/products/SS_Instrumentation_Tube_316_1.webp"
+    ],
+    "specs": {
+      "Material": "Duplex 2205 (UNS S32205)",
+      "Size Range": "1/8\" OD to 2\" OD",
+      "Pressure Rating": "Up to 6000 PSI",
+      "Temperature Range": "-50°C to 300°C",
+      "Standards": "ASTM A269 / A213"
+    },
+    "imageAlt": "Instrumentation Tube - Duplex 2205 (ASTM A269 / A213) — Stainless Steel Pipes & Tubes Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Instrumentation Tube - Duplex 2205, Duplex 2205, Instrumentation Tube, Stainless Steel Pipes & Tubes, ASTM A269 / A213, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "forged-socket-weld-elbow-90-ss304",
+    "name": "Forged 90° Socket Weld Elbow - SS 304",
+    "category": "Forged Pipe Fittings",
+    "material": "SS 304",
+    "summary": "Precision-manufactured Forged 90° Socket Weld Elbow - SS 304 offering versatile 18Cr-8Ni austenitic corrosion resistance, supplied per ASTM A182 / ASME B16.11 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/expanded/ss-forged-fittings.jpg",
+    "gallery": [
+      "/media/expanded/ss-forged-fittings.jpg"
+    ],
+    "specs": {
+      "Material": "SS 304",
+      "Size Range": "1/4\" NB to 4\" NB",
+      "Pressure Rating": "Class 3000#, 6000#, 9000#",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.11"
+    },
+    "imageAlt": "Forged 90° Socket Weld Elbow - SS 304 (ASTM A182 / ASME B16.11) — Forged Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Forged 90° Socket Weld Elbow - SS 304, SS 304, Forged 90° Socket Weld Elbow, Forged Pipe Fittings, ASTM A182 / ASME B16.11, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "forged-socket-weld-elbow-90-ss316",
+    "name": "Forged 90° Socket Weld Elbow - SS 316",
+    "category": "Forged Pipe Fittings",
+    "material": "SS 316",
+    "summary": "Precision-manufactured Forged 90° Socket Weld Elbow - SS 316 offering molybdenum-alloyed chloride & marine resistance, supplied per ASTM A182 / ASME B16.11 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/expanded/ss-forged-fittings.jpg",
+    "gallery": [
+      "/media/expanded/ss-forged-fittings.jpg"
+    ],
+    "specs": {
+      "Material": "SS 316",
+      "Size Range": "1/4\" NB to 4\" NB",
+      "Pressure Rating": "Class 3000#, 6000#, 9000#",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.11"
+    },
+    "imageAlt": "Forged 90° Socket Weld Elbow - SS 316 (ASTM A182 / ASME B16.11) — Forged Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Forged 90° Socket Weld Elbow - SS 316, SS 316, Forged 90° Socket Weld Elbow, Forged Pipe Fittings, ASTM A182 / ASME B16.11, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "forged-socket-weld-elbow-90-duplex-2205",
+    "name": "Forged 90° Socket Weld Elbow - Duplex 2205",
+    "category": "Forged Pipe Fittings",
+    "material": "Duplex 2205 (UNS S32205)",
+    "summary": "Precision-manufactured Forged 90° Socket Weld Elbow - Duplex 2205 offering dual-phase UNS S32205 2x yield strength & PREN 34–36 chloride resistance, supplied per ASTM A182 / ASME B16.11 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/expanded/ss-forged-fittings.jpg",
+    "gallery": [
+      "/media/expanded/ss-forged-fittings.jpg"
+    ],
+    "specs": {
+      "Material": "Duplex 2205 (UNS S32205)",
+      "Size Range": "1/4\" NB to 4\" NB",
+      "Pressure Rating": "Class 3000#, 6000#, 9000#",
+      "Temperature Range": "-50°C to 300°C",
+      "Standards": "ASTM A182 / ASME B16.11"
+    },
+    "imageAlt": "Forged 90° Socket Weld Elbow - Duplex 2205 (ASTM A182 / ASME B16.11) — Forged Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Forged 90° Socket Weld Elbow - Duplex 2205, Duplex 2205, Forged 90° Socket Weld Elbow, Forged Pipe Fittings, ASTM A182 / ASME B16.11, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "forged-threaded-tee-ss316",
+    "name": "Forged NPT / BSP Threaded Tee - SS 316",
+    "category": "Forged Pipe Fittings",
+    "material": "SS 316",
+    "summary": "Precision-manufactured Forged NPT / BSP Threaded Tee - SS 316 offering molybdenum-alloyed chloride & marine resistance, supplied per ASTM A182 / ASME B16.11 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/expanded/ss-forged-fittings.jpg",
+    "gallery": [
+      "/media/expanded/ss-forged-fittings.jpg"
+    ],
+    "specs": {
+      "Material": "SS 316",
+      "Size Range": "1/8\" to 4\" NPT / BSP",
+      "Pressure Rating": "Class 3000# & 6000#",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.11"
+    },
+    "imageAlt": "Forged NPT / BSP Threaded Tee - SS 316 (ASTM A182 / ASME B16.11) — Forged Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Forged NPT / BSP Threaded Tee - SS 316, SS 316, Forged NPT / BSP Threaded Tee, Forged Pipe Fittings, ASTM A182 / ASME B16.11, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "forged-threaded-tee-ss316l",
+    "name": "Forged NPT / BSP Threaded Tee - SS 316L",
+    "category": "Forged Pipe Fittings",
+    "material": "SS 316L",
+    "summary": "Precision-manufactured Forged NPT / BSP Threaded Tee - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per ASTM A182 / ASME B16.11 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/expanded/ss-forged-fittings.jpg",
+    "gallery": [
+      "/media/expanded/ss-forged-fittings.jpg"
+    ],
+    "specs": {
+      "Material": "SS 316L",
+      "Size Range": "1/8\" to 4\" NPT / BSP",
+      "Pressure Rating": "Class 3000# & 6000#",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A182 / ASME B16.11"
+    },
+    "imageAlt": "Forged NPT / BSP Threaded Tee - SS 316L (ASTM A182 / ASME B16.11) — Forged Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Forged NPT / BSP Threaded Tee - SS 316L, SS 316L, Forged NPT / BSP Threaded Tee, Forged Pipe Fittings, ASTM A182 / ASME B16.11, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "forged-pipe-union-ss304",
+    "name": "Forged High-Pressure Union - SS 304",
+    "category": "Forged Pipe Fittings",
+    "material": "SS 304",
+    "summary": "Precision-manufactured Forged High-Pressure Union - SS 304 offering versatile 18Cr-8Ni austenitic corrosion resistance, supplied per MSS SP-83 / ASME B16.11 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/expanded/ss-forged-fittings.jpg",
+    "gallery": [
+      "/media/expanded/ss-forged-fittings.jpg"
+    ],
+    "specs": {
+      "Material": "SS 304",
+      "Size Range": "1/4\" NB to 3\" NB",
+      "Pressure Rating": "Class 3000# / 6000#",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "MSS SP-83 / ASME B16.11"
+    },
+    "imageAlt": "Forged High-Pressure Union - SS 304 (MSS SP-83 / ASME B16.11) — Forged Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Forged High-Pressure Union - SS 304, SS 304, Forged High-Pressure Union, Forged Pipe Fittings, MSS SP-83 / ASME B16.11, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "forged-pipe-union-ss316l",
+    "name": "Forged High-Pressure Union - SS 316L",
+    "category": "Forged Pipe Fittings",
+    "material": "SS 316L",
+    "summary": "Precision-manufactured Forged High-Pressure Union - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per MSS SP-83 / ASME B16.11 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/expanded/ss-forged-fittings.jpg",
+    "gallery": [
+      "/media/expanded/ss-forged-fittings.jpg"
+    ],
+    "specs": {
+      "Material": "SS 316L",
+      "Size Range": "1/4\" NB to 3\" NB",
+      "Pressure Rating": "Class 3000# / 6000#",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "MSS SP-83 / ASME B16.11"
+    },
+    "imageAlt": "Forged High-Pressure Union - SS 316L (MSS SP-83 / ASME B16.11) — Forged Pipe Fittings Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Forged High-Pressure Union - SS 316L, SS 316L, Forged High-Pressure Union, Forged Pipe Fittings, MSS SP-83 / ASME B16.11, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "ball-valve-1-ss316",
+    "name": "SS Ball Valve 1\" - SS 316",
+    "category": "Stainless Steel Valves",
+    "material": "SS 316",
+    "summary": "Precision-manufactured SS Ball Valve 1\" - SS 316 offering molybdenum-alloyed chloride & marine resistance, supplied per API 598 / ASME B16.34 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/ss-ball-valve-1_1.jpg",
+    "gallery": [
+      "/media/products/ss-ball-valve-1_1.jpg"
+    ],
+    "specs": {
+      "Material": "SS 316",
+      "Size Range": "1/2\" to 4\" NB",
+      "Pressure Rating": "PN40 / Class 150#–800#",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "API 598 / ASME B16.34"
+    },
+    "imageAlt": "SS Ball Valve 1\" - SS 316 (API 598 / ASME B16.34) — Stainless Steel Valves Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "SS Ball Valve 1\" - SS 316, SS 316, SS Ball Valve 1\", Stainless Steel Valves, API 598 / ASME B16.34, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "ball-valve-1-ss316l",
+    "name": "SS Ball Valve 1\" - SS 316L",
+    "category": "Stainless Steel Valves",
+    "material": "SS 316L",
+    "summary": "Precision-manufactured SS Ball Valve 1\" - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per API 598 / ASME B16.34 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/ss-ball-valve-1_1.jpg",
+    "gallery": [
+      "/media/products/ss-ball-valve-1_1.jpg"
+    ],
+    "specs": {
+      "Material": "SS 316L",
+      "Size Range": "1/2\" to 4\" NB",
+      "Pressure Rating": "PN40 / Class 150#–800#",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "API 598 / ASME B16.34"
+    },
+    "imageAlt": "SS Ball Valve 1\" - SS 316L (API 598 / ASME B16.34) — Stainless Steel Valves Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "SS Ball Valve 1\" - SS 316L, SS 316L, SS Ball Valve 1\", Stainless Steel Valves, API 598 / ASME B16.34, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "gate-valve-2-ss304",
+    "name": "SS Gate Valve 2\" - SS 304",
+    "category": "Stainless Steel Valves",
+    "material": "SS 304",
+    "summary": "Precision-manufactured SS Gate Valve 2\" - SS 304 offering versatile 18Cr-8Ni austenitic corrosion resistance, supplied per API 598 / ASME B16.34 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/ss-gate-valve-2_1.webp",
+    "gallery": [
+      "/media/products/ss-gate-valve-2_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 304",
+      "Size Range": "1/2\" to 12\" NB",
+      "Pressure Rating": "Class 150# – 800#",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "API 598 / ASME B16.34"
+    },
+    "imageAlt": "SS Gate Valve 2\" - SS 304 (API 598 / ASME B16.34) — Stainless Steel Valves Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "SS Gate Valve 2\" - SS 304, SS 304, SS Gate Valve 2\", Stainless Steel Valves, API 598 / ASME B16.34, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "gate-valve-2-ss316l",
+    "name": "SS Gate Valve 2\" - SS 316L",
+    "category": "Stainless Steel Valves",
+    "material": "SS 316L",
+    "summary": "Precision-manufactured SS Gate Valve 2\" - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per API 598 / ASME B16.34 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/ss-gate-valve-2_1.webp",
+    "gallery": [
+      "/media/products/ss-gate-valve-2_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 316L",
+      "Size Range": "1/2\" to 12\" NB",
+      "Pressure Rating": "Class 150# – 800#",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "API 598 / ASME B16.34"
+    },
+    "imageAlt": "SS Gate Valve 2\" - SS 316L (API 598 / ASME B16.34) — Stainless Steel Valves Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "SS Gate Valve 2\" - SS 316L, SS 316L, SS Gate Valve 2\", Stainless Steel Valves, API 598 / ASME B16.34, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "sheet-2b-ss316",
+    "name": "SS Industrial Sheet - SS 316",
+    "category": "Stainless Steel Sheets, Plates & Coils",
+    "material": "SS 316",
+    "summary": "Precision-manufactured SS Industrial Sheet - SS 316 offering molybdenum-alloyed chloride & marine resistance, supplied per ASTM A240 / SA240 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS_304_Sheet_1.jpg",
+    "gallery": [
+      "/media/products/SS_304_Sheet_1.jpg"
+    ],
+    "specs": {
+      "Material": "SS 316",
+      "Size Range": "0.5mm to 6mm Thick",
+      "Pressure Rating": "Cold Rolled 2B / No.4",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A240 / SA240"
+    },
+    "imageAlt": "SS Industrial Sheet - SS 316 (ASTM A240 / SA240) — Stainless Steel Sheets, Plates & Coils Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "SS Industrial Sheet - SS 316, SS 316, SS Industrial Sheet, Stainless Steel Sheets, Plates & Coils, ASTM A240 / SA240, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "sheet-2b-ss316l",
+    "name": "SS Industrial Sheet - SS 316L",
+    "category": "Stainless Steel Sheets, Plates & Coils",
+    "material": "SS 316L",
+    "summary": "Precision-manufactured SS Industrial Sheet - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per ASTM A240 / SA240 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS_304_Sheet_1.jpg",
+    "gallery": [
+      "/media/products/SS_304_Sheet_1.jpg"
+    ],
+    "specs": {
+      "Material": "SS 316L",
+      "Size Range": "0.5mm to 6mm Thick",
+      "Pressure Rating": "Cold Rolled 2B / No.4",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A240 / SA240"
+    },
+    "imageAlt": "SS Industrial Sheet - SS 316L (ASTM A240 / SA240) — Stainless Steel Sheets, Plates & Coils Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "SS Industrial Sheet - SS 316L, SS 316L, SS Industrial Sheet, Stainless Steel Sheets, Plates & Coils, ASTM A240 / SA240, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "sheet-2b-ss321",
+    "name": "SS Industrial Sheet - SS 321",
+    "category": "Stainless Steel Sheets, Plates & Coils",
+    "material": "SS 321",
+    "summary": "Precision-manufactured SS Industrial Sheet - SS 321 offering titanium-stabilized elevated temperature stability, supplied per ASTM A240 / SA240 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS_304_Sheet_1.jpg",
+    "gallery": [
+      "/media/products/SS_304_Sheet_1.jpg"
+    ],
+    "specs": {
+      "Material": "SS 321",
+      "Size Range": "0.5mm to 6mm Thick",
+      "Pressure Rating": "Cold Rolled 2B / No.4",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A240 / SA240"
+    },
+    "imageAlt": "SS Industrial Sheet - SS 321 (ASTM A240 / SA240) — Stainless Steel Sheets, Plates & Coils Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "SS Industrial Sheet - SS 321, SS 321, SS Industrial Sheet, Stainless Steel Sheets, Plates & Coils, ASTM A240 / SA240, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "heavy-plate-ss304",
+    "name": "SS Heavy Plate - SS 304",
+    "category": "Stainless Steel Sheets, Plates & Coils",
+    "material": "SS 304",
+    "summary": "Precision-manufactured SS Heavy Plate - SS 304 offering versatile 18Cr-8Ni austenitic corrosion resistance, supplied per ASTM A240 / ASME SA240 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS_316_Plate_1.webp",
+    "gallery": [
+      "/media/products/SS_316_Plate_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 304",
+      "Size Range": "6mm to 50mm Thick",
+      "Pressure Rating": "Hot Rolled HRAP",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A240 / ASME SA240"
+    },
+    "imageAlt": "SS Heavy Plate - SS 304 (ASTM A240 / ASME SA240) — Stainless Steel Sheets, Plates & Coils Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "SS Heavy Plate - SS 304, SS 304, SS Heavy Plate, Stainless Steel Sheets, Plates & Coils, ASTM A240 / ASME SA240, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "heavy-plate-ss316l",
+    "name": "SS Heavy Plate - SS 316L",
+    "category": "Stainless Steel Sheets, Plates & Coils",
+    "material": "SS 316L",
+    "summary": "Precision-manufactured SS Heavy Plate - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per ASTM A240 / ASME SA240 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS_316_Plate_1.webp",
+    "gallery": [
+      "/media/products/SS_316_Plate_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 316L",
+      "Size Range": "6mm to 50mm Thick",
+      "Pressure Rating": "Hot Rolled HRAP",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A240 / ASME SA240"
+    },
+    "imageAlt": "SS Heavy Plate - SS 316L (ASTM A240 / ASME SA240) — Stainless Steel Sheets, Plates & Coils Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "SS Heavy Plate - SS 316L, SS 316L, SS Heavy Plate, Stainless Steel Sheets, Plates & Coils, ASTM A240 / ASME SA240, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "heavy-plate-duplex-2205",
+    "name": "SS Heavy Plate - Duplex 2205",
+    "category": "Stainless Steel Sheets, Plates & Coils",
+    "material": "Duplex 2205 (UNS S32205)",
+    "summary": "Precision-manufactured SS Heavy Plate - Duplex 2205 offering dual-phase UNS S32205 2x yield strength & PREN 34–36 chloride resistance, supplied per ASTM A240 / ASME SA240 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS_316_Plate_1.webp",
+    "gallery": [
+      "/media/products/SS_316_Plate_1.webp"
+    ],
+    "specs": {
+      "Material": "Duplex 2205 (UNS S32205)",
+      "Size Range": "6mm to 50mm Thick",
+      "Pressure Rating": "Hot Rolled HRAP",
+      "Temperature Range": "-50°C to 300°C",
+      "Standards": "ASTM A240 / ASME SA240"
+    },
+    "imageAlt": "SS Heavy Plate - Duplex 2205 (ASTM A240 / ASME SA240) — Stainless Steel Sheets, Plates & Coils Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "SS Heavy Plate - Duplex 2205, Duplex 2205, SS Heavy Plate, Stainless Steel Sheets, Plates & Coils, ASTM A240 / ASME SA240, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "slit-coil-ss316",
+    "name": "SS Cold Rolled Coil - SS 316",
+    "category": "Stainless Steel Sheets, Plates & Coils",
+    "material": "SS 316",
+    "summary": "Precision-manufactured SS Cold Rolled Coil - SS 316 offering molybdenum-alloyed chloride & marine resistance, supplied per ASTM A240 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS_Coil_-_316L_1.webp",
+    "gallery": [
+      "/media/products/SS_Coil_-_316L_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 316",
+      "Size Range": "0.4mm to 4mm Thick",
+      "Pressure Rating": "2B / BA / Slit Edge",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A240"
+    },
+    "imageAlt": "SS Cold Rolled Coil - SS 316 (ASTM A240) — Stainless Steel Sheets, Plates & Coils Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "SS Cold Rolled Coil - SS 316, SS 316, SS Cold Rolled Coil, Stainless Steel Sheets, Plates & Coils, ASTM A240, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "slit-coil-ss321",
+    "name": "SS Cold Rolled Coil - SS 321",
+    "category": "Stainless Steel Sheets, Plates & Coils",
+    "material": "SS 321",
+    "summary": "Precision-manufactured SS Cold Rolled Coil - SS 321 offering titanium-stabilized elevated temperature stability, supplied per ASTM A240 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS_Coil_-_316L_1.webp",
+    "gallery": [
+      "/media/products/SS_Coil_-_316L_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 321",
+      "Size Range": "0.4mm to 4mm Thick",
+      "Pressure Rating": "2B / BA / Slit Edge",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A240"
+    },
+    "imageAlt": "SS Cold Rolled Coil - SS 321 (ASTM A240) — Stainless Steel Sheets, Plates & Coils Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "SS Cold Rolled Coil - SS 321, SS 321, SS Cold Rolled Coil, Stainless Steel Sheets, Plates & Coils, ASTM A240, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "round-bar-ss316l",
+    "name": "SS Round Bar - SS 316L",
+    "category": "Stainless Steel Rods, Bars & Wires",
+    "material": "SS 316L",
+    "summary": "Precision-manufactured SS Round Bar - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per ASTM A276 / A479 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS304_Round_Bar_1.webp",
+    "gallery": [
+      "/media/products/SS304_Round_Bar_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 316L",
+      "Size Range": "6mm to 200mm Dia",
+      "Pressure Rating": "Bright / Peeled / HR",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A276 / A479"
+    },
+    "imageAlt": "SS Round Bar - SS 316L (ASTM A276 / A479) — Stainless Steel Rods, Bars & Wires Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "SS Round Bar - SS 316L, SS 316L, SS Round Bar, Stainless Steel Rods, Bars & Wires, ASTM A276 / A479, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "round-bar-ss321",
+    "name": "SS Round Bar - SS 321",
+    "category": "Stainless Steel Rods, Bars & Wires",
+    "material": "SS 321",
+    "summary": "Precision-manufactured SS Round Bar - SS 321 offering titanium-stabilized elevated temperature stability, supplied per ASTM A276 / A479 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS304_Round_Bar_1.webp",
+    "gallery": [
+      "/media/products/SS304_Round_Bar_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 321",
+      "Size Range": "6mm to 200mm Dia",
+      "Pressure Rating": "Bright / Peeled / HR",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A276 / A479"
+    },
+    "imageAlt": "SS Round Bar - SS 321 (ASTM A276 / A479) — Stainless Steel Rods, Bars & Wires Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "SS Round Bar - SS 321, SS 321, SS Round Bar, Stainless Steel Rods, Bars & Wires, ASTM A276 / A479, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "round-bar-duplex-2205",
+    "name": "SS Round Bar - Duplex 2205",
+    "category": "Stainless Steel Rods, Bars & Wires",
+    "material": "Duplex 2205 (UNS S32205)",
+    "summary": "Precision-manufactured SS Round Bar - Duplex 2205 offering dual-phase UNS S32205 2x yield strength & PREN 34–36 chloride resistance, supplied per ASTM A276 / A479 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS304_Round_Bar_1.webp",
+    "gallery": [
+      "/media/products/SS304_Round_Bar_1.webp"
+    ],
+    "specs": {
+      "Material": "Duplex 2205 (UNS S32205)",
+      "Size Range": "6mm to 200mm Dia",
+      "Pressure Rating": "Bright / Peeled / HR",
+      "Temperature Range": "-50°C to 300°C",
+      "Standards": "ASTM A276 / A479"
+    },
+    "imageAlt": "SS Round Bar - Duplex 2205 (ASTM A276 / A479) — Stainless Steel Rods, Bars & Wires Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "SS Round Bar - Duplex 2205, Duplex 2205, SS Round Bar, Stainless Steel Rods, Bars & Wires, ASTM A276 / A479, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "flat-bar-ss316",
+    "name": "SS Flat Bar - SS 316",
+    "category": "Stainless Steel Rods, Bars & Wires",
+    "material": "SS 316",
+    "summary": "Precision-manufactured SS Flat Bar - SS 316 offering molybdenum-alloyed chloride & marine resistance, supplied per ASTM A276 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS304_Flat_Bar_1.jpg",
+    "gallery": [
+      "/media/products/SS304_Flat_Bar_1.jpg"
+    ],
+    "specs": {
+      "Material": "SS 316",
+      "Size Range": "12mm to 150mm Width",
+      "Pressure Rating": "HRAP / Cold Drawn",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A276"
+    },
+    "imageAlt": "SS Flat Bar - SS 316 (ASTM A276) — Stainless Steel Rods, Bars & Wires Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "SS Flat Bar - SS 316, SS 316, SS Flat Bar, Stainless Steel Rods, Bars & Wires, ASTM A276, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "flat-bar-ss316l",
+    "name": "SS Flat Bar - SS 316L",
+    "category": "Stainless Steel Rods, Bars & Wires",
+    "material": "SS 316L",
+    "summary": "Precision-manufactured SS Flat Bar - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per ASTM A276 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/SS304_Flat_Bar_1.jpg",
+    "gallery": [
+      "/media/products/SS304_Flat_Bar_1.jpg"
+    ],
+    "specs": {
+      "Material": "SS 316L",
+      "Size Range": "12mm to 150mm Width",
+      "Pressure Rating": "HRAP / Cold Drawn",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A276"
+    },
+    "imageAlt": "SS Flat Bar - SS 316L (ASTM A276) — Stainless Steel Rods, Bars & Wires Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "SS Flat Bar - SS 316L, SS 316L, SS Flat Bar, Stainless Steel Rods, Bars & Wires, ASTM A276, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "hex-bolt-ss304",
+    "name": "SS Hex Bolt - SS 304",
+    "category": "Stainless Steel Fasteners",
+    "material": "SS 304",
+    "summary": "Precision-manufactured SS Hex Bolt - SS 304 offering versatile 18Cr-8Ni austenitic corrosion resistance, supplied per ASTM A193 / DIN 933 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/hex-bolt-ss316_1.webp",
+    "gallery": [
+      "/media/products/hex-bolt-ss316_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 304",
+      "Size Range": "M6 to M48 (1/4\"–2\")",
+      "Pressure Rating": "A2-70 / A4-80",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A193 / DIN 933"
+    },
+    "imageAlt": "SS Hex Bolt - SS 304 (ASTM A193 / DIN 933) — Stainless Steel Fasteners Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "SS Hex Bolt - SS 304, SS 304, SS Hex Bolt, Stainless Steel Fasteners, ASTM A193 / DIN 933, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "hex-bolt-ss316l",
+    "name": "SS Hex Bolt - SS 316L",
+    "category": "Stainless Steel Fasteners",
+    "material": "SS 316L",
+    "summary": "Precision-manufactured SS Hex Bolt - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per ASTM A193 / DIN 933 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/hex-bolt-ss316_1.webp",
+    "gallery": [
+      "/media/products/hex-bolt-ss316_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 316L",
+      "Size Range": "M6 to M48 (1/4\"–2\")",
+      "Pressure Rating": "A2-70 / A4-80",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A193 / DIN 933"
+    },
+    "imageAlt": "SS Hex Bolt - SS 316L (ASTM A193 / DIN 933) — Stainless Steel Fasteners Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "SS Hex Bolt - SS 316L, SS 316L, SS Hex Bolt, Stainless Steel Fasteners, ASTM A193 / DIN 933, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "stud-bolt-ss304",
+    "name": "SS Stud Bolt with 2 Heavy Hex Nuts - SS 304",
+    "category": "Stainless Steel Fasteners",
+    "material": "SS 304",
+    "summary": "Precision-manufactured SS Stud Bolt with 2 Heavy Hex Nuts - SS 304 offering versatile 18Cr-8Ni austenitic corrosion resistance, supplied per ASTM A193 / A194 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/stud-bolt-ss347_2.webp",
+    "gallery": [
+      "/media/products/stud-bolt-ss347_2.webp"
+    ],
+    "specs": {
+      "Material": "SS 304",
+      "Size Range": "1/2\" to 2-1/2\" UNC",
+      "Pressure Rating": "B8 / B8M Class 1 & 2",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A193 / A194"
+    },
+    "imageAlt": "SS Stud Bolt with 2 Heavy Hex Nuts - SS 304 (ASTM A193 / A194) — Stainless Steel Fasteners Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "SS Stud Bolt with 2 Heavy Hex Nuts - SS 304, SS 304, SS Stud Bolt with 2 Heavy Hex Nuts, Stainless Steel Fasteners, ASTM A193 / A194, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "stud-bolt-ss316",
+    "name": "SS Stud Bolt with 2 Heavy Hex Nuts - SS 316",
+    "category": "Stainless Steel Fasteners",
+    "material": "SS 316",
+    "summary": "Precision-manufactured SS Stud Bolt with 2 Heavy Hex Nuts - SS 316 offering molybdenum-alloyed chloride & marine resistance, supplied per ASTM A193 / A194 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/stud-bolt-ss347_2.webp",
+    "gallery": [
+      "/media/products/stud-bolt-ss347_2.webp"
+    ],
+    "specs": {
+      "Material": "SS 316",
+      "Size Range": "1/2\" to 2-1/2\" UNC",
+      "Pressure Rating": "B8 / B8M Class 1 & 2",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A193 / A194"
+    },
+    "imageAlt": "SS Stud Bolt with 2 Heavy Hex Nuts - SS 316 (ASTM A193 / A194) — Stainless Steel Fasteners Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "SS Stud Bolt with 2 Heavy Hex Nuts - SS 316, SS 316, SS Stud Bolt with 2 Heavy Hex Nuts, Stainless Steel Fasteners, ASTM A193 / A194, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "stud-bolt-ss316l",
+    "name": "SS Stud Bolt with 2 Heavy Hex Nuts - SS 316L",
+    "category": "Stainless Steel Fasteners",
+    "material": "SS 316L",
+    "summary": "Precision-manufactured SS Stud Bolt with 2 Heavy Hex Nuts - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per ASTM A193 / A194 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/stud-bolt-ss347_2.webp",
+    "gallery": [
+      "/media/products/stud-bolt-ss347_2.webp"
+    ],
+    "specs": {
+      "Material": "SS 316L",
+      "Size Range": "1/2\" to 2-1/2\" UNC",
+      "Pressure Rating": "B8 / B8M Class 1 & 2",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A193 / A194"
+    },
+    "imageAlt": "SS Stud Bolt with 2 Heavy Hex Nuts - SS 316L (ASTM A193 / A194) — Stainless Steel Fasteners Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "SS Stud Bolt with 2 Heavy Hex Nuts - SS 316L, SS 316L, SS Stud Bolt with 2 Heavy Hex Nuts, Stainless Steel Fasteners, ASTM A193 / A194, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "heavy-hex-nut-ss304",
+    "name": "SS Heavy Hex Nut - SS 304",
+    "category": "Stainless Steel Fasteners",
+    "material": "SS 304",
+    "summary": "Precision-manufactured SS Heavy Hex Nut - SS 304 offering versatile 18Cr-8Ni austenitic corrosion resistance, supplied per ASTM A194 / DIN 934 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/nut-heavy-hex-ss316_1.webp",
+    "gallery": [
+      "/media/products/nut-heavy-hex-ss316_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 304",
+      "Size Range": "M6 to M64",
+      "Pressure Rating": "Grade 8 / 8M",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A194 / DIN 934"
+    },
+    "imageAlt": "SS Heavy Hex Nut - SS 304 (ASTM A194 / DIN 934) — Stainless Steel Fasteners Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "SS Heavy Hex Nut - SS 304, SS 304, SS Heavy Hex Nut, Stainless Steel Fasteners, ASTM A194 / DIN 934, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "heavy-hex-nut-ss316l",
+    "name": "SS Heavy Hex Nut - SS 316L",
+    "category": "Stainless Steel Fasteners",
+    "material": "SS 316L",
+    "summary": "Precision-manufactured SS Heavy Hex Nut - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per ASTM A194 / DIN 934 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/nut-heavy-hex-ss316_1.webp",
+    "gallery": [
+      "/media/products/nut-heavy-hex-ss316_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 316L",
+      "Size Range": "M6 to M64",
+      "Pressure Rating": "Grade 8 / 8M",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "ASTM A194 / DIN 934"
+    },
+    "imageAlt": "SS Heavy Hex Nut - SS 316L (ASTM A194 / DIN 934) — Stainless Steel Fasteners Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "SS Heavy Hex Nut - SS 316L, SS 316L, SS Heavy Hex Nut, Stainless Steel Fasteners, ASTM A194 / DIN 934, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "flat-washer-ss316",
+    "name": "SS Flat Washer - SS 316",
+    "category": "Stainless Steel Fasteners",
+    "material": "SS 316",
+    "summary": "Precision-manufactured SS Flat Washer - SS 316 offering molybdenum-alloyed chloride & marine resistance, supplied per DIN 125 / ISO 7089 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/washer-flat-ss304_1.webp",
+    "gallery": [
+      "/media/products/washer-flat-ss304_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 316",
+      "Size Range": "M6 to M48",
+      "Pressure Rating": "A2 / A4 Corrosion Rated",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "DIN 125 / ISO 7089"
+    },
+    "imageAlt": "SS Flat Washer - SS 316 (DIN 125 / ISO 7089) — Stainless Steel Fasteners Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "SS Flat Washer - SS 316, SS 316, SS Flat Washer, Stainless Steel Fasteners, DIN 125 / ISO 7089, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "flat-washer-ss316l",
+    "name": "SS Flat Washer - SS 316L",
+    "category": "Stainless Steel Fasteners",
+    "material": "SS 316L",
+    "summary": "Precision-manufactured SS Flat Washer - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per DIN 125 / ISO 7089 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
+    "image": "/media/products/washer-flat-ss304_1.webp",
+    "gallery": [
+      "/media/products/washer-flat-ss304_1.webp"
+    ],
+    "specs": {
+      "Material": "SS 316L",
+      "Size Range": "M6 to M48",
+      "Pressure Rating": "A2 / A4 Corrosion Rated",
+      "Temperature Range": "-196°C to 815°C",
+      "Standards": "DIN 125 / ISO 7089"
+    },
+    "imageAlt": "SS Flat Washer - SS 316L (DIN 125 / ISO 7089) — Stainless Steel Fasteners Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "SS Flat Washer - SS 316L, SS 316L, SS Flat Washer, Stainless Steel Fasteners, DIN 125 / ISO 7089, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
   }
 ];
 
@@ -2612,10 +5192,12 @@ export const PRODUCT_CATEGORIES = [
 export const ALLOY_GRADES = [
   'All Grades',
   'SS 304',
+  'SS 304L',
   'SS 316',
   'SS 316L',
   'SS 321',
   'SS 347',
+  'SS 310S',
   'SS 904L',
   'Duplex 2205',
   'Carbon / MS / GI',
@@ -2662,11 +5244,13 @@ export function getRelatedProducts(product, limit = 4) {
 export function matchesAlloyGrade(item, grade) {
   if (grade === 'All Grades') return true;
   const hay = `${item.material || ''} ${item.name || ''}`.toLowerCase();
-  if (grade === 'SS 304') return hay.includes('304');
+  if (grade === 'SS 304') return hay.includes('304') && !hay.includes('304l');
+  if (grade === 'SS 304L') return hay.includes('304l');
   if (grade === 'SS 316') return hay.includes('316') && !hay.includes('316l');
   if (grade === 'SS 316L') return hay.includes('316l');
   if (grade === 'SS 321') return hay.includes('321');
   if (grade === 'SS 347') return hay.includes('347');
+  if (grade === 'SS 310S') return hay.includes('310s') || hay.includes('310');
   if (grade === 'SS 904L') return hay.includes('904l');
   if (grade === 'Duplex 2205') return hay.includes('2205') || hay.includes('duplex');
   if (grade === 'Carbon / MS / GI') {

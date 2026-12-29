@@ -20,10 +20,16 @@ export default function ProductsPage({ onOpenQuote }) {
   const [activeCat, setActiveCat] = useState(resolvedCat);
   const [activeGrade, setActiveGrade] = useState('All Grades');
   const [searchTerm, setSearchTerm] = useState(searchParams.get('search') || '');
+  const [visibleCount, setVisibleCount] = useState(48);
 
   useEffect(() => {
     setActiveCat(resolvedCat);
+    setVisibleCount(48);
   }, [resolvedCat]);
+
+  useEffect(() => {
+    setVisibleCount(48);
+  }, [activeGrade, searchTerm]);
 
   const filteredProducts = useMemo(() => {
     const q = searchTerm.trim().toLowerCase();
@@ -150,11 +156,33 @@ export default function ProductsPage({ onOpenQuote }) {
                 </button>
               </div>
             ) : (
-              filteredProducts.map((item) => (
-                <ProductCard key={item.slug} item={item} onOpenQuote={onOpenQuote} />
-              ))
+              filteredProducts
+                .slice(0, visibleCount)
+                .map((item) => (
+                  <ProductCard key={item.slug} item={item} onOpenQuote={onOpenQuote} />
+                ))
             )}
           </div>
+
+          {filteredProducts.length > visibleCount && (
+            <div style={{ display: 'flex', justifyContent: 'center', gap: 12, flexWrap: 'wrap', marginTop: 34 }}>
+              <button
+                type="button"
+                className="btn-enrich btn-navy"
+                onClick={() => setVisibleCount((prev) => prev + 48)}
+              >
+                Load More Products ({filteredProducts.length - visibleCount} remaining)
+              </button>
+              <button
+                type="button"
+                className="btn-gold-pill"
+                style={{ height: 52, padding: '0 24px' }}
+                onClick={() => setVisibleCount(filteredProducts.length)}
+              >
+                Show All ({filteredProducts.length})
+              </button>
+            </div>
+          )}
         </div>
       </section>
     </>
