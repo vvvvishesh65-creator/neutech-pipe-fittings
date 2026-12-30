@@ -9,7 +9,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const ROOT = path.resolve(__dirname, '..');
 const PUBLIC_DIR = path.join(ROOT, 'public');
-const SITE_URL = process.env.SITE_URL || 'https://vvvvishesh65-creator.github.io/neutech-pipe-fittings';
+const SITE_URL = process.env.SITE_URL || 'https://neutech-pipe-fittings.netlify.app';
 const TODAY = new Date().toISOString().slice(0, 10);
 
 function assertLocalImageExists(relPath, contextLabel) {

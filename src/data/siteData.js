@@ -1,7 +1,7 @@
 export const COMPANY = {
   name: 'NEUTECH PIPE FITTINGS',
   legalName: 'Neutech Pipe Fittings LLP',
-  siteUrl: 'https://vvvvishesh65-creator.github.io/neutech-pipe-fittings',
+  siteUrl: 'https://neutech-pipe-fittings.netlify.app',
   tagline: 'Stainless Steel & Duplex Specialist',
   established: '2014',
   locationBadge: 'Rakhial, Ahmedabad · Est. 2014',
