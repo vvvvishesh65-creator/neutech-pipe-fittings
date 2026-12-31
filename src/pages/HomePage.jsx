@@ -119,6 +119,7 @@ export default function HomePage({ onOpenQuote }) {
     return () => clearInterval(timer);
   }, []);
 
+  const activeSlide = HERO_SLIDES[heroIdx] || HERO_SLIDES[0];
   const activeCategory =
     CATEGORY_SHOWCASE.find((c) => c.key === activeCatKey) || CATEGORY_SHOWCASE[0];
   const activeGallery = WHY_INVEST_GALLERY[galleryIdx] || WHY_INVEST_GALLERY[0];
@@ -129,11 +130,13 @@ export default function HomePage({ onOpenQuote }) {
       {/* 1. FULL-BLEED HERO CAROUSEL */}
       <section className="hero-main" id="intro">
         <div className="hero-slides">
-          {HERO_SLIDES.map((slideUrl, idx) => (
+          {HERO_SLIDES.map((slide, idx) => (
             <div
-              key={slideUrl}
+              key={slide.img}
+              role="img"
+              aria-label={slide.alt}
               className={`hero-slide ${idx === heroIdx ? 'active' : ''}`}
-              style={{ backgroundImage: `url('${assetUrl(slideUrl)}')` }}
+              style={{ backgroundImage: `url('${assetUrl(slide.img)}')` }}
             />
           ))}
         </div>
@@ -159,14 +162,17 @@ export default function HomePage({ onOpenQuote }) {
 
         <div className="w-container" style={{ height: '100%' }}>
           <div className="hero-overlay-content">
-            <h1 className="hero-title">
-              STAINLESS STEEL
-              <br />
-              PIPING
-              <br />
-              SOLUTIONS
+            <h1 className="hero-title" key={activeSlide.img}>
+              {activeSlide.titleLines.map((line, i) => (
+                <React.Fragment key={line}>
+                  {i > 0 && <br />}
+                  {line}
+                </React.Fragment>
+              ))}
             </h1>
-            <p className="hero-subtitle">ENGINEERED FOR STRENGTH, PRECISION &amp; LONGEVITY</p>
+            <p className="hero-subtitle" key={`${activeSlide.img}-sub`}>
+              {activeSlide.subtitle}
+            </p>
 
             <div className="hero-btn-row">
               <button
@@ -191,10 +197,10 @@ export default function HomePage({ onOpenQuote }) {
         <div className="hero-dots">
           {HERO_SLIDES.map((s, idx) => (
             <button
-              key={s}
+              key={s.img}
               type="button"
               className={`hero-dot ${idx === heroIdx ? 'active' : ''}`}
-              aria-label={`Slide ${idx + 1}`}
+              aria-label={`Slide ${idx + 1}: ${s.titleLines.join(' ')}`}
               onClick={() => setHeroIdx(idx)}
             />
           ))}

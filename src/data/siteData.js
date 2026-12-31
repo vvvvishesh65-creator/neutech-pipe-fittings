@@ -81,10 +81,42 @@ export const NAV_ITEMS = [
 ];
 
 export const HERO_SLIDES = [
-  '/assets/cover_hero.jpg',
-  '/assets/v2_cover_arch.jpg',
-  '/media/poster.png',
-  '/assets/qa_manufacturing.jpg',
+  {
+    img: '/assets/cover_hero.jpg',
+    alt: 'Stainless steel pipes and industrial process piping plant in Ahmedabad, Gujarat',
+    titleLines: ['STAINLESS STEEL', 'PIPING', 'SOLUTIONS'],
+    subtitle: 'ASTM A312 & A403 MANUFACTURER & SUPPLIER IN AHMEDABAD — ENGINEERED FOR PRECISION',
+  },
+  {
+    img: '/assets/v2_cover_arch.jpg',
+    alt: 'Duplex 2205 stainless steel pipe caps and long stub ends engineered by Neutech',
+    titleLines: ['DUPLEX 2205', 'CAPS & STUB', 'ENDS'],
+    subtitle: 'ASME B16.9 CORROSION-RESISTANT BUTTWELD FITTINGS FOR CHEMICAL & OFFSHORE PLANTS',
+  },
+  {
+    img: '/assets/hero_pipes_rack.jpg',
+    alt: 'Seamless and ERW SS 304 and SS 316L stainless steel pipes stocked in warehouse',
+    titleLines: ['SEAMLESS & ERW', 'SS 304 / 316L', 'PIPES'],
+    subtitle: 'SCHEDULE 10S TO 160 PIPES & TUBES WITH EN 10204 3.1 MILL TEST CERTIFICATES',
+  },
+  {
+    img: '/media/poster.png',
+    alt: 'ASME B16.5 stainless steel weld neck flanges and API 598 industrial valves',
+    titleLines: ['ASME B16.5', 'FLANGES & API', 'VALVES'],
+    subtitle: 'CLASS 150 TO 2500 WNRF, SORF & BLIND FLANGES WITH BALL, GATE & CHECK VALVES',
+  },
+  {
+    img: '/assets/qa_manufacturing.jpg',
+    alt: 'Precision CNC machined stainless steel elbows, tees, reducers and forged fittings',
+    titleLines: ['BUTTWELD &', 'FORGED PIPE', 'FITTINGS'],
+    subtitle: '90° ELBOWS, EQUAL TEES, REDUCERS & ASME B16.11 SOCKET WELD FITTINGS',
+  },
+  {
+    img: '/assets/hero_warehouse_stock.jpg',
+    alt: 'Neutech Pipe Fittings Ahmedabad stockyard with SS coils, plates, MS, CS and GI pipes',
+    titleLines: ['245+ INDUSTRIAL', 'PIPING', 'PRODUCTS'],
+    subtitle: 'ONE-STOP PARTNER FOR SS, DUPLEX, MS, CARBON STEEL, GI PIPES & SS WIREMESH',
+  },
 ];
 
 export const CATEGORY_SHOWCASE = [
