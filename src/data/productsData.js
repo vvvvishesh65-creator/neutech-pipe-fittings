@@ -1,4 +1,4 @@
-// Catalog of all 245 Neutech Pipe Fittings products across complete alloy grade matrices
+// Catalog of all 253 Neutech Pipe Fittings products across complete alloy grade matrices
 export const PRODUCTS = [
   {
     "slug": "90-elbow-ss304-ss304",
@@ -5181,6 +5181,166 @@ export const PRODUCTS = [
     },
     "imageAlt": "SS Flat Washer - SS 316L (DIN 125 / ISO 7089) — Stainless Steel Fasteners Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
     "keywords": "SS Flat Washer - SS 316L, SS 316L, SS Flat Washer, Stainless Steel Fasteners, DIN 125 / ISO 7089, stainless steel fittings Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "ss-304-flanged-y-strainer",
+    "name": "SS 304 Flanged Y-Strainer (Class 150 / 300)",
+    "category": "Industrial Strainers & Y-Strainers",
+    "material": "SS 304",
+    "summary": "Heavy-duty investment-cast SS 304 / CF8 flanged Y-type strainer with bolted clean-out cover and perforated SS 304 mesh screen protecting pumps, meters, and control valves.",
+    "image": "/media/expanded/ss-y-strainer.jpg",
+    "gallery": [
+      "/media/expanded/ss-y-strainer.jpg"
+    ],
+    "specs": {
+      "Material": "ASTM A351 CF8 (SS 304)",
+      "Size Range": "1/2\" to 12\" NB (DN15 to DN300)",
+      "Pressure Rating": "ASME Class 150# / 300# / PN16",
+      "Temperature Range": "-29°C to 400°C",
+      "Standards": "ASME B16.5 / API 598 / BS 2080"
+    },
+    "imageAlt": "SS 304 Flanged Y-Strainer (Class 150 / 300) in SS 304 (ASME B16.5 / API 598) — Industrial Strainers & Y-Strainers Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "SS 304 Flanged Y-Strainer, Y Strainer Ahmedabad, Stainless Steel Y Strainer Manufacturer, CF8 Y-Type Strainer, Industrial Strainers, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "ss-316-flanged-y-strainer",
+    "name": "SS 316 / CF8M Flanged Y-Strainer (ASTM A351)",
+    "category": "Industrial Strainers & Y-Strainers",
+    "material": "SS 316",
+    "summary": "Molybdenum-alloyed SS 316 / CF8M flanged Y-strainer with replaceable SS 316 perforated/wiremesh screen (20–200 mesh) for chemical, pharmaceutical, and marine process lines.",
+    "image": "/media/expanded/ss-y-strainer.jpg",
+    "gallery": [
+      "/media/expanded/ss-y-strainer.jpg"
+    ],
+    "specs": {
+      "Material": "ASTM A351 CF8M (SS 316)",
+      "Size Range": "1/2\" to 16\" NB (DN15 to DN400)",
+      "Pressure Rating": "ASME Class 150# / 300# / 600#",
+      "Temperature Range": "-29°C to 425°C",
+      "Standards": "ASME B16.5 / B16.34 / API 598"
+    },
+    "imageAlt": "SS 316 / CF8M Flanged Y-Strainer (ASTM A351) — Industrial Strainers & Y-Strainers Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "SS 316 Y-Strainer, CF8M Flanged Y Strainer, Chemical Y-Strainer India, SS 316 Strainer Supplier Ahmedabad, API 598 Strainer, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "ss-316l-screwed-socket-weld-y-strainer",
+    "name": "SS 316L Screwed & Socket Weld Y-Strainer (BSP/NPT/SW)",
+    "category": "Industrial Strainers & Y-Strainers",
+    "material": "SS 316L",
+    "summary": "Compact forged & investment-cast SS 316L Y-type pipeline strainer with BSP/NPT threaded or ASME B16.11 socket weld ends, blow-off drain plug, and fine micron SS mesh.",
+    "image": "/media/expanded/ss-y-strainer.jpg",
+    "gallery": [
+      "/media/expanded/ss-y-strainer.jpg"
+    ],
+    "specs": {
+      "Material": "ASTM A182 F316L / CF3M (SS 316L)",
+      "Size Range": "1/4\" to 3\" NB (DN8 to DN80)",
+      "Pressure Rating": "800# / Class 1500# / PN63",
+      "Temperature Range": "-196°C to 425°C",
+      "Standards": "ASME B16.11 / B1.20.1 / API 598"
+    },
+    "imageAlt": "SS 316L Screwed & Socket Weld Y-Strainer (BSP/NPT/SW) — Industrial Strainers & Y-Strainers Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "SS 316L Y-Strainer, Screwed Y Strainer BSP NPT, Socket Weld Y Strainer, Forged Y-Strainer 800#, Industrial Strainers Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "ss-304-simplex-basket-strainer",
+    "name": "SS 304 Simplex Basket / Pot Strainer (Flanged)",
+    "category": "Industrial Strainers & Y-Strainers",
+    "material": "SS 304",
+    "summary": "Vertical high-capacity SS 304 simplex basket strainer (pot strainer) with quick-opening swing-bolt cover, low pressure drop, and large dirt-holding stainless steel basket.",
+    "image": "/media/expanded/ss-basket-strainer.jpg",
+    "gallery": [
+      "/media/expanded/ss-basket-strainer.jpg"
+    ],
+    "specs": {
+      "Material": "SS 304 / ASTM A312 TP304 & CF8",
+      "Size Range": "1\" to 24\" NB (DN25 to DN600)",
+      "Pressure Rating": "ASME Class 150# / PN10 / PN16",
+      "Temperature Range": "-20°C to 300°C",
+      "Standards": "ASME Sec VIII / B16.5 / API 598"
+    },
+    "imageAlt": "SS 304 Simplex Basket / Pot Strainer (Flanged) — Industrial Strainers & Y-Strainers Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "SS 304 Basket Strainer, Simplex Pot Strainer, Flanged Basket Strainer Manufacturer Ahmedabad, Industrial Strainers India, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "ss-316l-simplex-duplex-basket-strainer",
+    "name": "SS 316 / SS 316L Simplex & Duplex Basket Strainer",
+    "category": "Industrial Strainers & Y-Strainers",
+    "material": "SS 316L",
+    "summary": "Continuous-flow SS 316L simplex and dual-chamber duplex basket strainers engineered with changeover valves for uninterrupted filtration in refineries, pharma, and water plants.",
+    "image": "/media/expanded/ss-basket-strainer.jpg",
+    "gallery": [
+      "/media/expanded/ss-basket-strainer.jpg"
+    ],
+    "specs": {
+      "Material": "SS 316 / SS 316L (CF8M / CF3M)",
+      "Size Range": "1-1/2\" to 24\" NB",
+      "Pressure Rating": "ASME Class 150# / 300#",
+      "Temperature Range": "-29°C to 350°C",
+      "Standards": "ASME Sec VIII / B16.5 / API 598"
+    },
+    "imageAlt": "SS 316 / SS 316L Simplex & Duplex Basket Strainer — Industrial Strainers & Y-Strainers Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "SS 316L Basket Strainer, Duplex Basket Strainer, Continuous Flow Strainer, SS 316 Pot Strainer Ahmedabad, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "ss-304l-t-type-conical-strainer",
+    "name": "SS 304L T-Type & Conical Temporary Line Strainer",
+    "category": "Industrial Strainers & Y-Strainers",
+    "material": "SS 304L",
+    "summary": "Fabricated SS 304L T-type pipeline strainers and witch-hat / conical temporary commissioning strainers installed between raised-face flanges during plant start-up.",
+    "image": "/media/expanded/ss-basket-strainer.jpg",
+    "gallery": [
+      "/media/expanded/ss-basket-strainer.jpg"
+    ],
+    "specs": {
+      "Material": "SS 304L / SS 316L",
+      "Size Range": "1\" to 24\" NB",
+      "Pressure Rating": "Class 150# / 300# / 600#",
+      "Temperature Range": "-29°C to 400°C",
+      "Standards": "ASME B16.5 / Custom Mesh 10–200"
+    },
+    "imageAlt": "SS 304L T-Type & Conical Temporary Line Strainer — Industrial Strainers & Y-Strainers Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "T-Type Strainer SS 304L, Conical Strainer, Temporary Commissioning Strainer, Witch Hat Strainer India, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "duplex-2205-y-strainer-basket-strainer",
+    "name": "Duplex 2205 High-Pressure Y-Strainer & Basket Strainer",
+    "category": "Industrial Strainers & Y-Strainers",
+    "material": "Duplex 2205",
+    "summary": "Ferritic-austenitic Duplex 2205 (UNS S32205 / CD3MN) Y-strainers and basket strainers offering superior chloride stress-corrosion and pitting resistance for desalination & offshore lines.",
+    "image": "/media/expanded/ss-y-strainer.jpg",
+    "gallery": [
+      "/media/expanded/ss-y-strainer.jpg"
+    ],
+    "specs": {
+      "Material": "Duplex 2205 (UNS S32205 / A890 4A)",
+      "Size Range": "1\" to 12\" NB",
+      "Pressure Rating": "ASME Class 300# / 600# / 900#",
+      "Temperature Range": "-46°C to 315°C",
+      "Standards": "ASME B16.5 / NACE MR0175 / API 598"
+    },
+    "imageAlt": "Duplex 2205 High-Pressure Y-Strainer & Basket Strainer — Industrial Strainers & Y-Strainers Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Duplex 2205 Y-Strainer, Duplex Basket Strainer, UNS S32205 Strainer, Desalination Offshore Strainer India, Neutech Pipe Fittings"
+  },
+  {
+    "slug": "carbon-steel-wcb-y-basket-strainer",
+    "name": "Carbon Steel ASTM A216 WCB Flanged Y-Strainer & Basket Strainer",
+    "category": "Industrial Strainers & Y-Strainers",
+    "material": "Carbon Steel ASTM A216 WCB",
+    "summary": "Heavy-duty Carbon Steel WCB cast & fabricated flanged Y-strainers and basket strainers fitted with SS 304/316 internal screens for steam, oil, gas, and utility pipelines.",
+    "image": "/media/expanded/ss-y-strainer.jpg",
+    "gallery": [
+      "/media/expanded/ss-y-strainer.jpg"
+    ],
+    "specs": {
+      "Material": "ASTM A216 WCB / A105 + SS 304 Screen",
+      "Size Range": "1/2\" to 24\" NB",
+      "Pressure Rating": "ASME Class 150# / 300# / 600#",
+      "Temperature Range": "-29°C to 425°C",
+      "Standards": "ASME B16.5 / B16.34 / API 598"
+    },
+    "imageAlt": "Carbon Steel ASTM A216 WCB Flanged Y-Strainer & Basket Strainer — Industrial Strainers & Y-Strainers Manufacturer & Supplier in Ahmedabad, Neutech Pipe Fittings LLP",
+    "keywords": "Carbon Steel Y-Strainer, ASTM A216 WCB Strainer, CS Basket Strainer, Steam Pipeline Strainer Ahmedabad, Neutech Pipe Fittings"
   }
 ];
 
@@ -5220,6 +5380,9 @@ export const CAT_SLUG_MAP = {
   'stainless-steel-fasteners': 'Stainless Steel Fasteners',
   'stainless-steel-valves': 'Stainless Steel Valves',
   valves: 'Stainless Steel Valves',
+  'industrial-strainers-and-y-strainers': 'Industrial Strainers & Y-Strainers',
+  strainers: 'Industrial Strainers & Y-Strainers',
+  'y-strainers': 'Industrial Strainers & Y-Strainers',
   'stainless-steel-clamps-and-supports': 'Stainless Steel Clamps & Supports',
   'stainless-steel-fabrication-components': 'Stainless Steel Fabrication Components',
   'specialty-products': 'Specialty Products',

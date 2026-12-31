@@ -48,13 +48,14 @@ export const NAV_ITEMS = [
     label: 'Products',
     to: '/products',
     children: [
-      { label: 'All Industrial Products (245)', to: '/products' },
+      { label: 'All Industrial Products (253)', to: '/products' },
       { label: 'SS Pipes & Tubes', to: '/products?category=Stainless+Steel+Pipes+%26+Tubes' },
       { label: 'SS Pipe Fittings', to: '/products?category=Stainless+Steel+Pipe+Fittings' },
       { label: 'Forged Pipe Fittings', to: '/products?category=Forged+Pipe+Fittings' },
       { label: 'MS & Carbon Steel Fittings', to: '/products?category=MS+%26+Carbon+Steel+Pipe+Fittings' },
       { label: 'GI Pipes & Fittings', to: '/products?category=GI+Pipes+%26+Fittings' },
       { label: 'SS Flanges & Valves', to: '/products?category=Stainless+Steel+Flanges' },
+      { label: 'SS Strainers & Y-Strainers', to: '/products?category=Industrial+Strainers+%26+Y-Strainers' },
       { label: 'SS Wiremesh & Angles', to: '/products?category=SS+Wiremesh+%26+Structural+Sections' },
       { label: 'Specialty & Duplex 2205', to: '/products?category=Specialty+Products' },
     ],
@@ -114,7 +115,7 @@ export const HERO_SLIDES = [
   {
     img: '/assets/hero_warehouse_stock.jpg',
     alt: 'Neutech Pipe Fittings Ahmedabad stockyard with SS coils, plates, MS, CS and GI pipes',
-    titleLines: ['245+ INDUSTRIAL', 'PIPING', 'PRODUCTS'],
+    titleLines: ['253+ INDUSTRIAL', 'PIPING', 'PRODUCTS'],
     subtitle: 'ONE-STOP PARTNER FOR SS, DUPLEX, MS, CARBON STEEL, GI PIPES & SS WIREMESH',
   },
 ];
