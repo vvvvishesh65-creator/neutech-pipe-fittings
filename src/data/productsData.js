@@ -6,9 +6,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Pipe Fittings",
     "material": "SS 304",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/products/90_Elbow_-_SS304_1.webp",
+    "image": "/assets/prod_elbows.jpg",
     "gallery": [
-      "/media/products/90_Elbow_-_SS304_1.webp",
+      "/assets/prod_elbows.jpg",
       "/media/products/gallery/90_Elbow_-_SS304_2.jpg",
       "/media/products/gallery/90_Elbow_-_SS304_3.jpg",
       "/media/products/gallery/90_Elbow_-_SS304_4.jpg"
@@ -52,9 +52,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Clamps & Supports",
     "material": "SS 316",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/products/Adjustable_Pipe_Clamp_1_2f5VAvr.webp",
+    "image": "/media/hq/ss-clamps.jpg",
     "gallery": [
-      "/media/products/Adjustable_Pipe_Clamp_1_2f5VAvr.webp",
+      "/media/hq/ss-clamps.jpg",
       "/media/products/gallery/Adjustable_Pipe_Clamp_2_bBwypWO.jpg",
       "/media/products/gallery/Adjustable_Pipe_Clamp_3_1S4c4CT.jpg",
       "/media/products/gallery/Adjustable_Pipe_Clamp_4_qmQ391U.jpg"
@@ -98,9 +98,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Pipe Fittings",
     "material": "SS 304",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/products/Barrel_Nipple_-_SS304_1.webp",
+    "image": "/media/hq/ss-nipple.jpg",
     "gallery": [
-      "/media/products/Barrel_Nipple_-_SS304_1.webp",
+      "/media/hq/ss-nipple.jpg",
       "/media/products/gallery/Barrel_Nipple_-_SS304_2.webp",
       "/media/products/gallery/Barrel_Nipple_-_SS304_3.webp",
       "/media/products/gallery/Barrel_Nipple_-_SS304_4.webp"
@@ -121,9 +121,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Clamps & Supports",
     "material": "SS 316L",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/products/Beam_Clamp_SS316L_1.jpg",
+    "image": "/media/hq/ss-clamps.jpg",
     "gallery": [
-      "/media/products/Beam_Clamp_SS316L_1.jpg",
+      "/media/hq/ss-clamps.jpg",
       "/media/products/gallery/Beam_Clamp_SS316L_2.jpg",
       "/media/products/gallery/Beam_Clamp_SS316L_3.jpg",
       "/media/products/gallery/Beam_Clamp_SS316L_4.jpg"
@@ -167,9 +167,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Fabrication Components",
     "material": "SS 347",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/products/Custom_SS_Tray_-_Deep_1.webp",
+    "image": "/media/categories/sheet-metal-fabrication-components_Ceyzal0.jpg",
     "gallery": [
-      "/media/products/Custom_SS_Tray_-_Deep_1.webp",
+      "/media/categories/sheet-metal-fabrication-components_Ceyzal0.jpg",
       "/media/products/gallery/Custom_SS_Tray_-_Deep_2.jpg",
       "/media/products/gallery/Custom_SS_Tray_-_Deep_3.jpg",
       "/media/products/gallery/Custom_SS_Tray_-_Deep_4.jpg"
@@ -397,9 +397,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Pipe Fittings",
     "material": "SS 316",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/products/Hex_Nipple_-_SS316_1.webp",
+    "image": "/media/hq/ss-nipple.jpg",
     "gallery": [
-      "/media/products/Hex_Nipple_-_SS316_1.webp",
+      "/media/hq/ss-nipple.jpg",
       "/media/products/gallery/Hex_Nipple_-_SS316_2.jpg",
       "/media/products/gallery/Hex_Nipple_-_SS316_3.jpg",
       "/media/products/gallery/Hex_Nipple_-_SS316_4.jpg"
@@ -443,9 +443,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Clamps & Supports",
     "material": "SS 304",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/products/Insulated_Clamp_1_pAfOyXg.jpg",
+    "image": "/media/hq/ss-clamps.jpg",
     "gallery": [
-      "/media/products/Insulated_Clamp_1_pAfOyXg.jpg",
+      "/media/hq/ss-clamps.jpg",
       "/media/products/gallery/Insulated_Clamp_2_JwH32hm.jpg",
       "/media/products/gallery/Insulated_Clamp_3_1mua7Gg.jpg",
       "/media/products/gallery/Insulated_Clamp_4_l3mQohm.jpg"
@@ -512,9 +512,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Fasteners",
     "material": "SS 316",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/products/lock-nut-ss316_2.webp",
+    "image": "/media/hq/ss-fasteners.jpg",
     "gallery": [
-      "/media/products/lock-nut-ss316_2.webp",
+      "/media/hq/ss-fasteners.jpg",
       "/media/products/gallery/lock-nut-ss316_2.webp",
       "/media/products/gallery/lock-nut-ss316_4.webp",
       "/media/products/gallery/lock-nut-ss316_4_GMZF0Nv.webp"
@@ -535,9 +535,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Fasteners",
     "material": "SS 316L",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/products/machine-screw-pan-head_1.webp",
+    "image": "/media/hq/ss-fasteners.jpg",
     "gallery": [
-      "/media/products/machine-screw-pan-head_1.webp",
+      "/media/hq/ss-fasteners.jpg",
       "/media/products/gallery/machine-screw-pan-head_2.jpg",
       "/media/products/gallery/machine-screw-pan-head_3.jpg",
       "/media/products/gallery/machine-screw-pan-head_4.jpg"
@@ -558,9 +558,9 @@ export const PRODUCTS = [
     "category": "Specialty Products",
     "material": "SS 316L",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/products/Mini_Tri-Clamp_Ferrule_-_SS316L_1.jpg",
+    "image": "/media/hq/ss-ferrule.jpg",
     "gallery": [
-      "/media/products/Mini_Tri-Clamp_Ferrule_-_SS316L_1.jpg",
+      "/media/hq/ss-ferrule.jpg",
       "/media/products/gallery/Mini_Tri-Clamp_Ferrule_-_SS316L_2.jpg",
       "/media/products/gallery/Mini_Tri-Clamp_Ferrule_-_SS316L_3.jpg",
       "/media/products/gallery/Mini_Tri-Clamp_Ferrule_-_SS316L_4.jpg"
@@ -742,9 +742,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Clamps & Supports",
     "material": "SS 321",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/products/Pipe_Hanger_Bracket_1.webp",
+    "image": "/media/hq/ss-clamps.jpg",
     "gallery": [
-      "/media/products/Pipe_Hanger_Bracket_1.webp",
+      "/media/hq/ss-clamps.jpg",
       "/media/products/gallery/Pipe_Hanger_Bracket_2.jpg",
       "/media/products/gallery/Pipe_Hanger_Bracket_3.jpg",
       "/media/products/gallery/Pipe_Hanger_Bracket_4.jpg"
@@ -817,9 +817,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Clamps & Supports",
     "material": "SS 304",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/products/Rigid_Pipe_Clamp__SS304_1.webp",
+    "image": "/media/hq/ss-clamps.jpg",
     "gallery": [
-      "/media/products/Rigid_Pipe_Clamp__SS304_1.webp",
+      "/media/hq/ss-clamps.jpg",
       "/media/products/gallery/Rigid_Pipe_Clamp__SS304_2.jpg",
       "/media/products/gallery/Rigid_Pipe_Clamp__SS304_3.jpg",
       "/media/products/gallery/Rigid_Pipe_Clamp__SS304_4.jpg"
@@ -840,9 +840,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Clamps & Supports",
     "material": "SS 304",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/products/Saddle_Clamp__SS304_1.webp",
+    "image": "/media/hq/ss-clamps.jpg",
     "gallery": [
-      "/media/products/Saddle_Clamp__SS304_1.webp",
+      "/media/hq/ss-clamps.jpg",
       "/media/products/gallery/Saddle_Clamp__SS304_2.webp",
       "/media/products/gallery/Saddle_Clamp__SS304_3.jpg",
       "/media/products/gallery/Saddle_Clamp__SS304_4.jpg"
@@ -886,9 +886,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Clamps & Supports",
     "material": "SS 321",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/products/Sanitary_Clamp_-_Heavy_Duty_1.webp",
+    "image": "/media/hq/ss-clamps.jpg",
     "gallery": [
-      "/media/products/Sanitary_Clamp_-_Heavy_Duty_1.webp",
+      "/media/hq/ss-clamps.jpg",
       "/media/products/gallery/Sanitary_Clamp_-_Heavy_Duty_2.jpg",
       "/media/products/gallery/Sanitary_Clamp_-_Heavy_Duty_3.jpg",
       "/media/products/gallery/Sanitary_Clamp_-_Heavy_Duty_4.jpg"
@@ -909,9 +909,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Pipe Fittings",
     "material": "SS 304",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/products/Sanitary_Elbow_-_90_1.webp",
+    "image": "/assets/prod_elbows.jpg",
     "gallery": [
-      "/media/products/Sanitary_Elbow_-_90_1.webp",
+      "/assets/prod_elbows.jpg",
       "/media/products/gallery/Sanitary_Elbow_-_90_2.jpg",
       "/media/products/gallery/Sanitary_Elbow_-_90_3.jpg",
       "/media/products/gallery/Sanitary_Elbow_-_90_4.jpg"
@@ -978,9 +978,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Pipe Fittings",
     "material": "SS 316",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/products/SS_316_Elbow_90_1.webp",
+    "image": "/assets/prod_elbows.jpg",
     "gallery": [
-      "/media/products/SS_316_Elbow_90_1.webp",
+      "/assets/prod_elbows.jpg",
       "/media/products/gallery/SS_316_Elbow_90_2.jpg",
       "/media/products/gallery/SS_316_Elbow_90_3.jpg",
       "/media/products/gallery/SS_316_Elbow_90_4.jpg"
@@ -1047,9 +1047,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Valves",
     "material": "SS 304",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/products/ss-ball-valve-1_1.jpg",
+    "image": "/media/hq/ss-valves.jpg",
     "gallery": [
-      "/media/products/ss-ball-valve-1_1.jpg",
+      "/media/hq/ss-valves.jpg",
       "/media/products/gallery/ss-ball-valve-1_2.webp",
       "/media/products/gallery/ss-ball-valve-1_3.webp",
       "/media/products/gallery/ss-ball-valve-1_4.jpg"
@@ -1093,9 +1093,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Clamps & Supports",
     "material": "SS 304",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/products/SS_Clamp_Heavy_Duty_1.webp",
+    "image": "/media/hq/ss-clamps.jpg",
     "gallery": [
-      "/media/products/SS_Clamp_Heavy_Duty_1.webp",
+      "/media/hq/ss-clamps.jpg",
       "/media/products/gallery/SS_Clamp_Heavy_Duty_2.jpg",
       "/media/products/gallery/SS_Clamp_Heavy_Duty_3.jpg",
       "/media/products/gallery/SS_Clamp_Heavy_Duty_4.jpg"
@@ -1211,9 +1211,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Valves",
     "material": "SS 316",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/products/ss-gate-valve-2_1.webp",
+    "image": "/media/products/gallery/ss-gate-valve-2_2.jpg",
     "gallery": [
-      "/media/products/ss-gate-valve-2_1.webp",
+      "/media/hq/ss-valves.jpg",
       "/media/products/gallery/ss-gate-valve-2_2.jpg",
       "/media/products/gallery/ss-gate-valve-2_3.jpg",
       "/media/products/gallery/ss-gate-valve-2_4.jpg"
@@ -1257,9 +1257,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Fabrication Components",
     "material": "SS 304",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/products/SS_Manifold_-_4_Way_1.jpg",
+    "image": "/media/categories/sheet-metal-fabrication-components_Ceyzal0.jpg",
     "gallery": [
-      "/media/products/SS_Manifold_-_4_Way_1.jpg",
+      "/media/categories/sheet-metal-fabrication-components_Ceyzal0.jpg",
       "/media/products/gallery/SS_Manifold_-_4_Way_2.jpg",
       "/media/products/gallery/SS_Manifold_-_4_Way_3.webp",
       "/media/products/gallery/SS_Manifold_-_4_Way_4.webp"
@@ -1280,9 +1280,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Pipe Fittings",
     "material": "SS 316L",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/products/ss-nipple-1-2_1_x0WvTPn.webp",
+    "image": "/media/hq/ss-nipple.jpg",
     "gallery": [
-      "/media/products/ss-nipple-1-2_1_x0WvTPn.webp",
+      "/media/hq/ss-nipple.jpg",
       "/media/products/gallery/ss-nipple-1-2_2_n7QpjuW.jpg",
       "/media/products/gallery/ss-nipple-1-2_3_TYMyq6x.jpg",
       "/media/products/gallery/ss-nipple-1-2_4_a5sRlB1.jpg"
@@ -1372,9 +1372,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Pipe Fittings",
     "material": "SS 904L",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/products/SS_Tee_Equal_1.webp",
+    "image": "/assets/prod_tees.jpg",
     "gallery": [
-      "/media/products/SS_Tee_Equal_1.webp",
+      "/assets/prod_tees.jpg",
       "/media/products/gallery/SS_Tee_Equal_2.jpg",
       "/media/products/gallery/SS_Tee_Equal_3.jpg",
       "/media/products/gallery/SS_Tee_Equal_4.jpg"
@@ -1395,9 +1395,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Pipes & Tubes",
     "material": "SS 316L",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/products/SS_Welded_Pipe_316L_1.jpg",
+    "image": "/assets/prod_pipes.jpg",
     "gallery": [
-      "/media/products/SS_Welded_Pipe_316L_1.jpg",
+      "/assets/prod_pipes.jpg",
       "/media/products/gallery/SS_Welded_Pipe_316L_2.jpg",
       "/media/products/gallery/SS_Welded_Pipe_316L_3.jpg",
       "/media/products/gallery/SS_Welded_Pipe_316L_4.jpg"
@@ -1418,9 +1418,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Flanges",
     "material": "SS 304",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/products/SS304_Blind_Flange_1_Hr5GIEw.webp",
+    "image": "/media/hq/ss-flanges.jpg",
     "gallery": [
-      "/media/products/SS304_Blind_Flange_1_Hr5GIEw.webp",
+      "/media/hq/ss-flanges.jpg",
       "/media/products/gallery/SS304_Blind_Flange_2_NmcPTwD.webp",
       "/media/products/gallery/SS304_Blind_Flange_3_3PHgyvq.webp",
       "/media/products/gallery/SS304_Blind_Flange_4_zC5xdBb.webp"
@@ -1441,9 +1441,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Rods, Bars & Wires",
     "material": "SS 304",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/products/SS304_Flat_Bar_1.jpg",
+    "image": "/media/hq/ss-bars.jpg",
     "gallery": [
-      "/media/products/SS304_Flat_Bar_1.jpg",
+      "/media/hq/ss-bars.jpg",
       "/media/products/gallery/SS304_Flat_Bar_2.webp",
       "/media/products/gallery/SS304_Flat_Bar_3.webp",
       "/media/products/gallery/SS304_Flat_Bar_4.webp"
@@ -1601,9 +1601,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Flanges",
     "material": "SS 316",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/categories/ss_flanges_9POrRwl.webp",
+    "image": "/media/hq/ss-flanges.jpg",
     "gallery": [
-      "/media/categories/ss_flanges_9POrRwl.webp"
+      "/media/hq/ss-flanges.jpg"
     ],
     "specs": {
       "Material": "SS 316",
@@ -1621,9 +1621,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Rods, Bars & Wires",
     "material": "SS 316",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/products/SS316_Round_Bar_1.jpg",
+    "image": "/media/hq/ss-bars.jpg",
     "gallery": [
-      "/media/products/SS316_Round_Bar_1.jpg",
+      "/media/hq/ss-bars.jpg",
       "/media/products/gallery/SS316_Round_Bar_2.jpg",
       "/media/products/gallery/SS316_Round_Bar_3.webp",
       "/media/products/gallery/SS316_Round_Bar_4.jpg"
@@ -1667,9 +1667,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Rods, Bars & Wires",
     "material": "SS 316L",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/products/SS316L_Hex_Bar_1.webp",
+    "image": "/media/hq/ss-bars.jpg",
     "gallery": [
-      "/media/products/SS316L_Hex_Bar_1.webp",
+      "/media/hq/ss-bars.jpg",
       "/media/products/gallery/SS316L_Hex_Bar_2.webp",
       "/media/products/gallery/SS316L_Hex_Bar_3.webp",
       "/media/products/gallery/SS316L_Hex_Bar_4.webp"
@@ -1739,9 +1739,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Flanges",
     "material": "SS 321",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/products/SS321_Socket_Weld_Flange_1.webp",
+    "image": "/media/hq/ss-flanges.jpg",
     "gallery": [
-      "/media/products/SS321_Socket_Weld_Flange_1.webp",
+      "/media/hq/ss-flanges.jpg",
       "/media/products/gallery/SS321_Socket_Weld_Flange_2.webp",
       "/media/products/gallery/SS321_Socket_Weld_Flange_3.webp",
       "/media/products/gallery/SS321_Socket_Weld_Flange_4.webp"
@@ -1877,9 +1877,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Fasteners",
     "material": "SS 347",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/products/stud-bolt-ss347_2.webp",
+    "image": "/media/hq/ss-fasteners.jpg",
     "gallery": [
-      "/media/products/stud-bolt-ss347_2.webp",
+      "/media/hq/ss-fasteners.jpg",
       "/media/products/gallery/stud-bolt-ss347_2.webp",
       "/media/products/gallery/stud-bolt-ss347_3.webp",
       "/media/products/gallery/stud-bolt-ss347_4.webp"
@@ -1923,9 +1923,9 @@ export const PRODUCTS = [
     "category": "Specialty Products",
     "material": "SS 316",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/products/Tri-Clamp_Ferrule_1.webp",
+    "image": "/media/hq/ss-ferrule.jpg",
     "gallery": [
-      "/media/products/Tri-Clamp_Ferrule_1.webp",
+      "/media/hq/ss-ferrule.jpg",
       "/media/products/gallery/Tri-Clamp_Ferrule_2.jpg",
       "/media/products/gallery/Tri-Clamp_Ferrule_3.jpg"
     ],
@@ -1969,9 +1969,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Clamps & Supports",
     "material": "SS 316",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/categories/Stainless_Steel_Clamps__Supports_wlfP8ND.jpeg",
+    "image": "/media/hq/ss-clamps.jpg",
     "gallery": [
-      "/media/categories/Stainless_Steel_Clamps__Supports_wlfP8ND.jpeg"
+      "/media/hq/ss-clamps.jpg"
     ],
     "specs": {
       "Material": "SS 316",
@@ -2012,9 +2012,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Clamps & Supports",
     "material": "SS 347",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/products/Wall_Mount_Clamp_1.webp",
+    "image": "/media/hq/ss-clamps.jpg",
     "gallery": [
-      "/media/products/Wall_Mount_Clamp_1.webp",
+      "/media/hq/ss-clamps.jpg",
       "/media/products/gallery/Wall_Mount_Clamp_2.jpg",
       "/media/products/gallery/Wall_Mount_Clamp_3.jpg",
       "/media/products/gallery/Wall_Mount_Clamp_4.jpg"
@@ -2035,9 +2035,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Fasteners",
     "material": "SS 304",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/products/washer-flat-ss304_1.webp",
+    "image": "/media/hq/ss-fasteners.jpg",
     "gallery": [
-      "/media/products/washer-flat-ss304_1.webp",
+      "/media/hq/ss-fasteners.jpg",
       "/media/products/gallery/washer-flat-ss304_2.jpg",
       "/media/products/gallery/washer-flat-ss304_3.jpg",
       "/media/products/gallery/washer-flat-ss304_4.jpg"
@@ -2058,9 +2058,9 @@ export const PRODUCTS = [
     "category": "Specialty Products",
     "material": "SS 304",
     "summary": "NEUTECH PIPE FITTINGS - Leading manufacturer and supplier of premium stainless steel products including pipes, fittings, flanges, and more.",
-    "image": "/media/products/Weld_End_Ferrule_1.webp",
+    "image": "/media/hq/ss-ferrule.jpg",
     "gallery": [
-      "/media/products/Weld_End_Ferrule_1.webp",
+      "/media/hq/ss-ferrule.jpg",
       "/media/products/gallery/Weld_End_Ferrule_2.jpg",
       "/media/products/gallery/Weld_End_Ferrule_3.jpg",
       "/media/products/gallery/Weld_End_Ferrule_4.jpg"
@@ -2466,9 +2466,9 @@ export const PRODUCTS = [
     "category": "SS Wiremesh & Structural Sections",
     "material": "SS 304 / SS 316",
     "summary": "Slit-edge and hot-rolled stainless steel patti (flat bars & strips) in 12mm to 150mm widths for fabrication, clamps, and earthing strips.",
-    "image": "/media/expanded/ss-patti.jpg",
+    "image": "/media/hq/ss-bars.jpg",
     "gallery": [
-      "/media/expanded/ss-patti.jpg"
+      "/media/hq/ss-bars.jpg"
     ],
     "specs": {
       "Material": "SS 304 / SS 316 / SS 202",
@@ -2486,9 +2486,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Valves",
     "material": "SS 316",
     "summary": "Wafer/lug SS 316 Butterfly Valves and bolted-bonnet Globe Valves with PTFE/EPDM seats tested to API 609 and API 598.",
-    "image": "/media/expanded/ss-valve.jpg",
+    "image": "/media/hq/ss-valves-assortment.jpg",
     "gallery": [
-      "/media/expanded/ss-valve.jpg"
+      "/media/hq/ss-valves-assortment.jpg"
     ],
     "specs": {
       "Material": "CF8 (SS 304) / CF8M (SS 316)",
@@ -2506,9 +2506,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Valves",
     "material": "SS 304",
     "summary": "Swing/wafer Check Valves (NRV) and flanged/screwed SS Y-Strainers with stainless mesh baskets protecting pumps and instrumentation.",
-    "image": "/media/expanded/ss-valve.jpg",
+    "image": "/media/expanded/ss-y-strainer.jpg",
     "gallery": [
-      "/media/expanded/ss-valve.jpg"
+      "/media/expanded/ss-y-strainer.jpg"
     ],
     "specs": {
       "Material": "SS 304 / SS 316 / CF8M",
@@ -2848,9 +2848,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Flanges",
     "material": "SS 304L",
     "summary": "Precision-manufactured Blind Flange - SS 304L offering low-carbon weldable austenitic resistance, supplied per ASTM A182 / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
-    "image": "/media/products/SS304_Blind_Flange_1_Hr5GIEw.webp",
+    "image": "/media/hq/ss-flanges.jpg",
     "gallery": [
-      "/media/products/SS304_Blind_Flange_1_Hr5GIEw.webp"
+      "/media/hq/ss-flanges.jpg"
     ],
     "specs": {
       "Material": "SS 304L",
@@ -2868,9 +2868,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Flanges",
     "material": "SS 316",
     "summary": "Precision-manufactured Blind Flange - SS 316 offering molybdenum-alloyed chloride & marine resistance, supplied per ASTM A182 / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
-    "image": "/media/products/SS304_Blind_Flange_1_Hr5GIEw.webp",
+    "image": "/media/hq/ss-flanges.jpg",
     "gallery": [
-      "/media/products/SS304_Blind_Flange_1_Hr5GIEw.webp"
+      "/media/hq/ss-flanges.jpg"
     ],
     "specs": {
       "Material": "SS 316",
@@ -2888,9 +2888,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Flanges",
     "material": "SS 316L",
     "summary": "Precision-manufactured Blind Flange - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per ASTM A182 / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
-    "image": "/media/products/SS304_Blind_Flange_1_Hr5GIEw.webp",
+    "image": "/media/hq/ss-flanges.jpg",
     "gallery": [
-      "/media/products/SS304_Blind_Flange_1_Hr5GIEw.webp"
+      "/media/hq/ss-flanges.jpg"
     ],
     "specs": {
       "Material": "SS 316L",
@@ -2908,9 +2908,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Flanges",
     "material": "SS 904L",
     "summary": "Precision-manufactured Blind Flange - SS 904L offering super-austenitic resistance to sulfuric & acid media, supplied per ASTM A182 / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
-    "image": "/media/products/SS304_Blind_Flange_1_Hr5GIEw.webp",
+    "image": "/media/hq/ss-flanges.jpg",
     "gallery": [
-      "/media/products/SS304_Blind_Flange_1_Hr5GIEw.webp"
+      "/media/hq/ss-flanges.jpg"
     ],
     "specs": {
       "Material": "SS 904L",
@@ -2928,9 +2928,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Flanges",
     "material": "Duplex 2205 (UNS S32205)",
     "summary": "Precision-manufactured Blind Flange - Duplex 2205 offering dual-phase UNS S32205 2x yield strength & PREN 34–36 chloride resistance, supplied per ASTM A182 F51 (UNS S32205) / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
-    "image": "/media/products/SS304_Blind_Flange_1_Hr5GIEw.webp",
+    "image": "/media/hq/ss-flanges.jpg",
     "gallery": [
-      "/media/products/SS304_Blind_Flange_1_Hr5GIEw.webp"
+      "/media/hq/ss-flanges.jpg"
     ],
     "specs": {
       "Material": "Duplex 2205 (UNS S32205)",
@@ -2948,9 +2948,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Flanges",
     "material": "SS 304",
     "summary": "Precision-manufactured Socket Weld Flange - SS 304 offering versatile 18Cr-8Ni austenitic corrosion resistance, supplied per ASTM A182 / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
-    "image": "/media/products/SS321_Socket_Weld_Flange_1.webp",
+    "image": "/media/hq/ss-flanges.jpg",
     "gallery": [
-      "/media/products/SS321_Socket_Weld_Flange_1.webp"
+      "/media/hq/ss-flanges.jpg"
     ],
     "specs": {
       "Material": "SS 304",
@@ -2968,9 +2968,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Flanges",
     "material": "SS 304L",
     "summary": "Precision-manufactured Socket Weld Flange - SS 304L offering low-carbon weldable austenitic resistance, supplied per ASTM A182 / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
-    "image": "/media/products/SS321_Socket_Weld_Flange_1.webp",
+    "image": "/media/hq/ss-flanges.jpg",
     "gallery": [
-      "/media/products/SS321_Socket_Weld_Flange_1.webp"
+      "/media/hq/ss-flanges.jpg"
     ],
     "specs": {
       "Material": "SS 304L",
@@ -2988,9 +2988,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Flanges",
     "material": "SS 316",
     "summary": "Precision-manufactured Socket Weld Flange - SS 316 offering molybdenum-alloyed chloride & marine resistance, supplied per ASTM A182 / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
-    "image": "/media/products/SS321_Socket_Weld_Flange_1.webp",
+    "image": "/media/hq/ss-flanges.jpg",
     "gallery": [
-      "/media/products/SS321_Socket_Weld_Flange_1.webp"
+      "/media/hq/ss-flanges.jpg"
     ],
     "specs": {
       "Material": "SS 316",
@@ -3008,9 +3008,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Flanges",
     "material": "SS 316L",
     "summary": "Precision-manufactured Socket Weld Flange - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per ASTM A182 / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
-    "image": "/media/products/SS321_Socket_Weld_Flange_1.webp",
+    "image": "/media/hq/ss-flanges.jpg",
     "gallery": [
-      "/media/products/SS321_Socket_Weld_Flange_1.webp"
+      "/media/hq/ss-flanges.jpg"
     ],
     "specs": {
       "Material": "SS 316L",
@@ -3028,9 +3028,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Flanges",
     "material": "Duplex 2205 (UNS S32205)",
     "summary": "Precision-manufactured Socket Weld Flange - Duplex 2205 offering dual-phase UNS S32205 2x yield strength & PREN 34–36 chloride resistance, supplied per ASTM A182 F51 (UNS S32205) / ASME B16.5 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
-    "image": "/media/products/SS321_Socket_Weld_Flange_1.webp",
+    "image": "/media/hq/ss-flanges.jpg",
     "gallery": [
-      "/media/products/SS321_Socket_Weld_Flange_1.webp"
+      "/media/hq/ss-flanges.jpg"
     ],
     "specs": {
       "Material": "Duplex 2205 (UNS S32205)",
@@ -3968,9 +3968,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Pipe Fittings",
     "material": "SS 316",
     "summary": "Precision-manufactured Barrel Nipple - SS 316 offering molybdenum-alloyed chloride & marine resistance, supplied per ASTM A733 / ASME B1.20.1 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
-    "image": "/media/products/Barrel_Nipple_-_SS304_1.webp",
+    "image": "/media/hq/ss-nipple.jpg",
     "gallery": [
-      "/media/products/Barrel_Nipple_-_SS304_1.webp"
+      "/media/hq/ss-nipple.jpg"
     ],
     "specs": {
       "Material": "SS 316",
@@ -3988,9 +3988,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Pipe Fittings",
     "material": "SS 316L",
     "summary": "Precision-manufactured Barrel Nipple - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per ASTM A733 / ASME B1.20.1 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
-    "image": "/media/products/Barrel_Nipple_-_SS304_1.webp",
+    "image": "/media/hq/ss-nipple.jpg",
     "gallery": [
-      "/media/products/Barrel_Nipple_-_SS304_1.webp"
+      "/media/hq/ss-nipple.jpg"
     ],
     "specs": {
       "Material": "SS 316L",
@@ -4008,9 +4008,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Pipe Fittings",
     "material": "SS 321",
     "summary": "Precision-manufactured Barrel Nipple - SS 321 offering titanium-stabilized elevated temperature stability, supplied per ASTM A733 / ASME B1.20.1 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
-    "image": "/media/products/Barrel_Nipple_-_SS304_1.webp",
+    "image": "/media/hq/ss-nipple.jpg",
     "gallery": [
-      "/media/products/Barrel_Nipple_-_SS304_1.webp"
+      "/media/hq/ss-nipple.jpg"
     ],
     "specs": {
       "Material": "SS 321",
@@ -4028,9 +4028,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Pipe Fittings",
     "material": "SS 304",
     "summary": "Precision-manufactured Hex Nipple - SS 304 offering versatile 18Cr-8Ni austenitic corrosion resistance, supplied per ASTM A182 / ASME B16.11 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
-    "image": "/media/products/Hex_Nipple_-_SS316_1.webp",
+    "image": "/media/hq/ss-nipple.jpg",
     "gallery": [
-      "/media/products/Hex_Nipple_-_SS316_1.webp"
+      "/media/hq/ss-nipple.jpg"
     ],
     "specs": {
       "Material": "SS 304",
@@ -4048,9 +4048,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Pipe Fittings",
     "material": "SS 316L",
     "summary": "Precision-manufactured Hex Nipple - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per ASTM A182 / ASME B16.11 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
-    "image": "/media/products/Hex_Nipple_-_SS316_1.webp",
+    "image": "/media/hq/ss-nipple.jpg",
     "gallery": [
-      "/media/products/Hex_Nipple_-_SS316_1.webp"
+      "/media/hq/ss-nipple.jpg"
     ],
     "specs": {
       "Material": "SS 316L",
@@ -4068,9 +4068,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Pipe Fittings",
     "material": "SS 321",
     "summary": "Precision-manufactured Hex Nipple - SS 321 offering titanium-stabilized elevated temperature stability, supplied per ASTM A182 / ASME B16.11 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
-    "image": "/media/products/Hex_Nipple_-_SS316_1.webp",
+    "image": "/media/hq/ss-nipple.jpg",
     "gallery": [
-      "/media/products/Hex_Nipple_-_SS316_1.webp"
+      "/media/hq/ss-nipple.jpg"
     ],
     "specs": {
       "Material": "SS 321",
@@ -4368,9 +4368,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Pipes & Tubes",
     "material": "SS 304",
     "summary": "Precision-manufactured Welded ERW Pipe - SS 304 offering versatile 18Cr-8Ni austenitic corrosion resistance, supplied per ASTM A312 / A358 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
-    "image": "/media/products/SS_Welded_Pipe_316L_1.jpg",
+    "image": "/assets/prod_pipes.jpg",
     "gallery": [
-      "/media/products/SS_Welded_Pipe_316L_1.jpg"
+      "/assets/prod_pipes.jpg"
     ],
     "specs": {
       "Material": "SS 304",
@@ -4388,9 +4388,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Pipes & Tubes",
     "material": "SS 304L",
     "summary": "Precision-manufactured Welded ERW Pipe - SS 304L offering low-carbon weldable austenitic resistance, supplied per ASTM A312 / A358 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
-    "image": "/media/products/SS_Welded_Pipe_316L_1.jpg",
+    "image": "/assets/prod_pipes.jpg",
     "gallery": [
-      "/media/products/SS_Welded_Pipe_316L_1.jpg"
+      "/assets/prod_pipes.jpg"
     ],
     "specs": {
       "Material": "SS 304L",
@@ -4408,9 +4408,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Pipes & Tubes",
     "material": "SS 316",
     "summary": "Precision-manufactured Welded ERW Pipe - SS 316 offering molybdenum-alloyed chloride & marine resistance, supplied per ASTM A312 / A358 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
-    "image": "/media/products/SS_Welded_Pipe_316L_1.jpg",
+    "image": "/assets/prod_pipes.jpg",
     "gallery": [
-      "/media/products/SS_Welded_Pipe_316L_1.jpg"
+      "/assets/prod_pipes.jpg"
     ],
     "specs": {
       "Material": "SS 316",
@@ -4428,9 +4428,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Pipes & Tubes",
     "material": "SS 321",
     "summary": "Precision-manufactured Welded ERW Pipe - SS 321 offering titanium-stabilized elevated temperature stability, supplied per ASTM A312 / A358 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
-    "image": "/media/products/SS_Welded_Pipe_316L_1.jpg",
+    "image": "/assets/prod_pipes.jpg",
     "gallery": [
-      "/media/products/SS_Welded_Pipe_316L_1.jpg"
+      "/assets/prod_pipes.jpg"
     ],
     "specs": {
       "Material": "SS 321",
@@ -4448,9 +4448,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Pipes & Tubes",
     "material": "Duplex 2205 (UNS S32205)",
     "summary": "Precision-manufactured Welded ERW Pipe - Duplex 2205 offering dual-phase UNS S32205 2x yield strength & PREN 34–36 chloride resistance, supplied per ASTM A312 / A358 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
-    "image": "/media/products/SS_Welded_Pipe_316L_1.jpg",
+    "image": "/assets/prod_pipes.jpg",
     "gallery": [
-      "/media/products/SS_Welded_Pipe_316L_1.jpg"
+      "/assets/prod_pipes.jpg"
     ],
     "specs": {
       "Material": "Duplex 2205 (UNS S32205)",
@@ -4668,9 +4668,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Valves",
     "material": "SS 316",
     "summary": "Precision-manufactured SS Ball Valve 1\" - SS 316 offering molybdenum-alloyed chloride & marine resistance, supplied per API 598 / ASME B16.34 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
-    "image": "/media/products/ss-ball-valve-1_1.jpg",
+    "image": "/media/hq/ss-valves.jpg",
     "gallery": [
-      "/media/products/ss-ball-valve-1_1.jpg"
+      "/media/hq/ss-valves.jpg"
     ],
     "specs": {
       "Material": "SS 316",
@@ -4688,9 +4688,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Valves",
     "material": "SS 316L",
     "summary": "Precision-manufactured SS Ball Valve 1\" - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per API 598 / ASME B16.34 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
-    "image": "/media/products/ss-ball-valve-1_1.jpg",
+    "image": "/media/hq/ss-valves.jpg",
     "gallery": [
-      "/media/products/ss-ball-valve-1_1.jpg"
+      "/media/hq/ss-valves.jpg"
     ],
     "specs": {
       "Material": "SS 316L",
@@ -4708,9 +4708,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Valves",
     "material": "SS 304",
     "summary": "Precision-manufactured SS Gate Valve 2\" - SS 304 offering versatile 18Cr-8Ni austenitic corrosion resistance, supplied per API 598 / ASME B16.34 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
-    "image": "/media/products/ss-gate-valve-2_1.webp",
+    "image": "/media/products/gallery/ss-gate-valve-2_2.jpg",
     "gallery": [
-      "/media/products/ss-gate-valve-2_1.webp"
+      "/media/products/gallery/ss-gate-valve-2_2.jpg"
     ],
     "specs": {
       "Material": "SS 304",
@@ -4728,9 +4728,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Valves",
     "material": "SS 316L",
     "summary": "Precision-manufactured SS Gate Valve 2\" - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per API 598 / ASME B16.34 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
-    "image": "/media/products/ss-gate-valve-2_1.webp",
+    "image": "/media/products/gallery/ss-gate-valve-2_2.jpg",
     "gallery": [
-      "/media/products/ss-gate-valve-2_1.webp"
+      "/media/products/gallery/ss-gate-valve-2_2.jpg"
     ],
     "specs": {
       "Material": "SS 316L",
@@ -4968,9 +4968,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Rods, Bars & Wires",
     "material": "SS 316",
     "summary": "Precision-manufactured SS Flat Bar - SS 316 offering molybdenum-alloyed chloride & marine resistance, supplied per ASTM A276 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
-    "image": "/media/products/SS304_Flat_Bar_1.jpg",
+    "image": "/media/hq/ss-bars.jpg",
     "gallery": [
-      "/media/products/SS304_Flat_Bar_1.jpg"
+      "/media/hq/ss-bars.jpg"
     ],
     "specs": {
       "Material": "SS 316",
@@ -4988,9 +4988,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Rods, Bars & Wires",
     "material": "SS 316L",
     "summary": "Precision-manufactured SS Flat Bar - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per ASTM A276 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
-    "image": "/media/products/SS304_Flat_Bar_1.jpg",
+    "image": "/media/hq/ss-bars.jpg",
     "gallery": [
-      "/media/products/SS304_Flat_Bar_1.jpg"
+      "/media/hq/ss-bars.jpg"
     ],
     "specs": {
       "Material": "SS 316L",
@@ -5048,9 +5048,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Fasteners",
     "material": "SS 304",
     "summary": "Precision-manufactured SS Stud Bolt with 2 Heavy Hex Nuts - SS 304 offering versatile 18Cr-8Ni austenitic corrosion resistance, supplied per ASTM A193 / A194 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
-    "image": "/media/products/stud-bolt-ss347_2.webp",
+    "image": "/media/hq/ss-fasteners.jpg",
     "gallery": [
-      "/media/products/stud-bolt-ss347_2.webp"
+      "/media/hq/ss-fasteners.jpg"
     ],
     "specs": {
       "Material": "SS 304",
@@ -5068,9 +5068,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Fasteners",
     "material": "SS 316",
     "summary": "Precision-manufactured SS Stud Bolt with 2 Heavy Hex Nuts - SS 316 offering molybdenum-alloyed chloride & marine resistance, supplied per ASTM A193 / A194 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
-    "image": "/media/products/stud-bolt-ss347_2.webp",
+    "image": "/media/hq/ss-fasteners.jpg",
     "gallery": [
-      "/media/products/stud-bolt-ss347_2.webp"
+      "/media/hq/ss-fasteners.jpg"
     ],
     "specs": {
       "Material": "SS 316",
@@ -5088,9 +5088,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Fasteners",
     "material": "SS 316L",
     "summary": "Precision-manufactured SS Stud Bolt with 2 Heavy Hex Nuts - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per ASTM A193 / A194 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
-    "image": "/media/products/stud-bolt-ss347_2.webp",
+    "image": "/media/hq/ss-fasteners.jpg",
     "gallery": [
-      "/media/products/stud-bolt-ss347_2.webp"
+      "/media/hq/ss-fasteners.jpg"
     ],
     "specs": {
       "Material": "SS 316L",
@@ -5148,9 +5148,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Fasteners",
     "material": "SS 316",
     "summary": "Precision-manufactured SS Flat Washer - SS 316 offering molybdenum-alloyed chloride & marine resistance, supplied per DIN 125 / ISO 7089 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
-    "image": "/media/products/washer-flat-ss304_1.webp",
+    "image": "/media/hq/ss-fasteners.jpg",
     "gallery": [
-      "/media/products/washer-flat-ss304_1.webp"
+      "/media/hq/ss-fasteners.jpg"
     ],
     "specs": {
       "Material": "SS 316",
@@ -5168,9 +5168,9 @@ export const PRODUCTS = [
     "category": "Stainless Steel Fasteners",
     "material": "SS 316L",
     "summary": "Precision-manufactured SS Flat Washer - SS 316L offering extra-low-carbon pharma, chemical & marine performance, supplied per DIN 125 / ISO 7089 by Neutech Pipe Fittings LLP, Rakhial, Ahmedabad.",
-    "image": "/media/products/washer-flat-ss304_1.webp",
+    "image": "/media/hq/ss-fasteners.jpg",
     "gallery": [
-      "/media/products/washer-flat-ss304_1.webp"
+      "/media/hq/ss-fasteners.jpg"
     ],
     "specs": {
       "Material": "SS 316L",

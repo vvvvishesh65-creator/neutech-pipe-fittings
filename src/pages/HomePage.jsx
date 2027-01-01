@@ -29,6 +29,10 @@ import {
   Minus,
   ArrowRight,
   BookOpen,
+  Filter,
+  Grid,
+  Hammer,
+  Droplets,
 } from 'lucide-react';
 import { BLOGS } from '../data/blogsData';
 import { SUPPLY_GUIDES } from '../data/guidesData';
@@ -61,6 +65,16 @@ function CategoryTabIcon({ catKey }) {
       return <Wrench {...props} />;
     case 'valves':
       return <Gauge {...props} />;
+    case 'strainers':
+      return <Filter {...props} />;
+    case 'forged':
+      return <Hammer {...props} />;
+    case 'mscs':
+      return <Cog {...props} />;
+    case 'gi':
+      return <Droplets {...props} />;
+    case 'wiremesh':
+      return <Grid {...props} />;
     case 'clamps':
       return <Link2 {...props} />;
     case 'fabrication':
@@ -224,8 +238,9 @@ export default function HomePage({ onOpenQuote }) {
               worldwide.
             </p>
             <p>
-              From ASTM A312 seamless pipes and ANSI/DIN flanges to specialty Duplex 2205 caps and
-              sanitary tri-clamp fittings, we deliver durable industrial solutions{' '}
+              From ASTM A312 seamless pipes and ANSI/DIN flanges to specialty Duplex 2205 caps,
+              Y-strainers, and sanitary tri-clamp fittings, we support Rakhial, Vatva, Naroda,
+              Odhav, Kathwada, Changodar, and Sanand GIDC industrial units in Ahmedabad and Pan-India{' '}
               <strong>Cost-effectively, Efficiently, and Quickly</strong>.
             </p>
           </div>

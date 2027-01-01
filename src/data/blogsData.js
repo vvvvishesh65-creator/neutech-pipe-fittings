@@ -10,7 +10,7 @@ export const BLOGS = [
       'SS ball valve 1 inch, SS gate valve 2 inch, Tri-Clamp ferrule SS316L, PTFE silicone gasket, ASTM A193 B8M stud bolts, Neutech Pipe Fittings Ahmedabad',
     date: '29 Dec 2026 · Valves & Sanitary Systems',
     readTime: '6 min read',
-    image: '/media/categories/Stainless_Steel_Valves_VOFZb4Q.jpeg',
+    image: '/media/hq/ss-valves.jpg',
     imageAlt: 'Industrial stainless steel ball valves, gate valves, and sanitary piping hardware by Neutech Pipe Fittings',
     excerpt:
       'How to match API 598 SS ball & gate valves, SS 316L Tri-Clamp ferrules, pharma elastomer gaskets, and ASTM A193/A194 bolting across industrial and hygienic plants.',

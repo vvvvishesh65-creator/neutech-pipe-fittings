@@ -58,6 +58,64 @@ export const SUPPLY_GUIDES = [
     ],
   },
   {
+    slug: 'rakhial-vatva-naroda-ss-pipe-fittings-ahmedabad',
+    breadcrumb: 'Rakhial, Vatva & Naroda GIDC',
+    title: 'SS Pipes, Elbows, Tees & Flanges Supplier in Rakhial, Vatva & Naroda GIDC, Ahmedabad',
+    seoTitle: 'SS Pipe Fittings Supplier in Rakhial, Vatva & Naroda GIDC Ahmedabad | Neutech',
+    seoDesc:
+      'Same-day dispatch of SS 304, 316L & Duplex 2205 pipes, elbows, tees, stub ends, flanges & Y-strainers from Rakhial Industrial Estate to Vatva, Naroda, Odhav & Kathwada GIDC.',
+    seoKeywords:
+      'SS pipe fittings Rakhial Ahmedabad, stainless steel supplier Vatva GIDC, Naroda GIDC SS pipes flanges, Odhav Kathwada pipe fittings Ahmedabad',
+    subtitle:
+      'Direct stockist & manufacturer at 14 Durga Industrial Estate, Rakhial serving Ahmedabad’s core chemical, textile, and engineering GIDC belts.',
+    image: '/assets/prod_elbows.jpg',
+    categoryFilter: 'Stainless Steel Pipe Fittings',
+    highlights: [
+      'Same-Day Local Dispatch to Rakhial, Odhav, Kathwada, Vatva & Naroda GIDC',
+      'Complete BOM Ready Stock: Pipes, Buttweld & Forged Fittings, Flanges, Valves & Strainers',
+      'Grades: SS 304, 304L, 316, 316L, 321, 310S, 904L & Duplex 2205',
+      'Full EN 10204 3.1 MTC & PMI Verification Available',
+    ],
+    body: [
+      'Located inside Rakhial Industrial Estate, Ahmedabad, Neutech Pipe Fittings LLP is minutes away from Odhav, Kathwada, Vatva, and Naroda GIDC—enabling rapid same-day material pick-up and dispatch for plant shutdowns, OEM fabrication, and chemical piping projects.',
+    ],
+    faqs: [
+      {
+        q: 'Can we pick up urgent SS fittings directly from your Rakhial, Ahmedabad warehouse?',
+        a: 'Yes. Direct pick-up and local transport dispatch are available Monday to Saturday (9:00 AM – 8:00 PM) from 14 Durga Ind Estate, Nagarvel Hanuman Road, Rakhial, Ahmedabad - 380023.',
+      },
+    ],
+  },
+  {
+    slug: 'sanand-changodar-odhav-industrial-piping-ahmedabad',
+    breadcrumb: 'Sanand, Changodar & Odhav',
+    title: 'Industrial SS, MS, CS & Strainers Supplier in Sanand, Changodar & Odhav, Ahmedabad',
+    seoTitle: 'Industrial Piping, Valves & Strainers in Sanand & Changodar Ahmedabad | Neutech',
+    seoDesc:
+      'Supplying ASTM A312 SS pipes, A234 WPB carbon steel fittings, GI pipes, flanged Y-strainers & API 598 valves to Sanand, Changodar & Bavla industrial corridors in Ahmedabad.',
+    seoKeywords:
+      'SS pipes supplier Sanand GIDC, Changodar stainless steel fittings Ahmedabad, Y-strainer supplier Ahmedabad, industrial valves Changodar Bavla',
+    subtitle:
+      'Serving automotive, pharmaceutical, food & engineering plants across Sanand GIDC, Changodar, Bavla, and Sarkhej-Bavla highway.',
+    image: '/media/expanded/ss-y-strainer.jpg',
+    categoryFilter: 'Industrial Strainers & Y-Strainers',
+    highlights: [
+      'Dedicated Supply for Sanand GIDC, Changodar, Bavla, Sarkhej & Kalol Plants',
+      'Sanitary 316L Electropolished Tubes, Tri-Clamp Ferrules & Industrial Strainers',
+      'MS, Carbon Steel ASTM A234 WPB & GI Class A/B/C Utility Piping',
+      'Single-Invoice Consolidation for Mechanical & Utility Contractors',
+    ],
+    body: [
+      'Neutech Pipe Fittings LLP supports pharma cleanrooms, automotive plants, and food-processing units in Sanand and Changodar with certified stainless steel piping, sanitary fittings, industrial valves, and Y/basket strainers.',
+    ],
+    faqs: [
+      {
+        q: 'Do you supply both stainless steel and MS/CS/GI utility piping to Sanand & Changodar?',
+        a: 'Yes. We fulfill complete mechanical BOQs covering SS 304/316L process lines as well as MS, Carbon Steel, GI pipes, flanges, valves, and strainers.',
+      },
+    ],
+  },
+  {
     slug: 'ss-seamless-erw-pipes-ahmedabad',
     breadcrumb: 'Seamless & ERW Pipes',
     title: 'ASTM A312 Seamless & ERW Stainless Steel Pipes',

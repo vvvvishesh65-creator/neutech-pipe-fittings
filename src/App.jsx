@@ -26,9 +26,9 @@ const NotFoundPage = lazy(() => import('./pages/NotFoundPage'));
 
 const ROUTE_SEO = {
   '/': {
-    title: 'NEUTECH PIPE FITTINGS | Stainless Steel Pipes, Flanges, Valves & Duplex Fittings Manufacturer',
-    desc: 'Leading manufacturer & supplier of high-quality stainless steel products including SS pipes, flanges, valves, fittings, tubes, sheets & Duplex 2205 components in Ahmedabad, Gujarat, India.',
-    keywords: 'stainless steel products, ss pipes Ahmedabad, Duplex 2205 pipe caps, stainless steel flanges Gujarat, Neutech Pipe Fittings',
+    title: 'Stainless Steel Pipes & Fittings Manufacturer in Ahmedabad | Neutech Pipe Fittings',
+    desc: 'Leading manufacturer & supplier of SS 304, 316L, 321 & Duplex 2205 stainless steel pipes, elbows, tees, stub ends, flanges, valves & Y-strainers in Rakhial, Ahmedabad, Gujarat.',
+    keywords: 'stainless steel pipe fittings manufacturer in Ahmedabad, SS pipe supplier Ahmedabad, SS 304 316L pipes Rakhial, stainless steel flanges Ahmedabad, Duplex 2205 pipe caps, Neutech Pipe Fittings',
   },
   '/about': {
     title: 'About Neutech Pipe Fittings | SS Fittings Manufacturer Ahmedabad',
@@ -41,8 +41,8 @@ const ROUTE_SEO = {
     keywords: 'Stainless Steel Pipe Fittings Manufacturer in Ahmedabad, Stainless Steel Pipe Manufacturer in Ahmedabad, Stainless Steel Pipe Fittings Manufacturer in India, ASTM A403 stainless steel fittings manufacturer, SS 316L industrial pipe fittings supplier',
   },
   '/products': {
-    title: '245+ Stainless Steel, Duplex 2205, MS, CS & GI Products | Neutech Pipe Fittings',
-    desc: 'Browse 245 stainless steel pipes, butt-weld & forged fittings, Duplex 2205 caps, flanges across SS 304, 304L, 316, 316L, 321, 347, 310S & 904L from Neutech Pipe Fittings, Ahmedabad.',
+    title: '253+ SS Pipes, Fittings, Flanges & Strainers in Ahmedabad | Neutech',
+    desc: 'Browse 253 stainless steel pipes, butt-weld & forged fittings, Duplex 2205 caps, flanges & Y-strainers across SS 304, 304L, 316, 316L, 321, 347, 310S & 904L in Ahmedabad.',
     keywords: 'SS 304 304L 316 316L 321 310S 904L Duplex 2205 catalog, ASTM A312 pipes, ASTM A403 fittings, ASME B16.5 flanges, ASME B16.11 forged fittings, Ahmedabad',
   },
   '/engineering': {
@@ -125,6 +125,19 @@ function ScrollAndSeoManager() {
             material: product.material,
             brand: { '@type': 'Brand', name: COMPANY.name },
             manufacturer: { '@type': 'Organization', name: COMPANY.legalName },
+            sku: product.slug,
+            offers: {
+              '@type': 'Offer',
+              url: `${siteBase}${cleanPath}`,
+              priceCurrency: 'INR',
+              availability: 'https://schema.org/InStock',
+              itemCondition: 'https://schema.org/NewCondition',
+              seller: {
+                '@type': 'Organization',
+                name: COMPANY.legalName,
+                url: siteBase,
+              },
+            },
           },
           {
             '@context': 'https://schema.org',
@@ -148,6 +161,8 @@ function ScrollAndSeoManager() {
           desc: post.metaDescription || post.excerpt,
           keywords: post.keywords || '',
         };
+        const parsedDate = post.date ? Date.parse(post.date.split('·')[0].trim()) : NaN;
+        const isoDate = Number.isNaN(parsedDate) ? undefined : new Date(parsedDate).toISOString();
         const graphs = [
           {
             '@context': 'https://schema.org',
@@ -155,9 +170,23 @@ function ScrollAndSeoManager() {
             headline: post.title,
             description: seo.desc,
             image: ogImage,
-            author: { '@type': 'Organization', name: COMPANY.legalName },
-            publisher: { '@type': 'Organization', name: COMPANY.name },
+            ...(isoDate ? { datePublished: isoDate, dateModified: isoDate } : {}),
+            author: { '@type': 'Organization', name: COMPANY.legalName, url: `${siteBase}/` },
+            publisher: {
+              '@type': 'Organization',
+              name: COMPANY.name,
+              logo: { '@type': 'ImageObject', url: `${siteBase}${COMPANY.logo}` },
+            },
             mainEntityOfPage: `${siteBase}${cleanPath}`,
+          },
+          {
+            '@context': 'https://schema.org',
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteBase}/` },
+              { '@type': 'ListItem', position: 2, name: 'Blogs', item: `${siteBase}/blogs` },
+              { '@type': 'ListItem', position: 3, name: post.title, item: `${siteBase}${cleanPath}` },
+            ],
           },
         ];
         if (post.faqs?.length) {
@@ -243,7 +272,7 @@ function ScrollAndSeoManager() {
             ],
           },
         ];
-      } else if (cleanPath === '/engineering') {
+      } else if (cleanPath === '/engineering' || cleanPath === '/faqs') {
         structuredData = {
           '@context': 'https://schema.org',
           '@type': 'FAQPage',
