@@ -126,12 +126,45 @@ function ScrollAndSeoManager() {
             brand: { '@type': 'Brand', name: COMPANY.name },
             manufacturer: { '@type': 'Organization', name: COMPANY.legalName },
             sku: product.slug,
+            mpn: product.slug,
             offers: {
               '@type': 'Offer',
               url: `${siteBase}${cleanPath}`,
               priceCurrency: 'INR',
+              price: '0',
+              priceValidUntil: '2027-12-31',
               availability: 'https://schema.org/InStock',
               itemCondition: 'https://schema.org/NewCondition',
+              shippingDetails: {
+                '@type': 'OfferShippingDetails',
+                shippingDestination: {
+                  '@type': 'DefinedRegion',
+                  addressCountry: 'IN',
+                },
+                deliveryTime: {
+                  '@type': 'ShippingDeliveryTime',
+                  handlingTime: {
+                    '@type': 'QuantitativeValue',
+                    minValue: 1,
+                    maxValue: 3,
+                    unitCode: 'DAY',
+                  },
+                  transitTime: {
+                    '@type': 'QuantitativeValue',
+                    minValue: 2,
+                    maxValue: 7,
+                    unitCode: 'DAY',
+                  },
+                },
+              },
+              hasMerchantReturnPolicy: {
+                '@type': 'MerchantReturnPolicy',
+                applicableCountry: 'IN',
+                returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
+                merchantReturnDays: 7,
+                returnMethod: 'https://schema.org/ReturnByMail',
+                returnFees: 'https://schema.org/ReturnShippingFees',
+              },
               seller: {
                 '@type': 'Organization',
                 name: COMPANY.legalName,
